@@ -13,7 +13,40 @@
 window.NT_HUB_ITEMS = [
   /* ---------------- 物理 AI 与先进计算（ai / compute） ---------------- */
   {
+    "id": "mit-bounded-chaotic-ai",
+    "cat": "ai",
+    "added": "2026-11-27",
+    "date": "2026-11-20",
+    "source": "MIT LIDS",
+    "title": "MIT：给混沌 AI 模型加上物理边界",
+    "title_en": "MIT: physical bounds for chaotic AI models",
+    "summary": "学习能量函数，再用投影层强制耗散，避免长期预测无界发散；有界不等于每一步都准确。",
+    "summary_en": "A learned energy function and projection layer enforce dissipation to prevent unbounded forecasts. Boundedness does not guarantee pointwise accuracy.",
+    "url": "https://lids.mit.edu/news/new-approach-enables-physically-consistent-ai-models-of-chaotic-systems",
+    "logo": "mit.svg",
+    "img": "mit-bounded-chaotic-ai.jpg",
+    "report": "MIT 团队针对天气、气候和湍流等混沌系统，提出带有界性保证的机器学习方法。模型同时学习一个类能量函数和允许混沌演化的区域，并通过投影层施加能量耗散硬约束。\n\n当轨迹走出学习到的边界，类能量必须下降，把系统拉回有界区域。研究在多种物理系统上验证了方法，并指出投影层可结合不同神经网络架构，区别于仅在训练中加入惩罚项。\n\n对 CFD 代理模型，价值在于限制长时间滚动预测的非物理发散。但有界性并不保证逐点精度，更不代表已经解决真实湍流的全部预测问题，仍需独立工况验证。",
+    "report_en": "MIT researchers propose a machine-learning approach with boundedness guarantees for chaotic systems, including weather, climate and turbulent flows. The model learns an energy-like function and a region in which chaotic dynamics can evolve, while a projection layer enforces energy dissipation as a hard constraint.\n\nOutside the learned boundary, the energy-like quantity must decrease, drawing trajectories back toward the bounded region. The team tested several physical systems and describes a modular layer that can work with different neural-network architectures, rather than relying only on training penalties.\n\nFor CFD surrogates, this addresses nonphysical divergence during long rollouts. Boundedness is not a guarantee of pointwise accuracy or a complete solution to realistic turbulence prediction; independent operating-condition validation remains necessary."
+  },
+  {
+    "id": "cosmos-interactive-world-simulation",
     top: 1,
+    "cat": "ai",
+    "added": "2026-11-27",
+    "date": "2026-11-04",
+    "source": "NVIDIA Research",
+    "title": "Cosmos：让世界模型实时响应动作",
+    "title_en": "Cosmos: world models that respond to actions",
+    "summary": "双臂模型在单张 GB300 上报告 48.1 FPS、166 ms 延迟；视觉生成与物理求解应分开验证。",
+    "summary_en": "The bimanual model reports 48.1 FPS and 166 ms latency on one GB300. Visual generation and physical solving require separate validation.",
+    "url": "https://research.nvidia.com/labs/cosmos-lab/cosmos-simulation/",
+    "logo": "nvidia.png",
+    "img": "cosmos-interactive-world-simulation.jpg",
+    "report": "NVIDIA 展示了基于 Cosmos 3 的交互式世界仿真：模型接收机器人动作、相机控制或空间条件，按视频片段连续生成新的观测。项目覆盖双臂操作、视觉场景迁移和多视角自动驾驶三类模型。\n\n官方页面报告，双臂模型在单张 GB300 上以 480p 输出达到 48.1 FPS，延迟为 166 ms；视觉迁移模型则由外部仿真器维护物理状态，模型负责生成对应外观。\n\n它适合研究机器人训练中的观测生成和场景扩展。对工程用途，逼真画面不能直接当作守恒方程或接触力学的求解结果，仍应分别验证物理状态和视觉输出。",
+    "report_en": "NVIDIA presents interactive world simulation built on Cosmos 3. Models receive robot actions, camera controls or spatial conditions and continuously generate observations in video chunks. The project covers bimanual manipulation, visual transfer and multi-view autonomous-driving simulation.\n\nThe official page reports 48.1 FPS at 480p with 166 ms latency for the bimanual model on a single GB300 GPU. In visual transfer, an external simulator maintains physical state while the model generates the corresponding appearance.\n\nThis is useful for studying observation generation and expanding robot-training environments. For engineering applications, realistic imagery is not itself a solution of conservation equations or contact mechanics. The underlying physical state and the generated visual observations still need separate validation before results can support design decisions."
+  },
+
+  {
     id: "mit-flying-microrobot-onboard-autonomy",
     cat: "ai",
     added: "2026-11-19",
@@ -30,7 +63,6 @@ window.NT_HUB_ITEMS = [
     img: "mit-flying-microrobot-onboard-autonomy.jpg",
     logo: "mit.svg" },
   {
-    top: 3,
     id: "nvidia-omniverse-ai-agents-simulation",
     cat: "ai",
     added: "2026-11-19",
@@ -47,7 +79,6 @@ window.NT_HUB_ITEMS = [
     img: "nvidia-omniverse-ai-agents-simulation.jpg",
     logo: "nvidia.png" },
   {
-    top: 2,
     id: "ecolab-coolit-chx3000-smart-cdu",
     cat: "compute",
     added: "2026-11-19",
@@ -64,7 +95,6 @@ window.NT_HUB_ITEMS = [
     img: "ecolab-coolit-chx3000-smart-cdu.jpg",
     logo: "coolit.svg" },
   {
-    top: 5,
     id: "compal-rubin-rack-liquid-cooling",
     cat: "compute",
     added: "2026-11-19",
@@ -82,6 +112,7 @@ window.NT_HUB_ITEMS = [
     logo: "compal.png" },
   {
     id: "genesis-ai-500m-series-a",
+    top: 5,
     cat: "ai",
     added: "2026-11-18",
     date: "2026-11-17",
@@ -97,6 +128,7 @@ window.NT_HUB_ITEMS = [
     logo: "genesis-ai.png" },
   {
     id: "amd-lux-sc26-top500",
+    top: 3,
     cat: "compute",
     added: "2026-11-18",
     date: "2026-11-16",
@@ -121,7 +153,8 @@ window.NT_HUB_ITEMS = [
     report: "MIT 新闻 11 月 12 日报道，Noelle Selin 团队提出训练气候代理模型的新方法，论文发表于 PNAS。代理模型是模仿地球系统模型的快速 AI 替身，几秒跑完一个情景。\n\n传统做法要把 6 至 8 个现实排放情景逐一送进地球系统模型，而后者在超算上跑一个情景就可能耗时数月。新方法先用简单气候模型生成任意情景，再按代理模型误差迭代修改训练数据直到低于阈值，全模型只需跑一次。生成的情景波动剧烈、并不真实，但训练出的模型能预测未见过的情景，传统代理模型则失败。\n\n这对 CFD 与热仿真代理模型也有参考：训练数据应为泛化而设计。目前验证基于简单气候模型，全模型检验尚待开展。",
     report_en: "MIT News reported on November 12 that Noelle Selin's group has a new way to train climate emulators, fast AI stand-ins for full Earth system models that run a scenario in seconds. The paper, \"Optimal scenario design for climate emulation\", appears in PNAS.\n\nEmulators are usually trained on six to eight realistic emission scenarios, each run through an Earth system model that can take months on a supercomputer cluster. The new method starts from an arbitrary scenario on a simple climate model and iteratively updates the training data until emulator error falls below a threshold, so the full model only needs to run once. The resulting scenarios contain sharp oscillations and look unrealistic, yet the emulator predicted unseen scenarios, including a local policy cutting one pollutant while others rise, where traditional emulators failed.\n\nFor CFD and thermal surrogates the lesson is similar: design training data for generalization, not realism. Validation so far uses a simple climate model.",
     img: "mit-climate-emulator-single-run.jpg" },
-  { id: "nvidia-groot-2-isaac-lab", cat: "ai", added: "2026-11-18", date: "2026-11-09", source: "NVIDIA Blog",
+  { id: "nvidia-groot-2-isaac-lab",
+    top: 4, cat: "ai", added: "2026-11-18", date: "2026-11-09", source: "NVIDIA Blog",
     title: "英伟达开放 GR00T 2 世界动作模型",
     summary: "GR00T 2 在 50 项任务上每项仅用 1 次示范平均成功率 71%，5 次示范升至 95%；Isaac Lab 3.0 结合 Newton 物理引擎，训练吞吐最高为 2.3 版的 2.5 倍。",
     title_en: "NVIDIA opens GR00T 2 world action model and Isaac Lab 3.0 at CoRL",
@@ -150,7 +183,8 @@ window.NT_HUB_ITEMS = [
     report: "日本 Preferred Networks（PFN）与韩国定制芯片公司 SEMIFIVE 11 月 16 日宣布合作开发 MN-Core L2000 系列 AI 推理芯片，并在 SC26 PFN 展位（#4606）联合展出。\n\nL2000 是 MN-Core L1000 的后继，后者计划 2027 年发布。新系列将基于 MN-Core 架构的逻辑芯片与 DRAM 以 3D 结构垂直堆叠，目标内存带宽为 L1000 的两倍以上，计划 2027 年第一季度流片。PFN 负责处理器架构与逻辑设计；SEMIFIVE 负责设计实现与供应链，协调 DRAM 供应、量产、先进封装和测试，这也是它首个完整的 3D-IC 项目；逻辑芯片采用三星代工平台。项目获日本防卫装备厅资助（2024 至 2028 财年）。\n\nPFN CEO 冈野原大辅在稿中坦言，3D 堆叠在功耗、散热和良率上比常规芯片更难。逻辑叠 DRAM 的热路径正是封装热设计的难点，做 3D-IC 热仿真的团队可持续关注其进展。",
     report_en: "Japan's Preferred Networks (PFN) and Korean custom-silicon firm SEMIFIVE announced on November 16 that they are developing the MN-Core L2000 series of AI inference chips, shown jointly at PFN's SC26 booth (#4606).\n\nThe L2000 succeeds the MN-Core L1000, scheduled for release in 2027. It stacks MN-Core logic dies and DRAM vertically in 3D, targeting more than twice the L1000's memory bandwidth, with tape-out planned for Q1 2027. PFN handles architecture and logic design; SEMIFIVE handles implementation and supply chain across DRAM, volume manufacturing, advanced packaging and test, its first full-scale 3D-IC project. The logic die uses Samsung Foundry. Japan's Acquisition, Technology & Logistics Agency funds the work for FY2024 to FY2028.\n\nPFN CEO Daisuke Okanohara notes that 3D stacking is harder than conventional chips in power, heat dissipation and yield. Heat flow through logic-under-DRAM stacks is a core packaging thermal problem, so 3D-IC thermal modelers should follow this project.",
     img: "pfn-semifive-mn-core-l2000.jpg" },
-  { id: "nvidia-announces-rubin-hpc-new", cat: "compute", added: "2026-11-18", date: "2026-11-16", source: "NVIDIA Blog",
+  { id: "nvidia-announces-rubin-hpc-new",
+    top: 2, cat: "compute", added: "2026-11-18", date: "2026-11-16", source: "NVIDIA Blog",
     title: "NVIDIA 发布 Rubin HPC：面向科学与工程仿真的新 GPU",
     summary: "NVIDIA 在 SC26 发布 Vera Rubin 平台中的 Rubin HPC，单颗 GPU 超过 50,000 个 CUDA 核心，面向仿真、工程与数据分析，预计 2028 年推出。",
     title_en: "NVIDIA announces Rubin HPC, a new GPU for science and engineering simulation",
@@ -311,6 +345,21 @@ window.NT_HUB_ITEMS = [
 
   /* ---------------- 开源工具（oss） ---------------- */
   {
+    "id": "cosmos-framework-training-serving",
+    "cat": "oss",
+    "added": "2026-11-27",
+    "source": "NVIDIA GitHub",
+    "title": "Cosmos Framework：世界模型训练与部署",
+    "title_en": "Cosmos Framework: training and serving world models",
+    "summary": "一个 Python 包覆盖训练、后训练、评估和服务，提供机器人与多相机驾驶仿真路径。",
+    "summary_en": "One Python package spans training, post-training, evaluation and serving, with paths for robot and multi-camera driving simulation.",
+    "url": "https://github.com/NVIDIA/cosmos-framework",
+    "logo": "github.png",
+    "report": "NVIDIA 的 Cosmos Framework 将世界模型训练和部署组织在一个 Python 包中，支持 Cosmos 3 模型家族。官方文档分别提供生成视频与动作、机器人及驾驶场景仿真、监督微调、强化学习、评估和服务部署入口。\n\n开发者可以从推理示例开始，再接入自有数据与评估流程；仓库还提供面向编码智能体的使用说明。代码、模型权重及运行环境需要分别按对应文档准备，不能把代码公开理解为无需 GPU 或零成本运行。\n\n它适合搭建可重复的物理 AI 实验流水线。做工程演示前，应先确认输入条件、硬件要求和评估边界，而不是只看生成视频的观感。",
+    "report_en": "NVIDIA's Cosmos Framework organizes world-model training and serving in one Python package, including the Cosmos 3 family. Its documentation separates video and action generation, robot and driving simulation, supervised fine-tuning, reinforcement learning, evaluation and deployment into practical entry points.\n\nDevelopers can start with inference examples before connecting their own datasets and evaluation pipelines. The repository also provides instructions for coding agents. Code, model checkpoints and the execution environment must each be prepared according to their documentation; public code does not imply GPU-free or cost-free operation.\n\nThe framework is relevant to reproducible physical-AI experiments. Before building an engineering demonstration, check the required inputs, hardware and evaluation scope, rather than judging suitability from generated videos alone."
+  },
+
+  {
     id: "claude-black-hole-physics",
     cat: "oss",
     added: "2026-11-19",
@@ -455,6 +504,23 @@ window.NT_HUB_ITEMS = [
 
   /* ---------------- 论文与模型（hf） ---------------- */
   {
+    "id": "real2simlab-unified-evaluation",
+    "cat": "hf",
+    "added": "2026-11-27",
+    "date": "2026-11-25",
+    "source": "Hugging Face · Real2SimLab",
+    "title": "Real2SimLab：统一评估视频到仿真",
+    "title_en": "Real2SimLab: evaluating video-to-simulation methods",
+    "summary": "接入 47 个编码智能体、5 个非智能体方法和 6 个基准；执行生成程序并沿用原基准评分。",
+    "summary_en": "Connects 47 coding agents, five non-agent methods and six benchmarks, executing generated programs with each benchmark's original scorer.",
+    "url": "https://huggingface.co/papers/2611.34849",
+    "logo": "huggingface.svg",
+    "img": "real2simlab-unified-evaluation.jpg",
+    "report": "Real2SimLab 面向从真实观测重建仿真的研究，把不同方法和基准接到统一评估平台。目前论文报告支持 47 个编码智能体、5 个非智能体方法和 6 个基准，减少每种方法分别适配每个基准的重复工作。\n\n平台实际运行生成的程序，并保留各基准原有评分器；另提供训练数据与奖励标注流水线，过滤已出现在基准中的视频，以降低数据污染风险。配套研究索引整理了近 300 篇相关论文。\n\n对 AI for CFD，值得借鉴的是可执行程序、统一记录和隔离测试数据的评估方式。该平台不能据此被视为已验证工业 CFD 精度或工程边界条件。",
+    "report_en": "Real2SimLab unifies evaluation for methods that reconstruct simulations from real observations. The paper reports support for 47 coding agents, five non-agent methods and six benchmarks, reducing the repeated integration work otherwise needed for every method-benchmark pair.\n\nThe platform executes generated programs and retains each benchmark's original scorer. It also offers a training-data and reward-annotation pipeline that filters videos already present in benchmarks to reduce contamination. An accompanying research map covers nearly 300 related papers.\n\nFor AI-for-CFD work, the transferable ideas are executable outputs, consistent evaluation records and separation of training from test data. These results do not establish industrial CFD accuracy or correct engineering boundary conditions; those require dedicated numerical and physical validation."
+  },
+
+  {
     id: "heave-ho-multi-humanoid",
     cat: "hf",
     added: "2026-11-19",
@@ -590,6 +656,23 @@ window.NT_HUB_ITEMS = [
 
   /* ---------------- 硕博留学 ---------------- */
   {
+    "id": "sjtu-chip-thermal-phd",
+    "cat": "study",
+    "added": "2026-11-27",
+    "source": "上海交大导师主页 · 课题组招生通知",
+    "source_en": "SJTU faculty profile · group recruitment notice",
+    "title": "上海交大博士招生：芯片散热与物理 AI",
+    "title_en": "SJTU PhD: chip thermal management and physical AI",
+    "summary": "招收博士 1 名，方向涵盖先进封装热管理、CPO 多物理场与物理约束 AI；欢迎相关专业硕士咨询。",
+    "summary_en": "One PhD opening in advanced-packaging thermal management, CPO multiphysics and physics-constrained AI, welcoming inquiries from relevant master's students.",
+    "when": "中国上海 · 入学年份、待遇与截止日期待课题组确认",
+    "when_en": "Shanghai, China · intake, funding and deadline to be confirmed",
+    "url": "https://icisee.sjtu.edu.cn/jiaoshiml/3583.html",
+    "report": "上海交通大学集成电路学院课题组招收博士研究生 1 名，研究先进封装热管理、光电共封装与物理约束 AI。导师官网列有 Chiplet、2.5D/3D 集成、HBM、嵌入式微流道液冷，以及多物理场协同设计等方向。\n\n欢迎集成电路、电子、光学、机械等相关专业硕士生咨询，重视数理、编程或实验基础。名额和报考背景来自课题组提供的招生通知，研究方向已与导师官网核对。\n\n适合希望把热流体建模、封装设计与机器学习结合的同学。可准备简历及成果清单，通过文末导师主页了解详情；入学年份、资助待遇与截止日期尚未提供，需向课题组确认。",
+    "report_en": "A research group in Shanghai Jiao Tong University's School of Integrated Circuits is recruiting one PhD student in advanced-packaging thermal management, co-packaged optics and physics-constrained AI. The faculty profile lists Chiplet, 2.5D/3D integration, HBM, embedded microchannel cooling and multiphysics co-design among its research areas.\n\nThe group welcomes inquiries from master's students in integrated circuits, electronics, optics, mechanical engineering and related fields, with mathematical, programming or experimental foundations. The opening and applicant background come from the group's recruitment notice; research topics were checked against the official faculty profile.\n\nThis suits candidates combining thermal-fluid modeling, packaging design and machine learning. Prepare a CV and research-output list and consult the faculty page below. Intake year, funding and deadline were not supplied and require confirmation with the group."
+  },
+
+  {
     id: "imperial-phd-ml-reacting-flow-control",
     cat: "study",
     added: "2026-11-19",
@@ -694,7 +777,24 @@ window.NT_HUB_ITEMS = [
 
   /* ---------------- 会议与竞赛 ---------------- */
   {
-    top: 4,
+    "id": "shanghai-nev-thermal-forum",
+    "cat": "contest",
+    "added": "2026-11-27",
+    "source": "法兰克福展览 · 上海汽配展",
+    "source_en": "Messe Frankfurt · Automechanika Shanghai",
+    "title": "上海热管理论坛：从汽车走向机器人",
+    "title_en": "Shanghai thermal forum: from vehicles to robots",
+    "summary": "12 月 3 日讨论热管理架构、低 GWP 冷媒、电池浸没冷却，以及车规能力向机器人的迁移。",
+    "summary_en": "On 3 December, sessions cover thermal architectures, low-GWP refrigerants, battery immersion cooling and transferring automotive capabilities to robots.",
+    "deadline": "2026-12-03",
+    "when": "12月3日 13:30–17:00 · 上海国家会展中心 M502",
+    "when_en": "3 Dec, 13:30–17:00 · NECC Shanghai, M502",
+    "url": "https://automechanika-shanghai.hk.messefrankfurt.com/shanghai/zh-cn/programme-events/technical_seminar_series/nev_thermal_management_technology_development_forum.html",
+    "report": "上海汽配展官网公布，新能源汽车热管理技术发展论坛将于 2026 年 12 月 3 日 13:30 至 17:00，在国家会展中心（上海）M502 会议室举行，页面提供会议预登记入口。\n\n议题覆盖整车热管理架构、间接式系统集成、压缩机挑战、低 GWP 冷媒，以及电池浸没式热管理。另设“具身智能的热管理命题”，讨论车规级能力如何迁移到机器人，由奇瑞墨甲参与。\n\n对热仿真与物理 AI 团队，价值在于了解真实产品的集成约束和跨行业需求。会议页面注明日程与嘉宾以现场为准，出行前应重新核实安排。",
+    "report_en": "Automechanika Shanghai lists its New Energy Vehicle Thermal Management Technology Development Forum for 3 December 2026, from 13:30 to 17:00, in room M502 at the National Exhibition and Convention Center in Shanghai. The official page provides a conference pre-registration entry.\n\nTopics include vehicle thermal architectures, indirect thermal-system integration, compressor challenges, low-GWP refrigerants and battery immersion cooling. A dedicated session involving Chery AiMOGA examines how automotive-grade thermal-management capabilities can transfer to embodied robots.\n\nFor thermal-simulation and physical-AI teams, the practical value is understanding product integration constraints and needs shared across industries. The organizer notes that the agenda and speakers remain subject to the on-site arrangements, so attendees should reconfirm details before traveling."
+  },
+
+  {
     id: "beijing-humanoid-half-marathon-2027",
     cat: "contest",
     added: "2026-11-19",
@@ -849,6 +949,60 @@ window.NT_HUB_ITEMS = [
     logo: "ctf-for-science.svg" },
 
   /* ---------------- 实习与工作（jobs） ---------------- */
+  {
+    "id": "nvidia-shanghai-gpu-performance",
+    "cat": "jobs",
+    "added": "2026-11-27",
+    "date": "2026-09-30",
+    "source": "NVIDIA 招聘",
+    "source_en": "NVIDIA Careers",
+    "title": "英伟达上海：GPU 系统性能工程师",
+    "title_en": "NVIDIA Shanghai: GPU system performance engineer",
+    "summary": "分析功耗、温度与性能约束，要求 8 年以上相关经验；覆盖芯片上电到量产阶段。",
+    "summary_en": "Analyzes power, temperature and performance constraints from first silicon to production; requires at least eight years of relevant experience.",
+    "when": "上海 · 高级岗位 · JR2026089",
+    "when_en": "Shanghai · senior role · JR2026089",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Senior-System-GPU-Performance-Engineer_JR2026089",
+    "logo": "nvidia.png",
+    "report": "NVIDIA 上海的 Senior System GPU Performance Engineer 岗位属于芯片协同设计团队，工作从首片上电延伸到量产，目标是提高 GPU 系统性能与能效，而非单纯执行跑分测试。\n\n职责包括设计实验、建立性能和功耗模型，分析计算、内存、互连、供电与温度限制，再推动固件、驱动、BIOS 或平台改进。要求相关本科或硕士背景，或同等经验；至少 8 年 GPU 性能、芯片量产或软硬件性能优化经历，并具备 Python 与其他分析或编程工具能力。\n\n它适合理解热约束如何影响持续性能、又能处理芯片遥测数据的人。纯 CFD 经历不足以覆盖岗位要求，应结合系统架构和硬件调试能力判断匹配度，申请请走原岗位页面。",
+    "report_en": "NVIDIA's Shanghai Senior System GPU Performance Engineer role sits in its Silicon Co-Design Group. Work spans first silicon through high-volume production, improving system performance and power efficiency rather than simply executing benchmarks.\n\nResponsibilities include controlled experiments, performance and power models, analysis of compute, memory, interconnect, power delivery and thermal limits, and improvements involving firmware, drivers, BIOS and platforms. Applicants need a relevant bachelor's or master's degree or equivalent experience, at least eight years in GPU performance, silicon productization or hardware-software optimization, plus Python and other analysis or programming skills.\n\nThe role suits engineers who connect thermal constraints to sustained performance and can analyze silicon telemetry. CFD experience alone does not cover its scope; system architecture and hardware-debugging skills matter. Apply through the original job page."
+  },
+  {
+    "id": "figure-mechanical-intern-2027",
+    "cat": "jobs",
+    "added": "2026-11-27",
+    "source": "Figure 招聘",
+    "source_en": "Figure Careers",
+    "title": "Figure：人形机器人机械实习生",
+    "title_en": "Figure: humanoid mechanical engineering intern",
+    "summary": "2027 冬季实习，设计和测试机器人硬件；需提交项目作品集，时薪 40–45 美元。",
+    "summary_en": "Winter 2027 internship designing and testing robot hardware; a project portfolio is required. Posted pay is USD 40–45 per hour.",
+    "when": "美国圣何塞 · 2027 冬季实习",
+    "when_en": "San Jose, California · winter 2027 internship",
+    "url": "https://job-boards.greenhouse.io/figureai/jobs/4303098006",
+    "logo": "figure.png",
+    "report": "人形机器人公司 Figure 在美国圣何塞招聘 2027 冬季机械工程实习生，参与机器人关键硬件的设计、测试和实现。官方岗位公布时薪为 40 至 45 美元，具体薪酬取决于技能与经验。\n\n工作包括三维 CAD 设计、样机测试、二维图纸与几何公差、测试台搭建和机电集成。要求相关工程专业背景，实习开始时已完成至少两年学习，并提交能说明个人贡献的项目作品集。岗位面向本科或硕士高年级学生及近期毕业生；FEA、仿真、Python 或 MATLAB 经历属于加分项。\n\n对偏机械或热设计的学生，比展示软件截图更有说服力的是完整的设计、制造、测量和迭代过程。申请前需自行核对到岗及工作资格要求。",
+    "report_en": "Humanoid-robotics company Figure is hiring a mechanical engineering intern in San Jose for winter 2027. The role develops and tests key robot hardware. The official posting lists USD 40–45 per hour, with actual compensation depending on skills and experience.\n\nTasks include 3D CAD, prototypes, 2D drawings and geometric tolerances, test stands and electromechanical integration. Applicants need relevant engineering studies, at least two completed years by the internship start, and a portfolio explaining their personal contributions. The posting targets advanced undergraduate or master's students and recent graduates. FEA, simulation, Python or MATLAB experience is a plus.\n\nFor mechanical or thermal-design students, evidence of design, fabrication, measurement and iteration is more persuasive than software screenshots alone. Candidates should verify availability and work-authorization requirements themselves before applying."
+  },
+  {
+    "id": "1x-power-systems-thermal",
+    "cat": "jobs",
+    "added": "2026-11-27",
+    "date": "2026-11-23",
+    "source": "1X 招聘",
+    "source_en": "1X Careers",
+    "title": "1X：机器人电源系统机械与热设计",
+    "title_en": "1X: mechanical and thermal design for robot power",
+    "summary": "负责 NEO 电池、充电器与 DC-DC 的结构和热管理，要求 7 年以上经验；年薪区间 20.7–25.3 万美元。",
+    "summary_en": "Owns mechanical and thermal design for NEO batteries, chargers and DC-DC systems; requires 7+ years. Listed annual salary is USD 207,000–253,000.",
+    "when": "美国 San Carlos · Staff 级 · 另有股权",
+    "when_en": "San Carlos, California · staff level · plus equity",
+    "url": "https://jobs.ashbyhq.com/1x/fb5904e5-f86d-4eff-a1c5-357861573dc6",
+    "logo": "1x.png",
+    "report": "1X 招聘电源系统 Staff Mechanical & Thermal Engineer，地点为美国 San Carlos，负责家用人形机器人 NEO 的电池包、充电器、DC-DC 转换器和配电组件。官方给出的薪资区间为每年 20.7 万至 25.3 万美元，另有股权。\n\n岗位贯穿架构、详细设计、CFD 与结构 FEA、样机验证和制造发布，要求把仿真与热电偶、热像仪等实测结果关联，并参与热降额策略。申请者需机械、热工程或相关本科或硕士背景，或同等实践经验，以及至少 7 年相关经历。\n\n这是热管理直接影响机器人持续作业能力的具体需求。适合既懂电池和功率电子散热，又能完成结构、测试及量产交付的工程师，不只是单项仿真岗位。",
+    "report_en": "1X is recruiting a Staff Mechanical & Thermal Engineer for Power Systems in San Carlos, California. The role owns battery packs, chargers, DC-DC converters and power-distribution assemblies for its NEO home humanoid. The listed annual compensation range is USD 207,000–253,000 plus equity.\n\nResponsibilities span architecture, detailed design, CFD, structural FEA, prototype validation and manufacturing release. Engineers correlate simulations with thermocouple and thermal-camera measurements and contribute to thermal-derating strategies. Requirements include a relevant bachelor's or master's degree or equivalent practical experience, and at least seven years of related work.\n\nThis is a concrete example of thermal management shaping robot operating capability. It suits engineers who combine battery and power-electronics cooling with structural design, testing and production delivery, rather than simulation expertise alone."
+  },
+
   {
     id: "nvidia-ai-aided-engineering-intern",
     cat: "jobs",
