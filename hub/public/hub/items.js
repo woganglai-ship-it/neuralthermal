@@ -13,6 +13,53 @@
 window.NT_HUB_ITEMS = [
   /* ---------------- 物理 AI 与先进计算（ai / compute） ---------------- */
   {
+    "id": "mit-human-loop-design",
+    top: 1,
+    "cat": "ai",
+    "added": "2026-11-28",
+    "source": "MIT News",
+    "title": "MIT：让工程师参与 AI 结构优化",
+    "title_en": "MIT: engineers guide AI structural design",
+    "summary": "在研究演示中，人工反馈使线性屈曲载荷提高 39%，总设计时间仅增加约 15 秒。",
+    "summary_en": "In research demonstrations, human feedback improved linear buckling load by 39%, adding about 15 seconds to total design time.",
+    "url": "https://news.mit.edu/2026/new-ai-copilot-helps-engineers-design-better-structures-1113",
+    "report": "MIT 提出一种人参与的拓扑优化方法：AI 在结构生成过程中找出值得人工干预的区域，让工程师及时调整，而不是等最终方案出来后再推倒重做。训练数据来自数千个设计上的合成人类反馈。\n\n研究演示中，方法改善了可制造性，线性屈曲载荷提高 39%，总设计时间仅增加约 15 秒。目前人工修改限于指定区域的加厚或减薄。\n\n对工程设计，这提供了把经验和制造约束融入优化过程的思路。上述提升对应论文演示，不能直接外推到任意产品，更不等于热设计性能也有同等增益。",
+    "report_en": "MIT researchers have developed a human-in-the-loop topology optimization approach. An AI model identifies regions where an engineer may want to intervene while the structure is evolving, instead of waiting for a completed design. Training uses synthetic examples of probable human feedback across thousands of designs.\n\nIn demonstrations, the approach improved manufacturability and increased linear buckling load by 39%, while adding approximately 15 seconds to total design time. Current edits make selected regions thicker or thinner.\n\nFor engineering teams, the useful idea is to bring practical judgment and manufacturing constraints into optimization as it proceeds. The reported gains belong to the demonstrated structural problems; they should not be generalized to every product or interpreted as equivalent improvements in thermal performance.",
+    "logo": "mit.svg",
+    "img": "mit-human-loop-design.jpg",
+    "date": "2026-11-13"
+  },
+  {
+    "id": "heavy-metal-acrobatics",
+    "cat": "ai",
+    "added": "2026-11-28",
+    "source": "ETH Zürich · 合作团队",
+    "title": "5 吨装载机：仿真训练学会双轮平衡",
+    "title_en": "A five-tonne loader learns two-wheel balance",
+    "summary": "强化学习策略从仿真迁移到 John Deere 332G，完成双轮行驶、转向与安全回落。",
+    "summary_en": "Simulation-trained policies transfer to a John Deere 332G for two-wheel driving, turning and controlled landing.",
+    "url": "https://sites.google.com/leggedrobotics.com/heavy-metal-acrobatics",
+    "report": "Heavy Metal Acrobatics 将强化学习用于重型工程机械。团队先在仿真中训练控制策略，再迁移到五吨 John Deere 332G 滑移装载机。\n\n机器能够抬起到双轮平衡状态，在不平地面行驶、沿指定轨迹移动、旋转和摆动铲斗，最后回落至四轮。研究重点包括液压执行系统的非线性和延迟，以及直接实机试错的危险。\n\n这说明仿真训练有望扩展到大型液压设备。但极限动作演示不等于完整工地自动驾驶能力；安全边界、载荷变化和长期可靠性仍需单独验证。",
+    "report_en": "Heavy Metal Acrobatics applies reinforcement learning to heavy construction machinery. The researchers trained policies in simulation and transferred them to an operational five-tonne John Deere 332G skid-steer loader.\n\nThe machine can rise onto two wheels, balance while driving over rough terrain, follow specified trajectories, turn and swing its bucket, then land back on four wheels. Hydraulic nonlinearities and delays make this a demanding control problem, while trial-and-error learning directly on the real machine would be dangerous.\n\nThe result extends simulation-based learning beyond lightweight robots to large hydraulic equipment. These acrobatic demonstrations do not establish general autonomous worksite capability. Safety envelopes, changing payloads and long-term reliability would still require separate validation before deployment in routine industrial operations.",
+    "source_en": "ETH Zürich · collaborating teams",
+    "date": "2026-11-11"
+  },
+  {
+    "id": "nvidia-vera-cpu-racks",
+    "cat": "compute",
+    "added": "2026-11-28",
+    "source": "NVIDIA",
+    "title": "Vera CPU 机架瞄准内存密集型仿真",
+    "title_en": "Vera CPU racks target memory-intensive simulation",
+    "summary": "液冷机架集成 192 颗 CPU，聚合峰值内存带宽超过 200 TB/s，预计 2027 年初供货。",
+    "summary_en": "A liquid-cooled rack combines 192 CPUs and over 200 TB/s of aggregate peak memory bandwidth; availability is expected in early 2027.",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-expands-vera-cpu-platform-to-accelerate-scientific-discovery",
+    "report": "NVIDIA 发布面向科学计算的 Vera CPU 机架方案，将 192 颗 CPU 与 InfiniBand 网络结合，采用液冷设计，聚合峰值内存带宽超过 200 TB/s。\n\n平台面向气候、分子模拟等数据密集型工作负载，计划由合作厂商在 2027 年初开始供货，公告不代表已经普遍交付。\n\n对 CFD 团队，值得关注的是内存与通信瓶颈，以及相应的供电、冷却条件。NT 判断，选型应以自己的网格、求解器和扩展性测试为依据，不能只看芯片数或峰值带宽；硬件指标也不能替代整体成本比较。",
+    "report_en": "NVIDIA has announced a Vera CPU rack platform for scientific computing. The liquid-cooled system combines 192 CPUs with InfiniBand networking and provides more than 200 TB/s of aggregate peak memory bandwidth. It targets data-intensive workloads such as climate and molecular simulation, with partner availability expected in early 2027.\n\nNT view: CFD teams should assess memory and communication bottlenecks alongside the power and cooling requirements of the complete system. A procurement decision needs measurements using the intended meshes, solvers and scaling patterns. Processor counts and aggregate peak bandwidth cannot establish application throughput or end-to-end cost on their own. The announced schedule is an expectation, rather than evidence that systems are already widely deployed.",
+    "logo": "nvidia.png",
+    "date": "2026-11-16"
+  },
+  {
     "id": "mit-bounded-chaotic-ai",
     "cat": "ai",
     "added": "2026-11-27",
@@ -30,7 +77,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "cosmos-interactive-world-simulation",
-    top: 1,
     "cat": "ai",
     "added": "2026-11-27",
     "date": "2026-11-04",
@@ -48,6 +94,7 @@ window.NT_HUB_ITEMS = [
 
   {
     id: "mit-flying-microrobot-onboard-autonomy",
+    top: 4,
     cat: "ai",
     added: "2026-11-19",
     date: "2026-11-18",
@@ -80,6 +127,7 @@ window.NT_HUB_ITEMS = [
     logo: "nvidia.png" },
   {
     id: "ecolab-coolit-chx3000-smart-cdu",
+    top: 3,
     cat: "compute",
     added: "2026-11-19",
     date: "2026-11-16",
@@ -96,6 +144,7 @@ window.NT_HUB_ITEMS = [
     logo: "coolit.svg" },
   {
     id: "compal-rubin-rack-liquid-cooling",
+    top: 5,
     cat: "compute",
     added: "2026-11-19",
     date: "2026-11-18",
@@ -112,7 +161,6 @@ window.NT_HUB_ITEMS = [
     logo: "compal.png" },
   {
     id: "genesis-ai-500m-series-a",
-    top: 5,
     cat: "ai",
     added: "2026-11-18",
     date: "2026-11-17",
@@ -128,7 +176,6 @@ window.NT_HUB_ITEMS = [
     logo: "genesis-ai.png" },
   {
     id: "amd-lux-sc26-top500",
-    top: 3,
     cat: "compute",
     added: "2026-11-18",
     date: "2026-11-16",
@@ -154,7 +201,7 @@ window.NT_HUB_ITEMS = [
     report_en: "MIT News reported on November 12 that Noelle Selin's group has a new way to train climate emulators, fast AI stand-ins for full Earth system models that run a scenario in seconds. The paper, \"Optimal scenario design for climate emulation\", appears in PNAS.\n\nEmulators are usually trained on six to eight realistic emission scenarios, each run through an Earth system model that can take months on a supercomputer cluster. The new method starts from an arbitrary scenario on a simple climate model and iteratively updates the training data until emulator error falls below a threshold, so the full model only needs to run once. The resulting scenarios contain sharp oscillations and look unrealistic, yet the emulator predicted unseen scenarios, including a local policy cutting one pollutant while others rise, where traditional emulators failed.\n\nFor CFD and thermal surrogates the lesson is similar: design training data for generalization, not realism. Validation so far uses a simple climate model.",
     img: "mit-climate-emulator-single-run.jpg" },
   { id: "nvidia-groot-2-isaac-lab",
-    top: 4, cat: "ai", added: "2026-11-18", date: "2026-11-09", source: "NVIDIA Blog",
+    cat: "ai", added: "2026-11-18", date: "2026-11-09", source: "NVIDIA Blog",
     title: "英伟达开放 GR00T 2 世界动作模型",
     summary: "GR00T 2 在 50 项任务上每项仅用 1 次示范平均成功率 71%，5 次示范升至 95%；Isaac Lab 3.0 结合 Newton 物理引擎，训练吞吐最高为 2.3 版的 2.5 倍。",
     title_en: "NVIDIA opens GR00T 2 world action model and Isaac Lab 3.0 at CoRL",
@@ -184,7 +231,7 @@ window.NT_HUB_ITEMS = [
     report_en: "Japan's Preferred Networks (PFN) and Korean custom-silicon firm SEMIFIVE announced on November 16 that they are developing the MN-Core L2000 series of AI inference chips, shown jointly at PFN's SC26 booth (#4606).\n\nThe L2000 succeeds the MN-Core L1000, scheduled for release in 2027. It stacks MN-Core logic dies and DRAM vertically in 3D, targeting more than twice the L1000's memory bandwidth, with tape-out planned for Q1 2027. PFN handles architecture and logic design; SEMIFIVE handles implementation and supply chain across DRAM, volume manufacturing, advanced packaging and test, its first full-scale 3D-IC project. The logic die uses Samsung Foundry. Japan's Acquisition, Technology & Logistics Agency funds the work for FY2024 to FY2028.\n\nPFN CEO Daisuke Okanohara notes that 3D stacking is harder than conventional chips in power, heat dissipation and yield. Heat flow through logic-under-DRAM stacks is a core packaging thermal problem, so 3D-IC thermal modelers should follow this project.",
     img: "pfn-semifive-mn-core-l2000.jpg" },
   { id: "nvidia-announces-rubin-hpc-new",
-    top: 2, cat: "compute", added: "2026-11-18", date: "2026-11-16", source: "NVIDIA Blog",
+    cat: "compute", added: "2026-11-18", date: "2026-11-16", source: "NVIDIA Blog",
     title: "NVIDIA 发布 Rubin HPC：面向科学与工程仿真的新 GPU",
     summary: "NVIDIA 在 SC26 发布 Vera Rubin 平台中的 Rubin HPC，单颗 GPU 超过 50,000 个 CUDA 核心，面向仿真、工程与数据分析，预计 2028 年推出。",
     title_en: "NVIDIA announces Rubin HPC, a new GPU for science and engineering simulation",
@@ -345,6 +392,23 @@ window.NT_HUB_ITEMS = [
 
   /* ---------------- 开源工具（oss） ---------------- */
   {
+    "id": "jax-fluids-differentiable-cfd",
+    top: 2,
+    "cat": "oss",
+    "added": "2026-11-28",
+    "source": "TUM · JAX-Fluids",
+    "title": "JAX-Fluids：可微分的三维 CFD 工具",
+    "title_en": "JAX-Fluids: differentiable three-dimensional CFD",
+    "summary": "工具选读：可压缩单相与两相流求解，支持自动微分；最近正式版本 v0.2.1 发布于 2025 年。",
+    "summary_en": "Tool spotlight: compressible single- and two-phase flow with automatic differentiation. The latest formal release, v0.2.1, dates to 2025.",
+    "url": "https://github.com/tumaer/JAXFLUIDS",
+    "report": "JAX-Fluids 是基于 JAX 的可微分 CFD 工具，用于三维可压缩单相与两相流。采用笛卡尔网格有限体积离散和显式时间推进，可在 CPU、GPU 和 TPU 上运行。\n\n项目提供多种重构、通量与界面处理方法，并能通过自动微分连接流动求解与参数优化。本次为工具选读；正式版本 v0.2.1 的发布日期为 2025 年 3 月 21 日，并非今日新发版。\n\n对 AI for CFD，价值在于把物理求解器纳入学习和反问题流程。工业应用仍需检查边界条件、可用物理模型、梯度质量和计算成本。",
+    "report_en": "JAX-Fluids is a differentiable CFD package built with JAX for three-dimensional compressible single-phase and two-phase flows. It uses finite-volume discretization on Cartesian grids and explicit time integration, with execution on CPUs, GPUs and TPUs.\n\nThe repository provides multiple reconstruction, flux and interface treatments. Automatic differentiation can connect the flow solver with parameter optimization and learning workflows. This is a curated tool spotlight: its latest formal release, v0.2.1, was published on March 21, 2025, rather than being a new release today.\n\nFor AI for CFD, the attraction is a physics solver that can participate in inverse problems and training. Suitability for an industrial case still depends on supported boundary conditions, physical models, gradient quality and computational cost.",
+    "logo": "github.png",
+    "img": "jax-fluids-differentiable-cfd.jpg",
+    "date": "2025-03-21"
+  },
+  {
     "id": "cosmos-framework-training-serving",
     "cat": "oss",
     "added": "2026-11-27",
@@ -503,6 +567,22 @@ window.NT_HUB_ITEMS = [
     img: "google-datacenter-water-usage-redaction.jpg" },
 
   /* ---------------- 论文与模型（hf） ---------------- */
+  {
+    "id": "shownow-responsive-world-models",
+    "cat": "hf",
+    "added": "2026-11-28",
+    "source": "Show Lab · Hugging Face",
+    "title": "ShowNow：提前推演，缩短交互等待",
+    "title_en": "ShowNow reduces world-model interaction latency",
+    "summary": "单张 H100 运行 5B 模型；ViZDoom 实验中输入到画面的中位延迟由 620 ms 降至 208 ms。",
+    "summary_en": "A 5B model runs on one H100; median input-to-display latency falls from 620 ms to 208 ms in the ViZDoom experiment.",
+    "url": "https://huggingface.co/papers/2611.34693",
+    "report": "ShowNow 针对交互世界模型的响应延迟：播放时提前计算多种动作对应的未来，用户输入到来后尽快选择并输出，避免等待完整视频块重新生成。\n\n论文报告，五十亿参数模型在单张 H100 上以 480p、16 FPS 运行，准备八种未来。在 ViZDoom 对比实验中，相对原生分块基线，输入到显示的中位延迟从 620 ms 降至 208 ms。\n\n这类调度可改善交互等待体验，但会涉及分支计算成本、画质和长时一致性权衡。游戏场景的低延迟结果，不能直接作为机器人闭环控制或物理精度的证明。",
+    "report_en": "ShowNow addresses responsiveness in interactive world models by preparing possible action-conditioned futures while the current segment plays. When an input arrives, the system can commit to a prepared continuation instead of waiting for a complete video block to be generated from scratch.\n\nThe paper reports a five-billion-parameter model running at 480p and 16 FPS on one H100, with eight prepared futures. In its ViZDoom experiment, median input-to-display latency decreases from 620 ms to 208 ms relative to the native block-based baseline.\n\nThis scheduling approach is relevant to the experience of interactive simulation, with trade-offs in branch computation, visual fidelity and long-term consistency. Lower latency in a game environment is not evidence of physical accuracy or validated closed-loop robot control.",
+    "logo": "huggingface.svg",
+    "img": "shownow-responsive-world-models.jpg",
+    "date": "2026-11-25"
+  },
   {
     "id": "real2simlab-unified-evaluation",
     "cat": "hf",
@@ -777,6 +857,23 @@ window.NT_HUB_ITEMS = [
 
   /* ---------------- 会议与竞赛 ---------------- */
   {
+    "id": "idcc-cool-aidc-2026",
+    "cat": "contest",
+    "added": "2026-11-28",
+    "source": "IDCC2026 · 中国 IDC 圈",
+    "title": "12 月 10 日北京：智算液冷论坛",
+    "title_en": "Beijing: COOL-AIDC liquid-cooling forum, Dec 10",
+    "summary": "官方议程聚焦芯片热管理、高密数据中心和 MW 级液冷超节点，下午 14:00–16:20。",
+    "summary_en": "The official 14:00–16:20 agenda covers chip thermal management, dense data centers and megawatt-scale liquid-cooled supernodes.",
+    "url": "https://idcc.idcquan.com/programme/ses-3/",
+    "report": "IDCC2026 中国智算液冷产业发展论坛暨 COOL-AIDC 论坛定于 12 月 10 日在北京举行。官方议程为 14:00–16:20，报名入口提供微信小程序二维码。\n\n议题从高性能芯片热管理延伸到高密数据中心散热、仿生射流与液态金属、一体化液冷方案，以及 MW 级原生液冷超节点架构。大会提示，议程与拟邀嘉宾以正式发布为准。\n\n对热管理研发人员，这是从芯片到机架、设施侧的技术观察线。适合围绕冷却边界、系统效率和规模化运维准备问题；本文日期为会议日，不将其写成报名截止日。",
+    "report_en": "The IDCC2026 China Intelligent Computing Liquid Cooling Industry Development Forum, also titled COOL-AIDC, is scheduled for December 10 in Beijing. Its current official programme runs from 14:00 to 16:20, and registration is accessible through the organizer’s WeChat mini-program QR code.\n\nTopics range from high-performance chip thermal management and dense data-center cooling to biomimetic jets, liquid metals, integrated cooling solutions and megawatt-scale liquid-cooled supernodes. The organizer notes that the programme and invited speakers remain subject to formal confirmation.\n\nFor thermal engineers, the agenda connects chip-level challenges with rack and facility operations. It offers a useful basis for questions about cooling boundaries, efficiency and deployment at scale. December 10 is the event date, not a stated registration deadline.",
+    "source_en": "IDCC2026 · China IDC Circle",
+    "deadline": "2026-12-10",
+    "when": "2026-12-10 · 北京 · 14:00–16:20",
+    "when_en": "Dec 10, 2026 · Beijing · 14:00–16:20"
+  },
+  {
     "id": "shanghai-nev-thermal-forum",
     "cat": "contest",
     "added": "2026-11-27",
@@ -949,6 +1046,57 @@ window.NT_HUB_ITEMS = [
     logo: "ctf-for-science.svg" },
 
   /* ---------------- 实习与工作（jobs） ---------------- */
+  {
+    "id": "nvidia-cosmos-infrastructure-intern",
+    "cat": "jobs",
+    "added": "2026-11-28",
+    "source": "NVIDIA Careers",
+    "title": "英伟达上海：Cosmos 基础设施实习",
+    "title_en": "NVIDIA Shanghai: Cosmos infrastructure internship",
+    "summary": "面向本科、硕士和博士在读生；连接训练、推理、仿真与机器人交互。",
+    "summary_en": "Open to enrolled bachelor’s, master’s and PhD students; connects training, inference, simulation and robot interaction.",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/AI-Infrastructure-and-Frameworks-Intern--Cosmos-Lab---2027_JR2029468",
+    "report": "英伟达 Cosmos Lab 在上海招聘 2027 年 AI 基础设施与框架实习生，面向世界基础模型与机器人策略的训练及后训练系统。项目将依据实习生经验和实习时长确定范围。\n\n工作包括分布式训练、低精度计算、训练与推理权重同步，以及仿真或实机交互、经验采集、奖励计算和评估流程的连接。要求计算机、计算机工程、电子工程等相关专业本科、硕士或博士在读，Python 与调试能力扎实，并在训练、强化学习、仿真集成或推理基础设施至少一项有实践。\n\n官方明确课程、研究、开源和实习经历均可，不要求同时掌握全部方向或用过大型 GPU 集群。适合能用吞吐、延迟和显存数据说明优化效果的申请者。岗位未公开薪酬及申请截止日，请通过原文职位页自行申请。",
+    "report_en": "NVIDIA’s Cosmos Lab in Shanghai is recruiting a 2027 AI Infrastructure and Frameworks Intern for training and post-training systems supporting world foundation models and robot policies. The project scope depends on experience and internship duration.\n\nResponsibilities include distributed and low-precision training, weight synchronization, and pipelines connecting simulation or robots with experience collection, rewards and evaluation. Applicants must be pursuing a relevant bachelor’s, master’s or doctoral degree, have strong Python and debugging skills, and practical experience in at least one relevant infrastructure area.\n\nThe posting explicitly accepts coursework, research, open-source and internship experience; experience in every area or access to large GPU clusters is not required. Applicants should demonstrate measured throughput, latency or memory improvements. No salary or application deadline is stated. Apply directly through the official posting.",
+    "logo": "nvidia.png",
+    "when": "2027 实习 · 中国",
+    "when_en": "2027 internship · China",
+    "date": "2026-11-07"
+  },
+  {
+    "id": "nvidia-driving-rl-intern",
+    "cat": "jobs",
+    "added": "2026-11-28",
+    "source": "NVIDIA Careers",
+    "title": "英伟达：自动驾驶强化学习实习",
+    "title_en": "NVIDIA: autonomous-driving RL internship",
+    "summary": "上海、北京或深圳；硕博在读，研究决策规划、仿真训练与实时部署。",
+    "summary_en": "Shanghai, Beijing or Shenzhen; master’s and PhD students work on planning, simulation training and real-time deployment.",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Reinforcement-Learning-Intern---2027_JR2029243-1",
+    "report": "英伟达招聘 2027 年强化学习实习生，主地点为上海，官方详情同时列出北京和深圳。方向是自动驾驶决策与轨迹规划，将深度强化学习研究连接到车辆软件栈。\n\n职责包括实现强化学习算法、扩展仿真和训练流程，在城市模拟场景中与模仿学习及传统方法比较，并研究车端实时部署。要求计算机、机器人、电子工程等相关专业硕士或博士在读，理解策略梯度、Actor-Critic 和基于模型的强化学习，具有 PyTorch 或 TensorFlow 项目经验，熟练 Python，并了解 C++。\n\n生成模型、世界模型、分布偏移与安全约束经验是加分项。适合有可复现实验、能解释失败场景和基线差异的申请者。岗位没有公开薪资、实习周期或申请截止日，具体安排需与招聘方确认。",
+    "report_en": "NVIDIA is recruiting a 2027 Reinforcement Learning Intern for autonomous-driving decision-making and trajectory planning. Shanghai is the primary location, with Beijing and Shenzhen also listed in the official details.\n\nWork includes implementing RL algorithms, expanding training pipelines and simulation environments, benchmarking against imitation-learning and traditional baselines, and optimizing policies for real-time automotive deployment. Applicants must be pursuing a relevant master’s or PhD degree, understand policy gradients, actor-critic and model-based RL, and have practical PyTorch or TensorFlow experience. Strong Python and foundational C++ familiarity are required.\n\nGenerative models, world models, distribution shift and safety constraints are useful additional experience. Reproducible experiments and clear analysis of failure cases would make relevant application evidence. The posting does not state compensation, internship duration or an application deadline; confirm arrangements with the employer.",
+    "logo": "nvidia.png",
+    "when": "2027 实习 · 中国",
+    "when_en": "2027 internship · China",
+    "date": "2026-11-07"
+  },
+  {
+    "id": "nvidia-neural-reconstruction-intern",
+    "cat": "jobs",
+    "added": "2026-11-28",
+    "source": "NVIDIA Careers",
+    "title": "英伟达上海：神经重建与渲染实习",
+    "title_en": "NVIDIA Shanghai: neural reconstruction internship",
+    "summary": "硕博在读；用 3D Gaussian Splatting 等方法，把实景转成可编辑的机器人仿真环境。",
+    "summary_en": "For master’s and PhD students: turn real captures into editable robot simulation environments using methods such as 3D Gaussian Splatting.",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Software-Engineering-Intern--Neural-Reconstruction-and-Rendering---2027_JR2029925",
+    "report": "英伟达上海 Real2Sim 团队招聘 2027 年神经重建与渲染软件工程实习生，将真实采集数据转成准确、可编辑的机器人仿真环境，参与 NuRec 与 Isaac Sim 工作流。\n\n工作涉及高斯优化、采样与几何学习，修补缺失表面和伪影，探索表面提取、材质估计及重打光。评估指标不仅是新视角画质，还包括几何精度、跨视角与时间一致性、运行时间和 GPU 显存。\n\n要求相关专业硕士或博士在读，具备 Python、PyTorch、GPU 模型研究经验，以及三维高斯、神经渲染或多视图重建项目。三维几何、相机模型、数值优化基础重要；CUDA、OpenUSD 与 Isaac Sim 经验加分。适合能够复现论文并量化仿真可用性的申请者，薪酬及截止日期未公布。",
+    "report_en": "NVIDIA’s Shanghai Real2Sim team is recruiting a 2027 Software Engineering Intern in Neural Reconstruction and Rendering. The role turns real-world captures into accurate, editable robot simulation environments within NuRec and Isaac Sim workflows.\n\nTasks include Gaussian optimization, sampling and geometry-aware learning, repairing incomplete surfaces and artifacts, and exploring surface extraction, material estimation and relighting. Evaluation covers geometry, novel-view quality, cross-view and temporal consistency, runtime and GPU memory, rather than visual appeal alone.\n\nApplicants must be pursuing a relevant master’s or doctoral degree and have Python, PyTorch and GPU research experience, plus projects in Gaussian splatting, neural rendering or multi-view reconstruction. Geometry, camera models and numerical optimization are important foundations; CUDA, OpenUSD and Isaac Sim are useful extras. Reproducible research and quantified simulation usefulness are relevant evidence. Compensation and a deadline are not specified.",
+    "logo": "nvidia.png",
+    "when": "2027 实习 · 中国",
+    "when_en": "2027 internship · China",
+    "date": "2026-11-13"
+  },
   {
     "id": "nvidia-shanghai-gpu-performance",
     "cat": "jobs",
