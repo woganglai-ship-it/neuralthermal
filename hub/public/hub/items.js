@@ -13,8 +13,39 @@
 window.NT_HUB_ITEMS = [
   /* ---------------- 物理 AI 与先进计算（ai / compute） ---------------- */
   {
-    "id": "mit-human-loop-design",
+    "id": "xpeng-turing-iron",
     top: 1,
+    "cat": "ai",
+    "added": "2026-11-29",
+    "date": "2026-11-25",
+    "source": "XPENG",
+    "title": "小鹏：把认知、控制与机器人身体连起来",
+    "title_en": "XPENG connects cognition, control and robot hardware",
+    "summary": "IRON 公布 76 个自由度、逾 1,500 个触觉点；门店训练计划于 2027 年一季度开始。",
+    "summary_en": "IRON is described with 76 degrees of freedom and over 1,500 tactile points; store-assistant training is planned for Q1 2027.",
+    "url": "https://www.xpeng.com/pressroom/news/01a212b0d830a1e838d68a02a2110174",
+    "report": "小鹏在 AI Day 发布图灵物理 AI 架构，把身体底层控制、实时响应和高层任务规划连接起来，供汽车与人形机器人共用。\n\n官方介绍，IRON 具有 76 个自由度、超过 1,500 个触觉感知点，搭载三颗图灵 AI 芯片。门店助理训练计划于 2027 年一季度启动，正式公开发布目标为二季度，均不是当前已完成的部署。\n\nNT 关注计算、执行和身体状态能否形成可靠闭环。对热管理团队，持续运算与关节工作会共同影响系统边界；这是工程观察，公告并未给出整机热功耗或散热验证数据。",
+    "report_en": "XPENG introduced its Turing Physical AI Architecture at AI Day, connecting low-level body control, real-time responses and higher-level task planning. The company presents it as a shared technical foundation for intelligent vehicles and humanoid robots.\n\nAccording to the announcement, IRON has 76 degrees of freedom, more than 1,500 tactile sensing points and three Turing AI chips. Store-assistant training is planned for the first quarter of 2027, with an official public release targeted for the second quarter; these are future milestones.\n\nNT view: the engineering question is how reliably computing, actuation and body-state feedback work together. Sustained computing and joint operation also matter to thermal design. That is our interpretation, not a published thermal result: the announcement provides no whole-robot heat-load or cooling-validation data.",
+    "img": "xpeng-turing-iron.jpg"
+  },
+  {
+    "id": "asus-gallop-factory-learning",
+    top: 2,
+    "cat": "ai",
+    "added": "2026-11-29",
+    "date": "2026-11-13",
+    "source": "ASUS",
+    "title": "华硕 Gallop：从一个真实工位验证机器人",
+    "title_en": "ASUS Gallop starts with one real factory workstation",
+    "summary": "主板配件包装涉及 15 个小零件；20 秒内 99.5% 成功率是目标，并非公布的实测成绩。",
+    "summary_en": "The packing station involves 15 small parts. A 99.5% success rate within 20 seconds is a target, not a reported achieved result.",
+    "url": "https://press.asus.com/blog/factory-proven-physical-ai-asus-gallop-humanoid-robot",
+    "report": "华硕介绍 Gallop 的研发路径：先在自家电子制造工厂学习主板配件包装，结合工人示范、仿真变化和实机练习。\n\n该工位涉及 15 个小零件，目标是 20 秒内达到 99.5% 成功率，官方没有给出当前达成值。现阶段采用固定底座双臂与单台 Jetson AGX Thor，客户试点计划在 2027 年开展。\n\nNT 认为，值得借鉴的是按节拍、质量和干预次数定义验收，而不是只展示一次成功。对长期运行，还应另行评估计算与执行器的温升、性能稳定性和维护需求，公告未验证这些指标。",
+    "report_en": "ASUS describes Gallop as a robot programme grounded in a real motherboard-accessory packing station at its own electronics manufacturing plant. Worker demonstrations, simulation variations and hands-on robot practice form the learning loop.\n\nThe station involves 15 small parts. The stated target is 99.5% success within 20 seconds; the article does not disclose the current achieved rate. Gallop currently uses a fixed base, two arms and one Jetson AGX Thor computer, with customer pilots planned for 2027.\n\nNT view: acceptance criteria based on cycle time, quality and human intervention are more informative than a single successful demonstration. Long-running operation also calls for separate assessment of computing and actuator temperatures, performance stability and maintenance. Those thermal and reliability outcomes are not established by this announcement.",
+    "img": "asus-gallop-factory-learning.jpg"
+  },
+  {
+    "id": "mit-human-loop-design",
     "cat": "ai",
     "added": "2026-11-28",
     "source": "MIT News",
@@ -77,6 +108,7 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "cosmos-interactive-world-simulation",
+    top: 3,
     "cat": "ai",
     "added": "2026-11-27",
     "date": "2026-11-04",
@@ -94,7 +126,6 @@ window.NT_HUB_ITEMS = [
 
   {
     id: "mit-flying-microrobot-onboard-autonomy",
-    top: 4,
     cat: "ai",
     added: "2026-11-19",
     date: "2026-11-18",
@@ -127,7 +158,6 @@ window.NT_HUB_ITEMS = [
     logo: "nvidia.png" },
   {
     id: "ecolab-coolit-chx3000-smart-cdu",
-    top: 3,
     cat: "compute",
     added: "2026-11-19",
     date: "2026-11-16",
@@ -144,7 +174,6 @@ window.NT_HUB_ITEMS = [
     logo: "coolit.svg" },
   {
     id: "compal-rubin-rack-liquid-cooling",
-    top: 5,
     cat: "compute",
     added: "2026-11-19",
     date: "2026-11-18",
@@ -176,6 +205,7 @@ window.NT_HUB_ITEMS = [
     logo: "genesis-ai.png" },
   {
     id: "amd-lux-sc26-top500",
+    top: 5,
     cat: "compute",
     added: "2026-11-18",
     date: "2026-11-16",
@@ -231,6 +261,7 @@ window.NT_HUB_ITEMS = [
     report_en: "Japan's Preferred Networks (PFN) and Korean custom-silicon firm SEMIFIVE announced on November 16 that they are developing the MN-Core L2000 series of AI inference chips, shown jointly at PFN's SC26 booth (#4606).\n\nThe L2000 succeeds the MN-Core L1000, scheduled for release in 2027. It stacks MN-Core logic dies and DRAM vertically in 3D, targeting more than twice the L1000's memory bandwidth, with tape-out planned for Q1 2027. PFN handles architecture and logic design; SEMIFIVE handles implementation and supply chain across DRAM, volume manufacturing, advanced packaging and test, its first full-scale 3D-IC project. The logic die uses Samsung Foundry. Japan's Acquisition, Technology & Logistics Agency funds the work for FY2024 to FY2028.\n\nPFN CEO Daisuke Okanohara notes that 3D stacking is harder than conventional chips in power, heat dissipation and yield. Heat flow through logic-under-DRAM stacks is a core packaging thermal problem, so 3D-IC thermal modelers should follow this project.",
     img: "pfn-semifive-mn-core-l2000.jpg" },
   { id: "nvidia-announces-rubin-hpc-new",
+    top: 4,
     cat: "compute", added: "2026-11-18", date: "2026-11-16", source: "NVIDIA Blog",
     title: "NVIDIA 发布 Rubin HPC：面向科学与工程仿真的新 GPU",
     summary: "NVIDIA 在 SC26 发布 Vera Rubin 平台中的 Rubin HPC，单颗 GPU 超过 50,000 个 CUDA 核心，面向仿真、工程与数据分析，预计 2028 年推出。",
@@ -392,8 +423,22 @@ window.NT_HUB_ITEMS = [
 
   /* ---------------- 开源工具（oss） ---------------- */
   {
+    "id": "phiflow-differentiable-simulation",
+    "cat": "oss",
+    "added": "2026-11-29",
+    "date": "2025-08-02",
+    "source": "TUM · PhiFlow",
+    "title": "PhiFlow：把流体与热仿真接入机器学习",
+    "title_en": "PhiFlow connects physics simulation with machine learning",
+    "summary": "工具选读：支持 NumPy、PyTorch、JAX 与 TensorFlow；最近正式版本 3.4.0 发布于 2025 年。",
+    "summary_en": "Tool spotlight: supports NumPy, PyTorch, JAX and TensorFlow. The latest formal release, 3.4.0, dates to 2025.",
+    "url": "https://github.com/tum-pbs/PhiFlow",
+    "report": "PhiFlow 是面向优化和机器学习的开源物理仿真工具，主要使用 Python，可结合 NumPy、PyTorch、JAX 或 TensorFlow，连接学习模型与物理求解。\n\n官方示例覆盖流体尾迹、烟羽、热传导和反应扩散等问题。自动微分可用于端到端优化。本次为工具选读，正式版 3.4.0 发布于 2025-08-02，并非今日发布。\n\n对 AI for CFD，它适合原型研究、参数反演和可微仿真实验。工业应用仍需针对网格、边界条件、求解精度和梯度稳定性验证，示例成功不等于工程认证。",
+    "report_en": "PhiFlow is an open-source physics simulation toolkit designed for optimization and machine learning. Written mainly in Python, it works with NumPy, PyTorch, JAX and TensorFlow, allowing learned models and physical solvers to participate in the same computational workflow.\n\nIts official examples include wakes, smoke plumes, heat flow and reaction-diffusion problems. Automatic differentiation from supported learning backends enables end-to-end optimization. This is a tool spotlight: the latest formal release, version 3.4.0, was published on August 2, 2025, rather than today.\n\nFor AI for CFD, it is relevant to research prototypes, inverse problems and differentiable simulation. Industrial use still requires validation of meshes, boundary conditions, solution accuracy and gradient stability. Successfully running a demonstration is not engineering qualification.",
+    "logo": "github.png"
+  },
+  {
     "id": "jax-fluids-differentiable-cfd",
-    top: 2,
     "cat": "oss",
     "added": "2026-11-28",
     "source": "TUM · JAX-Fluids",
@@ -567,6 +612,39 @@ window.NT_HUB_ITEMS = [
     img: "google-datacenter-water-usage-redaction.jpg" },
 
   /* ---------------- 论文与模型（hf） ---------------- */
+  {
+    "id": "trr-robot-thermal-history",
+    "cat": "hf",
+    "added": "2026-11-29",
+    "date": "2026-11-16",
+    "source": "北京理工大学 · TRR",
+    "title": "TRR：机器人操作也要记住热历史",
+    "title_en": "TRR brings thermal history into robot simulation",
+    "summary": "六类任务、4,448 条配对轨迹，比较静态温度场与动态传热对机器人操作的影响。",
+    "summary_en": "Six tasks and 4,448 paired trajectories compare fixed temperature fields with evolving heat transfer during robot interaction.",
+    "url": "https://beveryang.github.io/TRR-Thermal-Renderer-for-Robot/",
+    "report": "北京理工大学团队提出 TRR，为机器人与接触物体维护具有空间及深度分布的热状态，模拟接触、搬运和分离后的传热，并同步输出可见光与热红外观测。\n\n论文构建六类任务、2,224 组静态与动态对照，共 4,448 条轨迹。在特定学习实验中，可见热历史将安全接触位置选择率从 75.0% 提高至 91.7%；结果限于研究设置。\n\nNT 关注的是余热和内部储热如何改变下一次抓取，不只看表面温度。该方向连接热仿真与具身策略，应用前需验证材料参数、接触换热及传感误差，不能直接当作工业安全保证。",
+    "report_en": "Researchers at Beijing Institute of Technology propose TRR, a thermal interaction engine that maintains spatially and depth-resolved thermal states for robots and contacted objects. It models contact, transport and separation while producing synchronized visible-light and thermal observations.\n\nThe paper describes six tasks with 2,224 static–dynamic pairs, totaling 4,448 trajectories. In a dedicated learning experiment, visible thermal history improves safe contact-site selection from 75.0% to 91.7%. These results belong to the reported research setting.\n\nNT view: residual heat and internal heat storage can change a later grasp even when current surface temperatures look similar. This connects thermal simulation with embodied policies. Practical use still needs validation of material properties, contact heat transfer and sensing errors; the reported benchmark is not an industrial safety guarantee.",
+    "source_en": "Beijing Institute of Technology · TRR",
+    "logo": "arxiv.svg"
+  },
+  {
+    "id": "boundary-aware-robot-policy",
+    "cat": "hf",
+    "added": "2026-11-29",
+    "date": "2026-11-24",
+    "source": "Hugging Face · 作者论文",
+    "title": "机器人智能体：何时把任务交给控制策略",
+    "title_en": "Learning when an agent should hand off to a robot policy",
+    "summary": "RoboTwin 2.0 随机场景报告 98.4% 成功率，重点是明确并扩大策略可以接手的状态范围。",
+    "summary_en": "The paper reports 98.4% success in randomized RoboTwin 2.0 scenes by explicitly shaping and expanding policy handoff boundaries.",
+    "url": "https://huggingface.co/papers/2611.32238",
+    "report": "Boundary-Aware Policy Learning 研究智能体与控制策略的交接。策略通常只在有限的初始状态范围内可靠，智能体若在范围外调用它，仍可能失败。\n\n方法先用多种起始姿态的接触片段训练策略，形成明确的接手边界，再利用成功运行数据扩大边界。论文在 RoboTwin 2.0 随机场景报告 98.4% 成功率，并比较调用成本与执行时间。\n\nNT 认为，这提醒我们把能力适用范围作为接口的一部分。结果来自指定仿真基准，不代表实机任意状态都能接手；工程应用需检验状态误差与越界处理。",
+    "report_en": "Boundary-Aware Policy Learning studies the handoff between a reasoning agent and a learned robot-control policy. A policy may be reliable only within a limited set of starting states; invoking it outside that region can fail even when the agent’s high-level plan is reasonable.\n\nThe method first trains on contact segments with diverse starting poses to create an explicit handoff boundary, then uses successful system rollouts to expand it. The paper reports 98.4% success in randomized RoboTwin 2.0 scenes and evaluates API costs and execution time.\n\nNT view: a component’s operating envelope should be part of its interface. These benchmark results do not establish reliable handoffs from arbitrary real-world states. Engineering deployment still requires assessment of state-estimation errors and behavior outside the learned boundary.",
+    "source_en": "Hugging Face · author paper",
+    "logo": "huggingface.svg",
+    "img": "boundary-aware-robot-policy.jpg"
+  },
   {
     "id": "shownow-responsive-world-models",
     "cat": "hf",
@@ -857,6 +935,24 @@ window.NT_HUB_ITEMS = [
 
   /* ---------------- 会议与竞赛 ---------------- */
   {
+    "id": "beijing-edge-ai-forum",
+    "cat": "contest",
+    "added": "2026-11-29",
+    "date": "2026-11-10",
+    "source": "中国互联网协会",
+    "title": "12 月 2 日北京：边缘智能应用论坛",
+    "title_en": "Beijing edge-intelligence forum on December 2",
+    "summary": "关注具身智能、端侧模型和云边端协同；地点为中关村展示中心会议中心万春厅。",
+    "summary_en": "Focuses on embodied AI, edge models and cloud–edge coordination at Wanchun Hall, Zhongguancun Exhibition Center.",
+    "url": "https://www.isc.org.cn/article/31038499750014976.html",
+    "report": "中国互联网协会公告：边缘智能应用论坛将于 12 月 2 日上午在北京中关村展示中心会议中心万春厅举行，是 12 月 1—3 日“人工智能+”产业生态大会的专题论坛。\n\n议题包括边缘智能体、具身智能、端侧大模型、多模态感知和云边端协同，面向电力、制造、能源等现场任务。公告提供扫码报名入口，详细议程仍待后续发布。\n\n工程团队可关注本地算力、低时延控制与设备持续运行之间的约束，带着具体应用问题参会。本文使用已公布的时间地点，不补写未公布的嘉宾日程；12 月 2 日是论坛日期，并非报名截止。",
+    "report_en": "The Internet Society of China announces an edge-intelligence applications forum on the morning of December 2 at Wanchun Hall in Beijing’s Zhongguancun Exhibition Center conference facility. It is part of the December 1–3 Artificial Intelligence Plus industry-ecosystem conference.\n\nTopics include edge agents, embodied intelligence, on-device large models, multimodal sensing and cloud–edge–device coordination, with applications in power, manufacturing and energy. The notice provides QR-code registration and says a detailed programme will follow.\n\nNT view: engineering teams can use the event to examine constraints linking local computing, low-latency control and sustained device operation. Bring concrete application questions. We have not filled in unannounced speakers or sessions; December 2 is the forum date, not a stated registration deadline.",
+    "source_en": "Internet Society of China",
+    "deadline": "2026-12-02",
+    "when": "2026-12-02 上午 · 北京",
+    "when_en": "Morning, Dec 2, 2026 · Beijing"
+  },
+  {
     "id": "idcc-cool-aidc-2026",
     "cat": "contest",
     "added": "2026-11-28",
@@ -1046,6 +1142,57 @@ window.NT_HUB_ITEMS = [
     logo: "ctf-for-science.svg" },
 
   /* ---------------- 实习与工作（jobs） ---------------- */
+  {
+    "id": "nvidia-healthcare-robotics-research",
+    "cat": "jobs",
+    "added": "2026-11-29",
+    "date": "2026-10-13",
+    "source": "NVIDIA Careers",
+    "title": "英伟达上海：医疗场景机器人研究实习",
+    "title_en": "NVIDIA Shanghai: healthcare robotics research intern",
+    "summary": "面向人形机器人策略，涉及仿真优先开发、VLA/RL 与实机部署。",
+    "summary_en": "Humanoid robot policies spanning simulation-first development, VLA/RL and real-world deployment.",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Applied-Research-Intern--Robotics---2027_JR2027628",
+    "report": "英伟达上海招聘 2027 年机器人应用研究实习生，在复杂医疗环境中研究人形机器人策略，连接仿真优先开发、实机部署与持续学习。\n\n职责包括利用 SimReady 数字孪生缩小虚实差距，研究遥操作、合成数据、域随机化、VLA 与强化学习后训练，并在真实机器人上部署测试。研究结果将视应用范围进入 Isaac for Healthcare、Isaac 或 GR00T 工作流。\n\n官方要求机器人、计算机或工程等相关方向硕士及以上学历或同等经验，熟悉 Python、PyTorch 与机器人策略开发。具备人形机器人和 NVIDIA 机器人软件经验可加分。适合能说明仿真评估、迁移失败分析和实机测试过程的申请者。页面未公布薪资、实习时长或截止日期，投递前应确认学籍及到岗要求。",
+    "report_en": "NVIDIA Shanghai is recruiting a 2027 Applied Research Intern in Robotics to develop humanoid policies for challenging clinical environments. The role connects simulation-first development, real-world deployment and continuous learning.\n\nWork includes SimReady digital twins, teleoperation, synthetic data, domain randomization, VLA and reinforcement-learning post-training, followed by deployment and testing on real robots. Results may feed into Isaac for Healthcare, Isaac or GR00T, depending on their scope.\n\nThe posting asks for a relevant master’s degree or higher, or equivalent experience, and proficiency in Python, PyTorch and robot-policy development. Humanoid experience and familiarity with NVIDIA’s robotics stack are advantages. Applicants should explain simulation evaluation, transfer failures and real-robot tests. Salary, internship duration and a deadline are not specified; confirm student-status and availability requirements with the employer.",
+    "logo": "nvidia.png",
+    "when": "2027 实习 · 上海",
+    "when_en": "2027 internship · Shanghai"
+  },
+  {
+    "id": "nvidia-robotics-software-intern",
+    "cat": "jobs",
+    "added": "2026-11-29",
+    "date": "2026-10-19",
+    "source": "NVIDIA Careers",
+    "title": "英伟达上海：机器人软件工程实习",
+    "title_en": "NVIDIA Shanghai: robotics software engineering intern",
+    "summary": "构建物理 AI 运行框架与医疗机器人工作流；要求 Python、C++、PyTorch。",
+    "summary_en": "Build Physical AI runtime frameworks and healthcare robotics workflows using Python, C++ and PyTorch.",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Software-Engineer-Intern--Robotics---2027_JR2027630",
+    "report": "英伟达上海招聘 2027 年机器人软件工程实习生，参与 Isaac 项目，为物理 AI 机器人构建运行框架及医疗场景工作流，并把软件部署到真实机器人上验证。\n\n岗位需要集成 Jetson Thor、Isaac GR00T、Holoscan 与 Isaac Sim/Lab，衔接研究和工程应用。要求相关方向硕士及以上学历或同等经验，熟悉机器人软件栈，以及遥操作、合成数据、域随机化、VLA/RL 后训练与虚实迁移，掌握 Python、C++ 和 PyTorch。\n\n医疗、人形或手术机器人经历，以及 NVIDIA 平台经验可加分。与纯算法岗位相比，这里更看重系统集成、实时应用和实机调试。申请材料宜展示可复现的软件链路及故障定位过程。官方未给出具体薪资、实习周期和申请截止日，应直接通过职位页确认安排。",
+    "report_en": "NVIDIA Shanghai is recruiting a 2027 Software Engineer Intern for Isaac robotics projects. The role builds runtime frameworks and healthcare workflows for Physical AI robots, with deployment and testing on actual hardware.\n\nIntegration spans Jetson Thor, Isaac GR00T, Holoscan and Isaac Sim/Lab. The posting requires a relevant master’s degree or higher, or equivalent experience, proven robotics-software-stack skills, and familiarity with teleoperation, synthetic data, domain randomization, VLA/RL post-training and sim-to-real transfer. Python, C++ and PyTorch proficiency are required.\n\nHealthcare, humanoid or surgical-robot experience is advantageous. Compared with a purely algorithmic role, this emphasizes integration, real-time applications and hardware debugging. Reproducible software pipelines and clear fault analysis would be useful application evidence. Exact pay, internship duration and a deadline are not published; confirm arrangements through the official posting.",
+    "logo": "nvidia.png",
+    "when": "2027 实习 · 上海",
+    "when_en": "2027 internship · Shanghai"
+  },
+  {
+    "id": "nvidia-silicon-validation-tools",
+    "cat": "jobs",
+    "added": "2026-11-29",
+    "date": "2026-09-05",
+    "source": "NVIDIA Careers",
+    "title": "英伟达上海：芯片验证工具开发实习",
+    "title_en": "NVIDIA Shanghai: silicon validation tools internship",
+    "summary": "硕士在读；自动化芯片测试与结果分析，涉及 GPU、内存和热功耗控制。",
+    "summary_en": "For master’s students: automate chip validation and analysis across GPU, memory, and thermal/power controls.",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Infrastructure-Tool-Development-Intern---2027_JR2025040",
+    "report": "英伟达上海 Silicon Co-Design Group 招聘 2027 年基础设施工具开发实习生，为芯片和平台验证设计自动化工具，提高测试覆盖与分析效率。\n\n工作包括功能测试、数据采集、用例执行及结果分析，并探索将 AI 智能体等技术接入团队工作流。要求微电子、集成电路、电子工程等相关专业硕士在读，了解 CPU、内存、GPU、PCIe 及热功耗控制等系统验证知识，熟练 Python 和至少一种 C、C++、C# 等静态语言，并具备 AI/ML、数据分析及英语沟通能力。\n\n自动化诊断或全栈开发经验可加分。适合希望把编程能力用于芯片测试与工程数据分析的学生；它并非专门的热流体求解岗位。官方没有公布具体薪资、实习时长和申请截止日，申请通过原文职位页进行。",
+    "report_en": "NVIDIA’s Silicon Co-Design Group in Shanghai is recruiting a 2027 Infrastructure Tool Development Intern. The position develops automation for silicon and platform validation, improving test coverage and analysis efficiency.\n\nTasks include feature validation, data collection, test execution and results analysis, plus integration of AI-agent approaches into team workflows. Applicants must be pursuing a relevant master’s degree in microelectronics, integrated circuits or electronic engineering. Requirements include system-validation knowledge covering CPUs, memory, GPUs, PCIe and thermal/power controls, strong Python plus a static language such as C or C++, AI/ML and data-analysis knowledge, and English communication.\n\nAutomation, diagnostics and full-stack experience are advantages. This suits students applying software skills to chip testing; it is not a dedicated thermal-fluid solver role. Exact salary, duration and a deadline are not stated. Apply through the official posting.",
+    "logo": "nvidia.png",
+    "when": "2027 实习 · 上海",
+    "when_en": "2027 internship · Shanghai"
+  },
   {
     "id": "nvidia-cosmos-infrastructure-intern",
     "cat": "jobs",
