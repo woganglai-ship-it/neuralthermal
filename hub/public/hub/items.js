@@ -13,8 +13,56 @@
 window.NT_HUB_ITEMS = [
   /* ---------------- 物理 AI 与先进计算（ai / compute） ---------------- */
   {
-    "id": "xpeng-turing-iron",
+    "id": "poseidon-aircraft-cfd-workflow",
     top: 1,
+    "cat": "ai",
+    "added": "2026-11-30",
+    "date": "2026-11-17",
+    "source": "Flexcompute",
+    "title": "Poseidon：把 CFD 融入无人货机设计流程",
+    "title_en": "Poseidon brings CFD into the aircraft design loop",
+    "summary": "厂商案例：气动数据库从 8 个月缩至 3 周；单次设计研究约 8.4 天，对比旧流程估算的 200 天。",
+    "summary_en": "Company case study: an aerodynamic database took 3 weeks instead of 8 months; a design study took 8.4 days versus an estimated 200 days.",
+    "url": "https://flexcompute.com/news/poseidon-aerospace-cuts-18-months-from-aircraft-development",
+    "report": "Poseidon 无人货机案例：GeometryAI 做几何准备，Flow 求解气动，团队用 Python 与 AI 智能体连接流程，供工程师比较方案。\n\n厂商披露：几何清理从约一周缩至 15—30 分钟，气动数据库开发从八个月缩至三周。后续设计研究用时 8.4 天，旧流程则估算需 200 天；这是特定项目对比，不是通用加速保证。\n\nNT 认为，可借鉴的是打通几何、求解和决策。迁移到热设计时，还需检查网格、材料、边界条件与实验一致性，不能仅按求解速度衡量价值。",
+    "report_en": "Flexcompute describes how Poseidon uses GeometryAI for geometry preparation and Flow for aerodynamic simulation. An internal Python workflow with an AI agent connects the tools, helping engineers compare aircraft designs before flight testing.\n\nThe company reports that geometry cleanup fell from about a week to 15–30 minutes and aerodynamic database development from eight months to three weeks. A later design study took 8.4 days, compared with an estimated 200 days under the previous workflow. These are project-specific comparisons, not universal speed guarantees.\n\nNT sees the transferable idea in connecting geometry, simulation and engineering decisions. Applying this approach to thermal design still requires checking meshes, materials, boundary conditions and experimental agreement, rather than judging value by solver speed alone.",
+    "logo": "flexcompute.svg",
+    "img": "poseidon-aircraft-cfd-workflow.jpg"
+  },
+  {
+    "id": "zutacore-chip-roof-cooling",
+    "cat": "compute",
+    "added": "2026-11-30",
+    "date": "2026-11-16",
+    "source": "ZutaCore",
+    "title": "ZutaCore：从芯片直达屋顶的两相冷却",
+    "title_en": "ZutaCore links chip cooling directly to rooftop heat rejection",
+    "summary": "Z₂O 采用统一两相回路；pPUE 1.03 来自指定气候与满负载工况的模型，并非所有机房实测值。",
+    "summary_en": "Z₂O uses a unified two-phase loop; pPUE 1.03 is modeled for specified climate and full-load conditions, not a universal measured result.",
+    "url": "https://blog.zutacore.com/press-releases/zutacore-unveils-z2o-zero-h2o-near-zero-cooling-e",
+    "report": "ZutaCore 与 Munters 在 SC26 展示 Z₂O 架构，用统一两相回路把芯片冷板连接至屋顶散热，取消中间 CDU、液液换热器和设施水环路，热量最终排入室外空气。\n\n厂商年化 pPUE 为 1.03，这是建模结果，采用 Dulles 气候数据、43°C 饱和温度、80/20 液冷与风冷负载比例及满 IT 负载。不等于机房任意气候下的实测 PUE。\n\nNT 关注回路简化的收益。工程评估仍应核对室外温度、部分负载、泵冗余和冷媒接口，不能把“无水”理解为无需冷却介质。",
+    "report_en": "ZutaCore and Munters presented Z₂O at SC26: a unified two-phase loop connecting chip cold plates to rooftop heat rejection. The design removes intermediate CDUs, liquid-to-liquid heat exchangers and the facility water loop, ultimately rejecting heat to outdoor air.\n\nThe reported annualized pPUE of 1.03 is modeled, using Dulles weather data, a 43°C saturation temperature, an 80/20 liquid-to-air cooling split and full IT load. It is not a measured whole-facility PUE applicable to every climate.\n\nNT is interested in whether simplifying the thermal loop reduces system losses. Evaluation should still address outdoor temperatures, partial loads, pump redundancy and coolant interfaces. Waterless cooling continues to require a working fluid; it does not mean cooling without a medium.",
+    "logo": "zutacore.svg",
+    "img": "zutacore-chip-roof-cooling.jpg"
+  },
+  {
+    "id": "photonforge-calibre-design-checks",
+    "cat": "compute",
+    "added": "2026-11-30",
+    "date": "2026-11-18",
+    "source": "Flexcompute",
+    "title": "PhotonForge：把代工厂规则检查提前",
+    "title_en": "PhotonForge brings foundry checks into photonic design",
+    "summary": "PhotonForge 2.0 接入 Calibre nmDRC／nmLVS；连接器属于 Enterprise 版本。",
+    "summary_en": "PhotonForge 2.0 connects to Calibre nmDRC and nmLVS; the connector is part of the Enterprise edition.",
+    "url": "https://flexcompute.com/news/flexcompute-brings-foundry-sign-off-checks-into-photonic-chip-design-with-siemens-calibre",
+    "report": "PhotonForge 2.0 接入西门子 Calibre，让光子芯片工程师或 AI 智能体在修改设计时运行代工厂规则检查，提前排错。\n\n连接器调用 nmDRC 和 nmLVS，按代工厂提供的规则文件执行，不改写加密或未加密规则。属于 PhotonForge Enterprise，还配有 PDK 支持、版本追溯和本地部署，并非免费版自动具备。\n\nNT 关注自动设计与验证形成闭环。版图规则通过不代表热串扰或封装可靠性已达标，涉及热敏光学器件时，仍需单独验证温度变化对性能的影响。",
+    "report_en": "Flexcompute has connected PhotonForge 2.0 to Siemens Calibre so engineers and AI agents can check photonic designs as they change, rather than discovering problems only near tapeout.\n\nThe connector runs nmDRC and nmLVS with foundry-supplied rule decks, without modifying them, whether encrypted or not. It belongs to PhotonForge Enterprise, alongside supported PDKs, version traceability and on-premises deployment. It is not automatically included in the free edition.\n\nNT sees value in closing the loop between automated design and verification. Passing layout checks, however, does not establish acceptable thermal crosstalk or package reliability. Temperature-sensitive photonic devices still need a separate assessment of how operating-temperature changes affect performance. The announcement does not provide a thermal-validation result.",
+    "logo": "flexcompute.svg",
+    "img": "photonforge-calibre-design-checks.jpg"
+  },
+  {
+    "id": "xpeng-turing-iron",
     "cat": "ai",
     "added": "2026-11-29",
     "date": "2026-11-25",
@@ -30,7 +78,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "asus-gallop-factory-learning",
-    top: 2,
     "cat": "ai",
     "added": "2026-11-29",
     "date": "2026-11-13",
@@ -46,6 +93,7 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "mit-human-loop-design",
+    top: 3,
     "cat": "ai",
     "added": "2026-11-28",
     "source": "MIT News",
@@ -108,7 +156,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "cosmos-interactive-world-simulation",
-    top: 3,
     "cat": "ai",
     "added": "2026-11-27",
     "date": "2026-11-04",
@@ -126,6 +173,7 @@ window.NT_HUB_ITEMS = [
 
   {
     id: "mit-flying-microrobot-onboard-autonomy",
+    top: 5,
     cat: "ai",
     added: "2026-11-19",
     date: "2026-11-18",
@@ -158,6 +206,7 @@ window.NT_HUB_ITEMS = [
     logo: "nvidia.png" },
   {
     id: "ecolab-coolit-chx3000-smart-cdu",
+    top: 2,
     cat: "compute",
     added: "2026-11-19",
     date: "2026-11-16",
@@ -174,6 +223,7 @@ window.NT_HUB_ITEMS = [
     logo: "coolit.svg" },
   {
     id: "compal-rubin-rack-liquid-cooling",
+    top: 4,
     cat: "compute",
     added: "2026-11-19",
     date: "2026-11-18",
@@ -205,7 +255,6 @@ window.NT_HUB_ITEMS = [
     logo: "genesis-ai.png" },
   {
     id: "amd-lux-sc26-top500",
-    top: 5,
     cat: "compute",
     added: "2026-11-18",
     date: "2026-11-16",
@@ -261,7 +310,6 @@ window.NT_HUB_ITEMS = [
     report_en: "Japan's Preferred Networks (PFN) and Korean custom-silicon firm SEMIFIVE announced on November 16 that they are developing the MN-Core L2000 series of AI inference chips, shown jointly at PFN's SC26 booth (#4606).\n\nThe L2000 succeeds the MN-Core L1000, scheduled for release in 2027. It stacks MN-Core logic dies and DRAM vertically in 3D, targeting more than twice the L1000's memory bandwidth, with tape-out planned for Q1 2027. PFN handles architecture and logic design; SEMIFIVE handles implementation and supply chain across DRAM, volume manufacturing, advanced packaging and test, its first full-scale 3D-IC project. The logic die uses Samsung Foundry. Japan's Acquisition, Technology & Logistics Agency funds the work for FY2024 to FY2028.\n\nPFN CEO Daisuke Okanohara notes that 3D stacking is harder than conventional chips in power, heat dissipation and yield. Heat flow through logic-under-DRAM stacks is a core packaging thermal problem, so 3D-IC thermal modelers should follow this project.",
     img: "pfn-semifive-mn-core-l2000.jpg" },
   { id: "nvidia-announces-rubin-hpc-new",
-    top: 4,
     cat: "compute", added: "2026-11-18", date: "2026-11-16", source: "NVIDIA Blog",
     title: "NVIDIA 发布 Rubin HPC：面向科学与工程仿真的新 GPU",
     summary: "NVIDIA 在 SC26 发布 Vera Rubin 平台中的 Rubin HPC，单颗 GPU 超过 50,000 个 CUDA 核心，面向仿真、工程与数据分析，预计 2028 年推出。",
@@ -422,6 +470,22 @@ window.NT_HUB_ITEMS = [
     logo: "zf.svg" },
 
   /* ---------------- 开源工具（oss） ---------------- */
+  {
+    "id": "warp-reusable-sparse-assembly",
+    "cat": "oss",
+    "added": "2026-11-30",
+    "date": "2026-11-02",
+    "source": "NVIDIA / GitHub",
+    "title": "Warp 1.19：重复求解复用稀疏结构",
+    "title_en": "Warp 1.19 reuses sparse structure across repeated solves",
+    "summary": "新增稀疏装配复用、FSAI 预条件器与 Surface Nets 网格提取；11 月 2 日正式发布。",
+    "summary_en": "The November 2 release adds reusable sparse assembly, FSAI preconditioning and Surface Nets extraction.",
+    "url": "https://github.com/NVIDIA/warp/releases/tag/v1.19.0",
+    "report": "NVIDIA Warp 1.19 于 11 月 2 日发布，本期作为开源工具选读收录。重点是当网格连接和自由度不变时，复用稀疏矩阵结构，只更新变化的系数。\n\n版本增加有限元重复装配策略、FSAI 与块 Jacobi 预条件器，以及 Surface Nets 等值面提取。部分复用流程支持 CUDA 图重放，但 FSAI 不支持自动微分；纹理采样梯度仍属实验功能。\n\nNT 认为，这适合瞬态热求解或非线性迭代的开发者。需核对拓扑是否固定、矩阵条件和梯度支持范围，再用自己的模型测量加速效果。",
+    "report_en": "NVIDIA Warp 1.19 is included as an open-source spotlight; its release date is November 2, not today. A central addition reuses sparse matrix structure when mesh connectivity and degrees of freedom stay fixed, updating only changing coefficients.\n\nThe release adds repeated finite-element assembly policies, FSAI and block-Jacobi preconditioners, and Surface Nets extraction. Some reuse workflows support CUDA graph replay. FSAI does not support automatic differentiation, while texture-sampling gradients remain experimental.\n\nNT considers these features relevant to developers working on transient thermal solvers or nonlinear iterations. Before adopting them, check topology constraints, matrix requirements and gradient coverage, then measure performance on your own model. A faster assembly path alone does not establish solver accuracy or end-to-end acceleration.",
+    "logo": "nvidia.png",
+    "img": "warp-reusable-sparse-assembly.jpg"
+  },
   {
     "id": "phiflow-differentiable-simulation",
     "cat": "oss",
@@ -612,6 +676,37 @@ window.NT_HUB_ITEMS = [
     img: "google-datacenter-water-usage-redaction.jpg" },
 
   /* ---------------- 论文与模型（hf） ---------------- */
+  {
+    "id": "eponax-onboard-world-action",
+    "cat": "hf",
+    "added": "2026-11-30",
+    "date": "2026-11-25",
+    "source": "Hugging Face / Horizon Robotics",
+    "title": "EponaX：让世界动作模型上车运行",
+    "title_en": "EponaX brings world-action planning onto real vehicles",
+    "summary": "HF 今日收录；约 3.5 万小时训练，约 240 公里测试中以 10 Hz 规划，仍需安全员干预。",
+    "summary_en": "Featured on HF today: about 35,000 training hours and 10 Hz planning across roughly 240 km, with safety-driver interventions.",
+    "url": "https://huggingface.co/papers/2611.35081",
+    "report": "EponaX 研究如何把世界动作模型部署到真实车辆。论文发表于 11 月 25 日，今日进入 Hugging Face 日榜；训练预测未来外观、几何和语义，部署时只保留轨迹输出路径，控制车端计算负担。\n\n作者使用约 3.5 万小时驾驶数据，在四条城市路线、约 240 公里测试中维持 10 Hz 规划，每百公里平均仍有 3—5 次安全相关人工干预。这不代表安全认证。\n\nNT 关注训练与推理任务分离：它可能减少部署负担，但论文摘要没有给出整机功耗或芯片温升，不能据此认定散热需求已降低。",
+    "report_en": "EponaX studies deployment of world-action models on real vehicles. The November 25 paper appears in today’s Hugging Face daily selection. Training predicts future appearance, geometry and semantics, while deployment retains only the trajectory pathway to manage onboard computation.\n\nThe authors use about 35,000 hours of driving data and report 10 Hz planning over roughly 240 km across four urban routes. The tests still averaged three to five safety-related driver interventions per 100 km. These results are not an autonomous-driving safety certification.\n\nNT is interested in separating training objectives from inference work. This may reduce deployment overhead, but the abstract provides neither system power measurements nor chip-temperature results. It therefore does not establish a reduction in cooling requirements.",
+    "logo": "huggingface.svg",
+    "img": "eponax-onboard-world-action.jpg"
+  },
+  {
+    "id": "longwm-persistent-world-benchmark",
+    "cat": "hf",
+    "added": "2026-11-30",
+    "date": "2026-11-26",
+    "source": "Hugging Face / NJU-LINK",
+    "title": "LongWM：世界模型能记住走过的路吗",
+    "title_en": "LongWM tests whether interactive worlds remember revisits",
+    "summary": "300 项任务、60—180 秒交互，比较 12 个世界模型的持续控制、记忆与物理一致性。",
+    "summary_en": "300 tasks and 60–180 second interactions compare 12 world models on sustained control, memory and physical consistency.",
+    "url": "https://huggingface.co/papers/2611.36088",
+    "report": "LongWM-Bench 把世界模型评估从短视频观感扩展到持续交互。论文于 11 月 26 日发布，今日进入 HF 日榜，包含 300 项任务，目标时长 60—180 秒。\n\n研究通过持续控制和重访记忆两组任务评测 12 个模型，用自动测量与场景检查表，考察画面、时间一致性、重访保持、物理因果和相机响应。外观相似的模型，记忆能力可能差很多。\n\nNT 认为，若要用世界模型辅助机器人仿真，应检查“走回来还是不是原来的场景”。画面连贯不等于物理可靠，这个基准也不能替代具体工程任务的求解验证。",
+    "report_en": "LongWM-Bench extends world-model evaluation beyond short clips to sustained interaction. Published on November 26 and featured in today’s Hugging Face daily selection, it contains 300 tasks targeting rollouts of 60–180 seconds.\n\nTwo suites test sustained control and revisit memory across 12 models. Automatic measurements and scene-specific checklists assess visual quality, temporal consistency, retention after revisits, physical and causal validity, and camera responses. Models with similar appearance consistency can differ substantially in memory retention.\n\nFor NT, the practical question is whether a robot returning to a location finds the same world. Visual continuity is not evidence of reliable physics. This benchmark highlights important failure modes, but it cannot replace solver validation for a specific engineering task or operating condition.",
+    "logo": "huggingface.svg"
+  },
   {
     "id": "trr-robot-thermal-history",
     "cat": "hf",
@@ -935,6 +1030,24 @@ window.NT_HUB_ITEMS = [
 
   /* ---------------- 会议与竞赛 ---------------- */
   {
+    "id": "beijing-green-compute-forum",
+    "cat": "contest",
+    "added": "2026-11-30",
+    "date": "2026-11-28",
+    "source": "中国互联网协会",
+    "title": "12 月 1 日北京：绿色算力与算电协同",
+    "title_en": "Beijing, December 1: green computing and power coordination",
+    "summary": "14:00—18:00，中关村展示中心颐和厅；关注算力运营、绿电与数据中心工程实践。",
+    "summary_en": "14:00–18:00 at Yihe Hall, Zhongguancun Exhibition Center; computing operations, green power and data-center engineering.",
+    "url": "https://www.isc.org.cn/article/31242962015350784.html",
+    "report": "中国互联网协会发布人工智能与算力基础设施价值共创论坛议程。论坛于 12 月 1 日 14:00—18:00，在北京中关村展示中心会议中心颐和厅举办，属于 12 月 1—3 日 AI+大会的专题活动。\n\n主题是算电协同与词元经济，讨论算力计量、调度和结算，绿电供应、国产算力效能与数据中心工程实践。公告提供扫码报名入口，未注明报名截止时间，安排以主办方为准。\n\nNT 建议算力基础设施与热管理团队关注能源预算、运行负载和冷却设计之间的联系。这是产业交流论坛，不是专门的传热学术会议。",
+    "report_en": "The Internet Society of China has announced its AI and Computing Infrastructure Value Co-creation Forum. It takes place on December 1, from 14:00 to 18:00, in Yihe Hall at the Zhongguancun Exhibition Center conference venue in Beijing, within the December 1–3 AI+ conference.\n\nTopics include computing metering, scheduling and settlement, green-power supply, domestic computing efficiency and data-center engineering practice. The announcement includes a QR-code registration route but states no registration deadline; confirm arrangements with the organizer.\n\nNT suggests that infrastructure and thermal-management teams examine connections between energy budgets, operating loads and cooling design. This is an industry forum, not a specialist heat-transfer research conference. The event date below is not a registration cutoff.",
+    "source_en": "Internet Society of China",
+    "deadline": "2026-12-01",
+    "when": "北京 · 12 月 1 日 14:00—18:00",
+    "when_en": "Beijing · December 1, 14:00–18:00"
+  },
+  {
     "id": "beijing-edge-ai-forum",
     "cat": "contest",
     "added": "2026-11-29",
@@ -1142,6 +1255,60 @@ window.NT_HUB_ITEMS = [
     logo: "ctf-for-science.svg" },
 
   /* ---------------- 实习与工作（jobs） ---------------- */
+  {
+    "id": "nvidia-manufacturing-digital-twin-intern",
+    "cat": "jobs",
+    "added": "2026-11-30",
+    "date": "2026-11-02",
+    "source": "英伟达招聘",
+    "title": "英伟达深圳：制造自动化数字孪生实习",
+    "title_en": "NVIDIA Shenzhen: manufacturing digital-twin internship",
+    "summary": "2027 实习；本科或硕士在读，Python 必需，结合 CAD、Omniverse 与虚拟调试。",
+    "summary_en": "2027 internship for current bachelor’s or master’s students; Python required, combining CAD, Omniverse and virtual commissioning.",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shenzhen/Manufacturing-Automation-Solution-Intern---2027_JR2028280",
+    "report": "英伟达在深圳招 2027 制造自动化解决方案实习生，方向是将工业设备、测试单元与机器人转成可运行的数字孪生。官方岗位编号 JR2028280，核对时申请入口开放。\n\n工作包括 CAD 清理与轻量化、OpenUSD 资产规范、设备干涉检查，以及在 Isaac Sim／PhysX 中建立机器人节拍仿真。还需用 Python 接口连接控制器，开展软件在环调试，并将传感器与设备实时数据接入 Omniverse。\n\n要求计算机、自动化、机器人、机电等相关专业本科或硕士在读，Python 能力扎实，有至少一种三维仿真引擎或 CAD 软件经验，能够中英文交流。OpenUSD 和工业通信协议经验加分。适合有机械建模基础、希望转向工业物理 AI 的学生；岗位页未注明薪资、周工时或申请截止日，请在原招聘页自行申请。",
+    "report_en": "NVIDIA is recruiting a 2027 Manufacturing Automation Solution Intern in Shenzhen, requisition JR2028280. The official application remained open when checked. The role turns industrial equipment, test cells and robots into operational digital twins.\n\nResponsibilities include CAD cleanup, lightweight OpenUSD assets, interference checks and robot cycle-time simulation in Isaac Sim/PhysX. Python interfaces connect controllers for software-in-the-loop commissioning, while live sensor and machine data feed Omniverse.\n\nApplicants must be pursuing a bachelor’s or master’s degree in a relevant field, have strong Python skills, experience with at least one 3D simulation engine or CAD package, and communicate in Chinese and English. OpenUSD and industrial communications are advantages. It suits students combining mechanical modeling with software. Pay, weekly hours and a deadline are not stated; apply through the official page.",
+    "source_en": "NVIDIA Careers",
+    "when": "深圳 · 2027 实习",
+    "when_en": "Shenzhen · 2027 internship",
+    "logo": "nvidia.png"
+  },
+  {
+    "id": "nvidia-china-robotics-graduate",
+    "cat": "jobs",
+    "added": "2026-11-30",
+    "date": "2026-08-21",
+    "source": "英伟达招聘",
+    "title": "英伟达中国：2027 自动驾驶与机器人校招",
+    "title_en": "NVIDIA China: 2027 robotics and autonomous-driving graduates",
+    "summary": "上海、北京、深圳；面向 2027 届本硕博，是持续收集简历的校招入口，不是单一确定岗位。",
+    "summary_en": "Shanghai, Beijing and Shenzhen; a rolling interest pool for 2027 bachelor’s, master’s and PhD graduates, not one guaranteed vacancy.",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/NVIDIA-2027-New-College-Graduate--Autonomous-Vehicles-and-Robotics---China_JR2024109",
+    "report": "英伟达开放中国区 2027 届自动驾驶与机器人校招登记，地点列出上海、北京、深圳，编号 JR2024109。页面说明会持续评阅简历，匹配后才由招聘人员联系，因此它是候选人入口，不等于一个已确定的单独岗位。\n\n潜在方向包括驾驶轨迹生成、仿真数据与车端测试，以及机器人灵巧操作、全身控制、Isaac Sim／Lab 仿真训练和整机部署。工作跨越算法、系统与控制，需要把仿真结果带到真实设备。\n\n要求预计 2027 年毕业的电子、计算机等相关专业本科、硕士或博士；列出的技能涉及 C／C++、CUDA、Python、ROS、Linux 和深度学习。机器人方向强调仿真平台经验及仿真与现实迁移能力。适合已有机器人或自动驾驶项目的应届生；核对时可申请，未列薪资与截止日期，具体岗位由后续匹配确定。",
+    "report_en": "NVIDIA’s China recruiting pool for 2027 autonomous-driving and robotics graduates lists Shanghai, Beijing and Shenzhen, requisition JR2024109. Resumes are reviewed continuously and recruiters may contact matching candidates. This is an interest pool rather than a single confirmed vacancy.\n\nPotential work includes driving trajectories, simulated data and vehicle testing, plus dexterous manipulation, whole-body control, Isaac Sim/Lab infrastructure and robot deployment.\n\nApplicants should graduate in 2027 with a relevant bachelor’s, master’s or PhD degree. Listed technologies include C/C++, CUDA, Python, ROS, Linux and deep-learning frameworks. Robotics candidates need simulation-platform experience and a track record in simulation-to-real and real-to-simulation transfer. The application was open when checked; salary and deadline are not stated. Specific roles depend on subsequent matching. Apply directly on the official recruiting page.",
+    "source_en": "NVIDIA Careers",
+    "when": "上海／北京／深圳 · 2027 校招",
+    "when_en": "Shanghai / Beijing / Shenzhen · 2027 graduates",
+    "logo": "nvidia.png"
+  },
+  {
+    "id": "nvidia-robotics-model-optimization-intern",
+    "cat": "jobs",
+    "added": "2026-11-30",
+    "date": "2026-08-26",
+    "source": "英伟达招聘",
+    "title": "英伟达：机器人模型训练与推理优化实习",
+    "title_en": "NVIDIA: robotics model training and inference internship",
+    "summary": "上海／北京，硕士或博士在读；面向 VLA、世界模型与 GPU 性能分析。",
+    "summary_en": "Shanghai or Beijing, for current master’s or PhD students; VLA models, world models and GPU performance analysis.",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/AI-Developer-Technology-Intern--Robotics---2027_JR2024054-1",
+    "report": "英伟达中国机器人 DevTech 团队招 2027 AI 开发技术实习生，地点为上海或北京，编号 JR2024054。该团队围绕英伟达平台做应用优化，此岗位侧重机器人基础模型的训练与推理，核对时申请仍开放。\n\n职责包括优化 GPU 集群上的 VLA 和世界模型训练流程，分析推理性能，将深度学习用于机器人问题，并编写示例、参考实现与开发文档。还会与架构、研究、库和系统软件团队协作。\n\n要求计算机、机器人、AI 或电子等相关专业硕士或博士在读，具备 Python、PyTorch、Transformer 与大规模训练基础，了解运动学、控制、感知或仿真。C／C++、CUDA、分布式训练和推理优化经验加分。适合希望把机器人算法做成高效系统的学生；未注明薪资、每周投入或截止日，请通过原文申请。",
+    "report_en": "NVIDIA’s China robotics DevTech team is recruiting a 2027 AI Developer Technology Intern in Shanghai or Beijing, requisition JR2024054. The team optimizes applications on NVIDIA platforms; this role focuses on robotics foundation-model training and inference. The application was open when checked.\n\nWork includes optimizing VLA and world-model training pipelines on GPU clusters, profiling inference, applying deep learning to robotics, and writing samples, reference implementations and documentation.\n\nApplicants must be pursuing a relevant master’s or PhD degree, with Python, PyTorch, transformer and large-scale training knowledge, plus basic robotics concepts. C/C++, CUDA, distributed training and inference optimization are advantages. It suits students interested in making robot algorithms efficient at system level. Salary, weekly commitment and deadline are not stated; use the official page to apply.",
+    "source_en": "NVIDIA Careers",
+    "when": "上海／北京 · 2027 实习",
+    "when_en": "Shanghai / Beijing · 2027 internship",
+    "logo": "nvidia.png"
+  },
   {
     "id": "nvidia-healthcare-robotics-research",
     "cat": "jobs",
@@ -1435,12 +1602,12 @@ window.NT_HUB_ITEMS = [
     report_en: "PhysicsX, an industrial physics-AI company headquartered in the UK with offices in London, New York and Singapore, is hiring a simulation engineer for its research team in London to build the simulation foundation of its Large Physics Models.\n\nAccording to the posting, the work is to generate simulation data at a mix of methods and fidelity levels for training large-scale ML models; do scientific computing in GPU frameworks such as JAX and NVIDIA Warp; study the trade-offs between data fidelities, produce reference data with commercial and open-source CFD tools, and work closely with ML researchers. Candidates need an MSc or PhD in engineering, applied mathematics, physics or a related field (a PhD is preferred but not required), at least 1–2 years of industrial CFD, ideally in turbomachinery, aerospace, defence or process industries, and hands-on use of a commercial solver such as STAR-CCM+ or Fluent; OpenFOAM or surrogate-model experience is a plus.\n\nIt is a typical entry point for CFD engineers moving into physics AI.",
     logo: "physicsx.png" },
   {
-    id: "intel-physical-ai-system-architect",
+    id: "intel-physical-ai-system-architect", deadline: "2026-11-30",
     cat: "jobs",
     added: "2026-11-18",
     date: "2026-11-18",
-    when: "上海 · 全职（社招）",
-    when_en: "Shanghai · full-time (experienced hire)",
+    when: "11 月 30 日核查：原岗位已下架",
+    when_en: "Checked November 30: original vacancy unavailable",
     source: "英特尔招聘",
     source_en: "Intel Careers",
     title: "英特尔上海：物理 AI 机器人系统架构师",
@@ -1448,8 +1615,8 @@ window.NT_HUB_ITEMS = [
     summary: "在英特尔平台上定义人形机器人、AMR 等整机方案，覆盖算力选型、功耗与散热预算和软件栈；要求 2 年以上机器人系统经验。",
     summary_en: "Defines humanoid, AMR and embodied-AI systems on Intel platforms, from compute choice and power/thermal budgets to the software stack. 2+ years in robotics systems.",
     url: "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/System-Architect-for-Physical-AI_JR0289335",
-    report: "英特尔在上海招物理 AI 方向的机器人系统架构师，岗位今天刚发布。这个角色负责在英特尔平台上做端到端的机器人方案，应用包括自主移动机器人（AMR）、人形机器人、工业自动化和具身智能。\n\n岗位页列出的职责有：把市场需求和客户场景转成软硬件架构规格；主导软硬件协同设计，包括 CPU、集成或独立 GPU、NPU 的算力选型，功耗和散热预算，参考板设计，实时 Linux 和中间件；和整机厂、传感器与电机控制厂商、软件伙伴一起做可量产的参考设计；在 SLAM、视觉感知、运动规划、视觉-语言-动作（VLA）模型和实时控制上做基准测试和性能优化。最低要求是电子、计算机、机器人或机械类本科，2 年以上机器人或边缘计算系统架构经验，2 年以上软硬件协同设计经验，熟悉 ROS 2、DDS 和 Linux，另需 3 年以上 SoC 与高速接口等硬件平台经验，硕士优先。岗位页没有写薪资。\n\n这是偏系统和生态的岗位，适合做过机器人整机或边缘计算平台、又懂功耗和散热约束的工程师。",
-    report_en: "Intel is hiring a robotics system architect for physical AI in Shanghai; the posting went up today. The role owns end-to-end robotics solutions on Intel platforms for autonomous mobile robots (AMRs), humanoids, industrial automation and embodied AI.\n\nThe posting lists the duties as: turning market requirements and customer use cases into hardware and software architecture specifications; leading hardware/software co-design, including compute selection across CPU, iGPU/dGPU and NPU, power and thermal budgets, reference board design, real-time Linux and middleware; working with OEMs, ODMs, sensor and motor-control vendors and software partners on production-ready reference designs; and benchmarking and optimising SLAM, perception, motion planning, vision-language-action (VLA) models and real-time control. Minimum requirements are a bachelor's in EE, CE, CS, robotics or mechanical engineering, 2+ years in robotics or edge-compute system architecture, 2+ years of hardware/software co-design, ROS 2, DDS and Linux, and 3+ years of hardware platform work on SoCs and high-speed I/O; a master's is preferred. No salary is stated.\n\nIt is a systems and ecosystem role, suited to engineers who have built robot platforms or edge-compute products and understand power and thermal limits.",
+    report: "英特尔此前在上海招聘物理 AI 方向的机器人系统架构师，原岗位于 2026 年 11 月 30 日核查时已下架，以下保留历史职责说明。这个角色负责在英特尔平台上做端到端的机器人方案，应用包括自主移动机器人（AMR）、人形机器人、工业自动化和具身智能。\n\n岗位页列出的职责有：把市场需求和客户场景转成软硬件架构规格；主导软硬件协同设计，包括 CPU、集成或独立 GPU、NPU 的算力选型，功耗和散热预算，参考板设计，实时 Linux 和中间件；和整机厂、传感器与电机控制厂商、软件伙伴一起做可量产的参考设计；在 SLAM、视觉感知、运动规划、视觉-语言-动作（VLA）模型和实时控制上做基准测试和性能优化。最低要求是电子、计算机、机器人或机械类本科，2 年以上机器人或边缘计算系统架构经验，2 年以上软硬件协同设计经验，熟悉 ROS 2、DDS 和 Linux，另需 3 年以上 SoC 与高速接口等硬件平台经验，硕士优先。岗位页没有写薪资。\n\n这是偏系统和生态的岗位，适合做过机器人整机或边缘计算平台、又懂功耗和散热约束的工程师。",
+    report_en: "Intel previously advertised a robotics system architect role for physical AI in Shanghai; the original vacancy was unavailable when checked on November 30, 2026. The following is retained for reference. The role owns end-to-end robotics solutions on Intel platforms for autonomous mobile robots (AMRs), humanoids, industrial automation and embodied AI.\n\nThe posting lists the duties as: turning market requirements and customer use cases into hardware and software architecture specifications; leading hardware/software co-design, including compute selection across CPU, iGPU/dGPU and NPU, power and thermal budgets, reference board design, real-time Linux and middleware; working with OEMs, ODMs, sensor and motor-control vendors and software partners on production-ready reference designs; and benchmarking and optimising SLAM, perception, motion planning, vision-language-action (VLA) models and real-time control. Minimum requirements are a bachelor's in EE, CE, CS, robotics or mechanical engineering, 2+ years in robotics or edge-compute system architecture, 2+ years of hardware/software co-design, ROS 2, DDS and Linux, and 3+ years of hardware platform work on SoCs and high-speed I/O; a master's is preferred. No salary is stated.\n\nIt is a systems and ecosystem role, suited to engineers who have built robot platforms or edge-compute products and understand power and thermal limits.",
     logo: "intel.png" },
   {
     id: "cadence-backend-design-intern-shanghai",
