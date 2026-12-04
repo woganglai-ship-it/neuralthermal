@@ -14,7 +14,6 @@ window.NT_HUB_ITEMS = [
   /* ---------------- 物理 AI 与先进计算（ai / compute） ---------------- */
   {
     "id": "mit-workspace-robot-memory",
-    top: 1,
     "cat": "ai",
     "added": "2026-12-03",
     "date": "2026-12-01",
@@ -31,7 +30,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "nvidia-physical-ai-factory-stack",
-    top: 2,
     "cat": "ai",
     "added": "2026-12-03",
     "date": "2026-12-01",
@@ -48,7 +46,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "biohybrid-muscle-feedback-robot",
-    top: 3,
     "cat": "ai",
     "added": "2026-12-03",
     "date": "2026-12-02",
@@ -79,6 +76,7 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "poseidon-aircraft-cfd-workflow",
+    top: 1,
     "cat": "ai",
     "added": "2026-11-30",
     "date": "2026-11-17",
@@ -127,7 +125,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "xpeng-turing-iron",
-    top: 5,
     "cat": "ai",
     "added": "2026-11-29",
     "date": "2026-11-25",
@@ -158,6 +155,7 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "mit-human-loop-design",
+    top: 3,
     "cat": "ai",
     "added": "2026-11-28",
     "source": "MIT News",
@@ -237,6 +235,7 @@ window.NT_HUB_ITEMS = [
 
   {
     id: "mit-flying-microrobot-onboard-autonomy",
+    top: 5,
     cat: "ai",
     added: "2026-11-19",
     date: "2026-11-18",
@@ -269,6 +268,7 @@ window.NT_HUB_ITEMS = [
     logo: "nvidia.png" },
   {
     id: "ecolab-coolit-chx3000-smart-cdu",
+    top: 2,
     cat: "compute",
     added: "2026-11-19",
     date: "2026-11-16",
@@ -285,6 +285,7 @@ window.NT_HUB_ITEMS = [
     logo: "coolit.svg" },
   {
     id: "compal-rubin-rack-liquid-cooling",
+    top: 4,
     cat: "compute",
     added: "2026-11-19",
     date: "2026-11-18",
@@ -371,7 +372,6 @@ window.NT_HUB_ITEMS = [
     report_en: "Japan's Preferred Networks (PFN) and Korean custom-silicon firm SEMIFIVE announced on November 16 that they are developing the MN-Core L2000 series of AI inference chips, shown jointly at PFN's SC26 booth (#4606).\n\nThe L2000 succeeds the MN-Core L1000, scheduled for release in 2027. It stacks MN-Core logic dies and DRAM vertically in 3D, targeting more than twice the L1000's memory bandwidth, with tape-out planned for Q1 2027. PFN handles architecture and logic design; SEMIFIVE handles implementation and supply chain across DRAM, volume manufacturing, advanced packaging and test, its first full-scale 3D-IC project. The logic die uses Samsung Foundry. Japan's Acquisition, Technology & Logistics Agency funds the work for FY2024 to FY2028.\n\nPFN CEO Daisuke Okanohara notes that 3D stacking is harder than conventional chips in power, heat dissipation and yield. Heat flow through logic-under-DRAM stacks is a core packaging thermal problem, so 3D-IC thermal modelers should follow this project.",
     img: "pfn-semifive-mn-core-l2000.jpg" },
   { id: "nvidia-announces-rubin-hpc-new",
-    top: 4,
     cat: "compute", added: "2026-11-18", date: "2026-11-16", source: "NVIDIA Blog",
     title: "NVIDIA 发布 Rubin HPC：面向科学与工程仿真的新 GPU",
     summary: "NVIDIA 在 SC26 发布 Vera Rubin 平台中的 Rubin HPC，单颗 GPU 超过 50,000 个 CUDA 核心，面向仿真、工程与数据分析，预计 2028 年推出。",
@@ -532,6 +532,21 @@ window.NT_HUB_ITEMS = [
     logo: "zf.svg" },
 
   /* ---------------- 开源工具（oss） ---------------- */
+  {
+    "id": "ovphysx-simulation-api-update",
+    "cat": "oss",
+    "added": "2026-12-04",
+    "date": "2026-12-01",
+    "title": "ovphysx 0.8.1：把物理仿真嵌入应用",
+    "title_en": "ovphysx 0.8.1 improves embedded simulation workflows",
+    "summary": "12 月 1 日补丁版，改进大场景启动、API 开销与关节状态处理。",
+    "summary_en": "December 1 patch improves scene startup, API overhead and articulation setup.",
+    "report": "ovphysx 将 PhysX SDK 与 Omni PhysX 能力封装为独立库，通过 C 接口和 Python 绑定嵌入应用。它能加载 USD 场景、运行仿真，并借助 DLPack 读写仿真数据。\n\n12 月 1 日发布的 0.8.1 改进大规模实例化场景启动和重复 API 调用开销，同时修复关节变换、初始状态保持及运行时更新问题。\n\nNT 关注它对机器人训练与自定义仿真工具集成的价值。但官方明确这是尚未成熟的预发布软件，1.0 前接口可能变化；升级应先复核现有模型与状态读写流程。",
+    "report_en": "ovphysx packages PhysX SDK and Omni PhysX capabilities as a standalone library with a C API and Python bindings. Applications can load USD scenes, run simulations and exchange simulation data through DLPack interoperability.\n\nVersion 0.8.1, released on December 1, improves startup for large instanced scenes and reduces bookkeeping for repeated API calls. It also addresses articulation transforms, preservation of initial state and reliability of live updates.\n\nNT sees potential for integrating robotics training and custom simulation tools. However, the maintainers explicitly describe the software as an immature prerelease, with interfaces that may change before version 1.0. Existing models and state-transfer workflows should be checked before adopting the update in an established pipeline.",
+    "url": "https://github.com/NVIDIA-Omniverse/PhysX/releases/tag/ovphysx-0.8.1",
+    "source": "GitHub · NVIDIA",
+    "logo": "github.png"
+  },
   {
     "id": "genesis-dynamic-visual-textures",
     "cat": "oss",
@@ -754,6 +769,22 @@ window.NT_HUB_ITEMS = [
     img: "google-datacenter-water-usage-redaction.jpg" },
 
   /* ---------------- 论文与模型（hf） ---------------- */
+  {
+    "id": "dexunison-dexterous-manipulation-benchmark",
+    "img": "dexunison-dexterous-manipulation-benchmark.jpg",
+    "cat": "hf",
+    "added": "2026-12-04",
+    "date": "2026-12-02",
+    "title": "DexUnison：100 项灵巧手仿真任务",
+    "title_en": "DexUnison introduces 100 dexterous manipulation tasks",
+    "summary": "结合可执行环境、演示与自动评估，覆盖手内操作和独立手指动作。",
+    "summary_en": "Executable environments, demonstrations and evaluators cover in-hand and individual-finger manipulation.",
+    "report": "DexUnison 提出包含 100 项桌面任务的灵巧操作仿真基准，覆盖持续手内操作与独立手指驱动。每项任务配有可执行环境、可配置初始状态、学习演示及专用评估器。\n\n配套 DexFactory 数据引擎把场景构建、动作合成与评估器生成连接起来，通过语言生成控制代码，并用参考引导的强化学习把人类交互转成机器人技能。\n\nNT 关注它能否减少逐任务编写脚本的工作量。论文称现有策略仍面临较大挑战；仿真评估并不代表真实灵巧手已具备同等可靠性，接触与传感差异仍需验证。",
+    "report_en": "DexUnison is a simulation benchmark containing 100 tabletop tasks for dexterous manipulation. It covers sustained in-hand manipulation and independent finger actuation, pairing each task with executable environments, configurable initial states, demonstrations and task-specific evaluators.\n\nIts DexFactory data engine connects scene construction, manipulation synthesis and evaluator generation. Language-driven control code is combined with reference-guided reinforcement learning that turns retargeted human interactions into robot skills.\n\nNT is interested in reducing the engineering required to build each task separately. The authors report that representative policies still find the benchmark challenging. Results in these simulated environments do not establish equivalent reliability on physical hands: contact modeling, sensing and hardware differences need separate validation before deployment.",
+    "url": "https://huggingface.co/papers/2612.03165",
+    "source": "arXiv / Hugging Face",
+    "logo": "huggingface.svg"
+  },
   {
     "id": "leanwam-efficient-world-action",
     "cat": "hf",
@@ -1138,6 +1169,24 @@ window.NT_HUB_ITEMS = [
 
   /* ---------------- 会议与竞赛 ---------------- */
   {
+    "id": "guangzhou-energy-intelligent-operations",
+    "cat": "contest",
+    "added": "2026-12-04",
+    "date": "",
+    "title": "广州论坛：AI 与能源系统智能运维",
+    "title_en": "Guangzhou forum connects AI and energy-system operations",
+    "summary": "12 月 19–20 日，涵盖数据中心冷源优化与 HVAC 智能控制。",
+    "summary_en": "December 19–20: data-center cooling optimization and intelligent HVAC control.",
+    "report": "亚洲城市 2050 的建筑能源系统智能运维分会定于 12 月 19–20 日在广州南沙国际会展中心举行，官网列出 1 场特邀与 11 场专题报告，由深圳大学学者共同主持。\n\n议题涉及强化学习优化 HVAC、数据中心冷源控制的数据处理、储充系统动态热管理、微电网仿真，以及 AI 数据中心与供热电气化的协同优化。\n\nNT 认为它适合关注“模型如何进入实际控制”的研究者，与昨日收录的芯片界面热管理分会主题不同。参会费用、报名条件与最终议程应向主办方核实，不把议程发布当作开放投稿。",
+    "report_en": "The Asian Cities 2050 session on intelligent building-energy operations is scheduled for December 19–20 at the Nansha International Convention and Exhibition Center in Guangzhou. Its official program lists one invited and eleven thematic presentations, co-chaired by Shenzhen University researchers.\n\nTopics include reinforcement learning for HVAC, data processing for data-center cooling control, thermal management of charging and storage systems, microgrid simulation, and coordination between AI data centers and electrified heating.\n\nNT considers this useful for researchers investigating how models enter operational control. It is a different session from the chip-interface thermal-management forum previously listed. Attendance fees, registration conditions and the final program should be checked with the organizer; a published agenda does not imply an open call for papers.",
+    "url": "https://www.ac2050.com/c/sessions/20",
+    "source": "亚洲城市 2050",
+    "deadline": "2026-12-20",
+    "when": "12 月 19–20 日 · 广州南沙",
+    "when_en": "December 19–20 · Nansha, Guangzhou",
+    "source_en": "Asian Cities 2050"
+  },
+  {
     "id": "guangzhou-interface-thermal-forum",
     "cat": "contest",
     "added": "2026-12-03",
@@ -1381,6 +1430,51 @@ window.NT_HUB_ITEMS = [
     logo: "ctf-for-science.svg" },
 
   /* ---------------- 实习与工作（jobs） ---------------- */
+  {
+    "id": "figure-embedded-software-intern",
+    "cat": "jobs",
+    "added": "2026-12-04",
+    "date": "2026-10-14",
+    "title": "Figure：机器人嵌入式软件实习",
+    "title_en": "Figure: robot embedded-software internship",
+    "summary": "圣何塞，至少 10 周；OTA、固件更新与嵌入式 Linux，40–45 美元/小时。",
+    "summary_en": "San Jose, at least 10 weeks; OTA, firmware updates and embedded Linux; $40–45/hour.",
+    "report": "Figure 为人形机器人平台团队招聘嵌入式软件实习生，岗位标注 2027 冬季，地点为美国圣何塞。主要工作是机器人 OTA 与固件更新系统，在真实硬件上集成、调试和验证部署流程。\n\n要求计算机、计算机工程、电气等相关背景，高年级或近期毕业且在一年内毕业，至少实习 10 周；熟悉 C、C++、Rust 或 Python，以及 Linux 和网络基础。Yocto、RAUC、SWUpdate、引导程序与安全启动经验为加分项，时薪 40–45 美元。\n\nNT 建议用可复现的硬件升级、故障定位或自动化测试项目展示能力。原岗位 10 月发布，本期重新核实可访问，并非今日新开；签证及具体资格需向招聘方确认。",
+    "report_en": "Figure lists a Winter 2027 embedded-software internship on its robot platform team in San Jose. The work focuses on over-the-air delivery, firmware updates and embedded Linux, including integration, debugging and validation on real hardware.\n\nCandidates should be rising seniors or recent graduates in a relevant computing or electrical discipline, graduating within a year. The minimum duration is ten weeks. Strong C, C++, Rust or Python skills and Linux and networking fundamentals are required. Embedded update tools, bootloaders and secure boot are useful additions. Posted pay is $40–45 per hour.\n\nNT recommends demonstrable hardware-update, debugging or test-automation projects. Originally published in October, this is a rechecked open listing rather than a new vacancy today; eligibility and visa arrangements require employer confirmation.",
+    "url": "https://job-boards.greenhouse.io/figureai/jobs/4722086006",
+    "source": "Figure",
+    "logo": "figure.png"
+  },
+  {
+    "id": "figure-firmware-winter-intern",
+    "cat": "jobs",
+    "added": "2026-12-04",
+    "date": "2025-09-12",
+    "title": "Figure：电机与电池系统固件实习",
+    "title_en": "Figure: motor and battery firmware internship",
+    "summary": "2027 冬季，至少 10 周；C/C++、RTOS 与硬件调试，40–45 美元/小时。",
+    "summary_en": "Winter 2027, at least 10 weeks; C/C++, RTOS and hardware debugging; $40–45/hour.",
+    "report": "Figure 招聘美国圣何塞的 2027 冬季固件实习生，参与电机控制器、电池管理和传感硬件的 C/C++ 固件开发、测试与板级调试，并编写 Python 校准和自动化工具。\n\n要求计算机工程等相关专业高年级或近期毕业者，至少 10 周，倾向一至两个学期。需熟悉裸机或 RTOS、计算机体系结构、CAN 等通信协议，并能使用示波器、逻辑分析仪和在线调试工具；电机控制或 BMS 项目为加分项，标注时薪 40–45 美元。\n\nNT 认为适合同时理解代码和硬件行为的申请者。接口首次发布时间较早，但当前正文明确为 2027 冬季，本期只说明重新核实开放，不称新发布。签证与起止安排需另行确认。",
+    "report_en": "Figure lists a Winter 2027 firmware internship in San Jose, supporting motor controllers, battery management and sensing hardware. Responsibilities include C/C++ firmware, board bring-up, Python calibration and test tools, and laboratory integration.\n\nThe role targets senior undergraduates or recent graduates in relevant computing disciplines. It requires at least ten weeks, preferably one or two terms, with bare-metal or RTOS experience, computer architecture knowledge and communication protocols such as CAN. Applicants should be comfortable with oscilloscopes, logic analyzers and in-circuit debugging. Motor-control or BMS experience is advantageous; pay is $40–45 per hour.\n\nNT sees a fit for candidates connecting software with hardware behavior. The API’s original publication date is old, while the current description specifies Winter 2027. This is a reverified listing, not a newly published vacancy.",
+    "url": "https://job-boards.greenhouse.io/figureai/jobs/4601309006",
+    "source": "Figure",
+    "logo": "figure.png"
+  },
+  {
+    "id": "physicsx-electromagnetics-engineer",
+    "cat": "jobs",
+    "added": "2026-12-04",
+    "date": "2026-08-13",
+    "title": "PhysicsX：先进封装电磁仿真工程师",
+    "title_en": "PhysicsX: advanced-packaging electromagnetic simulation",
+    "summary": "纽约高级岗位，关注信号完整性、高速互连与电磁仿真结合 AI。",
+    "summary_en": "Senior New York role connecting signal integrity, high-speed interconnects and EM simulation with AI.",
+    "report": "PhysicsX 招聘纽约高级电磁仿真工程师，重点覆盖半导体芯片和先进封装、高速互连、信号与电源完整性，以及 EMI/EMC。工作还包括实验验证、仿真流程自动化及生成机器学习训练数据。\n\n岗位要求硕士或博士后约 3–5 年商业环境中的行业经验，熟练使用至少一种主流电磁仿真平台；列举 HFSS、Maxwell、CST、COMSOL 等，Python 或 MATLAB 为加分项。每周到纽约办公室 2–3 天，平均每季度需赴北美客户现场 3–4 周；未列薪资。\n\nNT 关注其先进封装与 AI 代理模型交叉方向。适合能解释边界条件、验证误差与工程取舍的申请者；原岗位 8 月发布，本期仅核实仍可申请，不推断远程或签证支持。",
+    "report_en": "PhysicsX is recruiting a senior electromagnetic simulation engineer in New York, emphasizing semiconductor chips, advanced packaging, high-speed interconnects, signal and power integrity, and EMI/EMC. Work includes experimental validation, workflow automation and data generation for machine-learning models.\n\nThe posting seeks approximately three to five years of commercial industry experience after a master’s or PhD and proficiency in a mainstream EM solver. Examples include HFSS, Maxwell, CST and COMSOL; Python or MATLAB is advantageous. It specifies two to three office days weekly and roughly three to four weeks of North American customer travel per quarter. Salary is not stated.\n\nNT highlights the intersection of packaging and AI surrogates. Originally published in August, this is a reverified listing. Remote eligibility and visa sponsorship should not be assumed.",
+    "url": "https://job-boards.eu.greenhouse.io/physicsx/jobs/4952597101",
+    "source": "PhysicsX",
+    "logo": "physicsx.png"
+  },
   {
     "id": "figure-integration-test-intern",
     "cat": "jobs",
