@@ -14,6 +14,7 @@ window.NT_HUB_ITEMS = [
   /* ---------------- 物理 AI 与先进计算（ai / compute） ---------------- */
   {
     "id": "mit-workspace-robot-memory",
+    top: 1,
     "cat": "ai",
     "added": "2026-12-03",
     "date": "2026-12-01",
@@ -30,6 +31,7 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "nvidia-physical-ai-factory-stack",
+    top: 2,
     "cat": "ai",
     "added": "2026-12-03",
     "date": "2026-12-01",
@@ -46,6 +48,7 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "biohybrid-muscle-feedback-robot",
+    top: 3,
     "cat": "ai",
     "added": "2026-12-03",
     "date": "2026-12-02",
@@ -76,7 +79,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "poseidon-aircraft-cfd-workflow",
-    top: 1,
     "cat": "ai",
     "added": "2026-11-30",
     "date": "2026-11-17",
@@ -140,6 +142,7 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "asus-gallop-factory-learning",
+    top: 5,
     "cat": "ai",
     "added": "2026-11-29",
     "date": "2026-11-13",
@@ -155,7 +158,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "mit-human-loop-design",
-    top: 3,
     "cat": "ai",
     "added": "2026-11-28",
     "source": "MIT News",
@@ -235,7 +237,6 @@ window.NT_HUB_ITEMS = [
 
   {
     id: "mit-flying-microrobot-onboard-autonomy",
-    top: 5,
     cat: "ai",
     added: "2026-11-19",
     date: "2026-11-18",
@@ -268,7 +269,6 @@ window.NT_HUB_ITEMS = [
     logo: "nvidia.png" },
   {
     id: "ecolab-coolit-chx3000-smart-cdu",
-    top: 2,
     cat: "compute",
     added: "2026-11-19",
     date: "2026-11-16",
@@ -285,7 +285,6 @@ window.NT_HUB_ITEMS = [
     logo: "coolit.svg" },
   {
     id: "compal-rubin-rack-liquid-cooling",
-    top: 4,
     cat: "compute",
     added: "2026-11-19",
     date: "2026-11-18",
@@ -372,6 +371,7 @@ window.NT_HUB_ITEMS = [
     report_en: "Japan's Preferred Networks (PFN) and Korean custom-silicon firm SEMIFIVE announced on November 16 that they are developing the MN-Core L2000 series of AI inference chips, shown jointly at PFN's SC26 booth (#4606).\n\nThe L2000 succeeds the MN-Core L1000, scheduled for release in 2027. It stacks MN-Core logic dies and DRAM vertically in 3D, targeting more than twice the L1000's memory bandwidth, with tape-out planned for Q1 2027. PFN handles architecture and logic design; SEMIFIVE handles implementation and supply chain across DRAM, volume manufacturing, advanced packaging and test, its first full-scale 3D-IC project. The logic die uses Samsung Foundry. Japan's Acquisition, Technology & Logistics Agency funds the work for FY2024 to FY2028.\n\nPFN CEO Daisuke Okanohara notes that 3D stacking is harder than conventional chips in power, heat dissipation and yield. Heat flow through logic-under-DRAM stacks is a core packaging thermal problem, so 3D-IC thermal modelers should follow this project.",
     img: "pfn-semifive-mn-core-l2000.jpg" },
   { id: "nvidia-announces-rubin-hpc-new",
+    top: 4,
     cat: "compute", added: "2026-11-18", date: "2026-11-16", source: "NVIDIA Blog",
     title: "NVIDIA 发布 Rubin HPC：面向科学与工程仿真的新 GPU",
     summary: "NVIDIA 在 SC26 发布 Vera Rubin 平台中的 Rubin HPC，单颗 GPU 超过 50,000 个 CUDA 核心，面向仿真、工程与数据分析，预计 2028 年推出。",
@@ -532,6 +532,23 @@ window.NT_HUB_ITEMS = [
     logo: "zf.svg" },
 
   /* ---------------- 开源工具（oss） ---------------- */
+  {
+    "id": "apexio-stratified-robot-control",
+    "cat": "oss",
+    "date": "2026-12-03",
+    "source": "Tencent Robotics X",
+    "logo": "github.png",
+    "url": "https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0",
+    "title": "腾讯 Apexio：让机器人按需调用推理",
+    "title_en": "Tencent Apexio: on-demand reasoning for robots",
+    "summary": "持续感知与动作、按需认知、高频执行分层协同；代码与预训练权重已开放。",
+    "summary_en": "An open architecture separates continuous perception and action, on-demand cognition, and reflexive execution.",
+    "report": "腾讯 Robotics X、福田实验室与混元团队于 12 月 3 日开放 Apexio 代码和预训练权重。它将机器人控制分成持续感知与动作、按需认知、高频执行三个层次，依据预测误差和任务进展调配推理。\n\n项目提供不同规模的 PerAction 核心，并允许通过兼容接口接入外部视觉语言模型。团队报告长任务成功率为 95%，但这是其特定测试结果，不代表任意机器人都能达到。\n\nNT 关注的是推理资源的调度方法：快速反馈与复杂规划不必同频运行。复现时需核对硬件、任务和模型许可，不能把框架开放理解为整套部署已完成。",
+    "report_en": "Tencent Robotics X, Futian Laboratory and the Tencent Hy team released Apexio code and pretrained checkpoints on December 3. The architecture separates always-on perception and action, on-demand cognition, and high-frequency reflexive execution. Prediction errors and task progress help decide when more reasoning is needed.\n\nDifferent PerAction model sizes are available, and an external vision-language model can connect through a compatible gateway. The team reports 95% success on its long-horizon tests; this is not a general reliability guarantee for arbitrary robots.\n\nNT sees the useful idea as allocating computation across timescales: fast feedback and complex planning need not run at the same frequency. Reproduction still requires checking hardware, tasks and model licensing; an open framework is not a complete deployment.",
+    "added": "2026-12-08",
+    "img": "apexio-stratified-robot-control.jpg"
+  },
+
   {
     "id": "ovphysx-simulation-api-update",
     "cat": "oss",
@@ -769,6 +786,22 @@ window.NT_HUB_ITEMS = [
     img: "google-datacenter-water-usage-redaction.jpg" },
 
   /* ---------------- 论文与模型（hf） ---------------- */
+  {
+    "id": "snowball-reusable-robot-experience",
+    "cat": "hf",
+    "date": "2026-12-03",
+    "source": "arXiv / Hugging Face",
+    "logo": "huggingface.svg",
+    "url": "https://huggingface.co/papers/2612.05284",
+    "title": "SnowBall：机器人不必每次从头摸索",
+    "title_en": "SnowBall: robots reuse experience from past attempts",
+    "summary": "将执行记录变成带适用条件的经验；固定经验库在未见布局上将成功率从 27.3% 提至 35.5%。",
+    "summary_en": "Conditional experience libraries raise success from 27.3% to 35.5% on held-out settings in the reported evaluation.",
+    "report": "SnowBall 将机器人的成功和失败记录整理成可复用案例，让冻结的视觉语言模型参考已有经验，而不是每次任务都重新摸索。论文于 12 月 3 日提交，12 月 7 日进入 Hugging Face 日榜。\n\n记忆智能体记录案例的适用条件和证据，执行模型结合当前场景重新测量，再把结果反馈到经验库。作者报告 RoboDojo 平均成功率 56.50%；在未见布局评估中，固定经验库把任务平均成功率从 27.3% 提至 35.5%。\n\nNT 认为，值得借鉴的是带条件、可修订的经验管理。两组指标对应不同评估设置，不能混为同一提升，也不能外推为现场可靠性。",
+    "report_en": "SnowBall converts successful and failed robot executions into reusable cases for a frozen vision-language model. The paper was submitted on December 3 and appeared in the December 7 Hugging Face daily selection.\n\nA memory agent records applicability conditions and evidence. The execution model checks the current scene, takes fresh measurements where necessary, and returns feedback that revises the library. The authors report 56.50% average success on RoboDojo. In a separate held-out-setting evaluation, a fixed library increases task-averaged success from 27.3% to 35.5%.\n\nNT's takeaway is conditional, revisable experience management. The two results describe different evaluation settings and must not be treated as a single improvement. They also do not establish reliability in an unrestricted production environment.",
+    "added": "2026-12-08"
+  },
+
   {
     "id": "dexunison-dexterous-manipulation-benchmark",
     "img": "dexunison-dexterous-manipulation-benchmark.jpg",
@@ -1169,6 +1202,25 @@ window.NT_HUB_ITEMS = [
 
   /* ---------------- 会议与竞赛 ---------------- */
   {
+    "id": "guangzhou-datacenter-thermal-forum",
+    "cat": "contest",
+    "date": "",
+    "deadline": "2026-12-20",
+    "when": "12月20日 14:00–15:30 · 广州南沙",
+    "when_en": "Dec 20, 14:00–15:30 · Nansha, Guangzhou",
+    "source": "亚洲城市2050",
+    "source_en": "AC2050",
+    "url": "https://www.ac2050.com/c/sessions/37",
+    "title": "广州论坛：数据中心热管理与能源利用",
+    "title_en": "Guangzhou forum: data-center cooling and energy use",
+    "summary": "聚焦气流组织、冷板、相变传热及余热利用；主办方分会总表列出 12 月 20 日下午时段。",
+    "summary_en": "Airflow, cold plates, phase-change heat transfer and waste heat; the session index lists a December 20 afternoon slot.",
+    "report": "亚洲城市2050大会的数据中心热管理分会在广州南沙举行。大会会期为 12 月 19—20 日，主办方分会总表将本场列在 20 日 14:00—15:30，由西安交大李楠与北京工业大学周峰主持。\n\n议题覆盖机房气流组织、高热流密度器件冷板、制冷系统轻小型化、相变传热与余热利用。分会页列出两场特邀报告，但报告人资料仍标注拟邀、题目待定，具体安排应以最终日程为准。\n\nNT 认为，这场交流适合把芯片级散热与机房能源系统连接起来的研究者及工程师。页面未公布投稿截止日；此处结束日期仅用于活动归档。",
+    "report_en": "AC2050's data-center thermal-management session takes place in Nansha, Guangzhou. The conference runs December 19–20; the organizer's session index places this session on December 20, 14:00–15:30. Nan Li of Xi'an Jiaotong University and Feng Zhou of Beijing University of Technology chair it.\n\nTopics include room airflow, high-heat-flux cold plates, compact refrigeration, phase-change heat transfer and waste-heat use. The session page lists two invited talks, but speaker profiles still say proposed and titles remain pending. Check the final programme before arranging attendance.\n\nNT sees a useful connection between device cooling and facility energy systems. No submission deadline is stated; the end date shown here serves only to archive the event, not to imply a paper deadline.",
+    "added": "2026-12-08"
+  },
+
+  {
     "id": "guangzhou-energy-intelligent-operations",
     "cat": "contest",
     "added": "2026-12-04",
@@ -1430,6 +1482,52 @@ window.NT_HUB_ITEMS = [
     logo: "ctf-for-science.svg" },
 
   /* ---------------- 实习与工作（jobs） ---------------- */
+  {
+    "id": "figure-hand-structures-engineer",
+    "cat": "jobs",
+    "date": "2026-05-06",
+    "source": "Figure",
+    "logo": "figure.png",
+    "url": "https://job-boards.greenhouse.io/figureai/jobs/4679601006",
+    "title": "Figure：机器人灵巧手结构工程师",
+    "title_en": "Figure: structural engineering for robot hands",
+    "summary": "圣何塞；机械相关本硕、至少 2 年经验；基础年薪 12万–25万美元，每周到岗 5 天。",
+    "summary_en": "San Jose; relevant BS/MS and 2+ years of experience; $120k–250k base salary, five days onsite.",
+    "report": "人形机器人公司 Figure 在圣何塞招聘灵巧手结构工程师，负责受限空间内的承载、耐久、装配和制造设计，并与执行器、传感及电子团队协作。岗位要求每周到岗五天，可能涉及国际出差。\n\n工作包括三维 CAD、有限元分析、公差叠加、GD&T 图纸、样机测试及量产问题闭环。要求机械相关本科或硕士、至少两年高科技行业经验，以及从设计到量产的完整硬件经历；机器人经验并非必需。基础年薪范围为 12万—25万美元。\n\nNT 认为，有消费电子、电驱或航空硬件结构经验者可重点对照该岗，但纯仿真经历不能替代制造验证能力。首次发布日期为 5 月 6 日，本次核查仍开放，不是今日新开岗位。",
+    "report_en": "Figure is hiring a robot-hand structural engineer in San Jose, with five days per week onsite and some international travel. The role combines tightly packaged mechanical structures with actuator, sensing and electronics integration.\n\nResponsibilities cover CAD, FEA, tolerance stacks, GD&T drawings, prototype testing, production introduction and failure analysis. Applicants need a relevant bachelor's or master's degree, at least two years of meaningful high-tech mechanical experience, and experience taking hardware into production. Robotics experience is not required. The published annual base salary range is $120,000–250,000.\n\nNT considers this relevant to engineers from consumer electronics, EVs or aerospace, provided they can demonstrate manufacturing and validation work alongside simulation. First published May 6, the listing remains available at this check; it is not a newly announced vacancy.",
+    "added": "2026-12-08"
+  },
+  {
+    "id": "figure-middleware-winter-intern",
+    "cat": "jobs",
+    "date": "2025-09-30",
+    "source": "Figure",
+    "logo": "figure.png",
+    "url": "https://job-boards.greenhouse.io/figureai/jobs/4605724006",
+    "title": "Figure：机器人中间件冬季实习",
+    "title_en": "Figure: Winter 2027 robotics middleware internship",
+    "summary": "圣何塞，40–45美元/小时；侧重现代 C++、Linux 和机器人软件模块的生命周期管理。",
+    "summary_en": "San Jose, $40–45/hour; modern C++, Linux and lifecycle management for robot software modules.",
+    "report": "Figure 的 Winter 2027 中间件实习位于圣何塞，面向机器人软件基础设施。实习生将参与管理软件模块启动、监督和监测的系统服务，开发 C++ 命令行或终端界面，并编写端到端测试，成果部署到真实机器人。\n\n岗位强调现代 C++、Linux 与 Python，面向计算机相关高年级学生或近期毕业生，要求一年内毕业。嵌入式和时序敏感系统经验加分，时薪 40—45 美元。原页面实习时长仍有模板占位文字，不能据此确认固定周期。\n\nNT 认为，该岗适合希望从系统软件进入机器人领域的人。原始发布日期为 2025 年 9 月，当前标题已写明 2027 冬季；本次仅确认页面仍可申请，具体时长应另行核实。",
+    "report_en": "Figure's Winter 2027 middleware internship is based in San Jose. It focuses on the infrastructure that starts, supervises and monitors robot software modules. Work includes a system service, C++ command-line or terminal tooling, end-to-end tests, and deployment on real hardware.\n\nThe listing emphasizes modern C++, Linux and Python for computer-related senior students or recent graduates graduating within a year. Embedded and timing-sensitive systems experience is advantageous. Published pay is $40–45 per hour. The duration field still contains template placeholder text, so a fixed minimum should not be inferred.\n\nNT sees a route from systems software into robotics. The original publication timestamp is September 2025, while the current title says Winter 2027. The application remains accessible; applicants should confirm the schedule directly.",
+    "added": "2026-12-08"
+  },
+  {
+    "id": "figure-validation-winter-intern",
+    "cat": "jobs",
+    "date": "2025-10-01",
+    "source": "Figure",
+    "logo": "figure.png",
+    "url": "https://job-boards.greenhouse.io/figureai/jobs/4606072006",
+    "title": "Figure：人形机器人系统验证实习",
+    "title_en": "Figure: Winter 2027 robot validation internship",
+    "summary": "圣何塞，至少 12 周，40–45美元/小时；执行器、电池、传感器及硬件软件集成测试。",
+    "summary_en": "San Jose; at least 12 weeks, $40–45/hour; actuator, battery, sensor and hardware/software integration testing.",
+    "report": "Figure 的 2027 冬季验证工程实习覆盖人形机器人执行器、电池、相机和传感器，工作包括搭建测试硬件与软件、用 Python 自动化回归测试，以及支持硬件、固件和软件集成的 CI/CD 流程。\n\n地点为圣何塞，至少十二周，倾向一至两个学期，时薪 40—45 美元。要求电气基础、Python、Git、微控制器和嵌入式知识，C 固件、PCB 排障及机电动手经验加分。介绍段涵盖本科或硕士末年学生，但要求段写研究生或近期毕业生，学历资格应向招聘方确认。\n\nNT 认为，这类岗位适合通过测试数据与失效定位切入机器人研发。原始发布时间为 2025 年 10 月，当前正文为 2027 冬季，本次复核页面仍开放。",
+    "report_en": "Figure's Winter 2027 validation internship covers humanoid actuators, batteries, cameras and sensors. Work includes test hardware and software, Python regression automation, and CI/CD integration across hardware, firmware and software.\n\nThe San Jose role requires at least twelve weeks, preferably one or two terms, and pays $40–45 per hour. Electrical fundamentals, Python, Git, microcontrollers and embedded systems are expected; C firmware, PCB troubleshooting and hands-on electromechanical experience are advantages. The introduction includes final-year undergraduate or master's students, while the requirements say graduate student or recent graduate. Applicants should clarify this inconsistency.\n\nNT sees a path into robotics through measurement and failure diagnosis. The original timestamp is October 2025, but the current text specifies Winter 2027. The application page remains available at this check.",
+    "added": "2026-12-08"
+  },
+
   {
     "id": "figure-embedded-software-intern",
     "cat": "jobs",
