@@ -14,7 +14,6 @@ window.NT_HUB_ITEMS = [
   /* ---------------- 物理 AI 与先进计算（ai / compute） ---------------- */
   {
     "id": "mit-workspace-robot-memory",
-    top: 1,
     "cat": "ai",
     "added": "2026-12-03",
     "date": "2026-12-01",
@@ -31,7 +30,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "nvidia-physical-ai-factory-stack",
-    top: 2,
     "cat": "ai",
     "added": "2026-12-03",
     "date": "2026-12-01",
@@ -48,7 +46,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "biohybrid-muscle-feedback-robot",
-    top: 3,
     "cat": "ai",
     "added": "2026-12-03",
     "date": "2026-12-02",
@@ -79,6 +76,7 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "poseidon-aircraft-cfd-workflow",
+    top: 1,
     "cat": "ai",
     "added": "2026-11-30",
     "date": "2026-11-17",
@@ -142,7 +140,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "asus-gallop-factory-learning",
-    top: 5,
     "cat": "ai",
     "added": "2026-11-29",
     "date": "2026-11-13",
@@ -158,6 +155,7 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "mit-human-loop-design",
+    top: 3,
     "cat": "ai",
     "added": "2026-11-28",
     "source": "MIT News",
@@ -237,6 +235,7 @@ window.NT_HUB_ITEMS = [
 
   {
     id: "mit-flying-microrobot-onboard-autonomy",
+    top: 5,
     cat: "ai",
     added: "2026-11-19",
     date: "2026-11-18",
@@ -269,6 +268,7 @@ window.NT_HUB_ITEMS = [
     logo: "nvidia.png" },
   {
     id: "ecolab-coolit-chx3000-smart-cdu",
+    top: 2,
     cat: "compute",
     added: "2026-11-19",
     date: "2026-11-16",
@@ -285,6 +285,7 @@ window.NT_HUB_ITEMS = [
     logo: "coolit.svg" },
   {
     id: "compal-rubin-rack-liquid-cooling",
+    top: 4,
     cat: "compute",
     added: "2026-11-19",
     date: "2026-11-18",
@@ -371,7 +372,6 @@ window.NT_HUB_ITEMS = [
     report_en: "Japan's Preferred Networks (PFN) and Korean custom-silicon firm SEMIFIVE announced on November 16 that they are developing the MN-Core L2000 series of AI inference chips, shown jointly at PFN's SC26 booth (#4606).\n\nThe L2000 succeeds the MN-Core L1000, scheduled for release in 2027. It stacks MN-Core logic dies and DRAM vertically in 3D, targeting more than twice the L1000's memory bandwidth, with tape-out planned for Q1 2027. PFN handles architecture and logic design; SEMIFIVE handles implementation and supply chain across DRAM, volume manufacturing, advanced packaging and test, its first full-scale 3D-IC project. The logic die uses Samsung Foundry. Japan's Acquisition, Technology & Logistics Agency funds the work for FY2024 to FY2028.\n\nPFN CEO Daisuke Okanohara notes that 3D stacking is harder than conventional chips in power, heat dissipation and yield. Heat flow through logic-under-DRAM stacks is a core packaging thermal problem, so 3D-IC thermal modelers should follow this project.",
     img: "pfn-semifive-mn-core-l2000.jpg" },
   { id: "nvidia-announces-rubin-hpc-new",
-    top: 4,
     cat: "compute", added: "2026-11-18", date: "2026-11-16", source: "NVIDIA Blog",
     title: "NVIDIA 发布 Rubin HPC：面向科学与工程仿真的新 GPU",
     summary: "NVIDIA 在 SC26 发布 Vera Rubin 平台中的 Rubin HPC，单颗 GPU 超过 50,000 个 CUDA 核心，面向仿真、工程与数据分析，预计 2028 年推出。",
@@ -532,6 +532,23 @@ window.NT_HUB_ITEMS = [
     logo: "zf.svg" },
 
   /* ---------------- 开源工具（oss） ---------------- */
+  {
+    "id": "diffrax-differentiable-equation-solvers",
+    "cat": "oss",
+    "date": "2026-02-18",
+    "source": "Diffrax / GitHub",
+    "logo": "github.png",
+    "url": "https://github.com/patrick-kidger/diffrax",
+    "title": "Diffrax：把微分方程求解接入 JAX",
+    "title_en": "Diffrax: differentiable equation solvers in JAX",
+    "summary": "开源工具选读：支持 ODE、SDE、CDE 与多种伴随梯度；最新正式版为 0.7.2，非今日发布。",
+    "summary_en": "Tool spotlight: ODE, SDE and CDE solvers with adjoint gradients; version 0.7.2 is an earlier release.",
+    "report": "Diffrax 是基于 JAX 的可微分微分方程求解库，提供常微分、随机及受控微分方程求解器，支持 GPU、批量映射和神经微分方程。本期作为工具选读收录，最新正式版 0.7.2 发布于 2 月 18 日，并非本周新版本。\n\n项目包含显式、隐式与辛积分方法，可用 PyTree 表示状态，并通过不同伴随方法反向传播。0.7.2 主要更新隐式求解器与 Optimistix 的兼容性，以及向量场错误的提示。\n\nNT 认为，它适合参数辨识和神经动力系统实验。热网络或离散化物理模型接入时，仍需自己验证刚性、时间步与梯度误差，不能直接当作完整 CFD 软件。",
+    "report_en": "Diffrax is a JAX library for differentiable ordinary, stochastic and controlled differential equations. It supports GPU execution, batching and neural differential equations. This is a tool spotlight: the latest formal release, 0.7.2, dates to February 18, rather than this week.\n\nThe project offers explicit, implicit and symplectic methods, PyTree states, dense solutions and several adjoint approaches for backpropagation. Version 0.7.2 updates implicit-solver compatibility with Optimistix and improves reporting of mistakes in vector fields.\n\nNT considers it useful for parameter identification and neural dynamical-system experiments. Connecting a thermal network or discretized physical model still requires validating stiffness, timestep selection and gradient accuracy. It is a numerical component for such workflows, not a complete CFD application.",
+    "added": "2026-12-10",
+    "img": "diffrax-differentiable-equation-solvers.jpg"
+  },
+
   {
     "id": "apexio-stratified-robot-control",
     "cat": "oss",
@@ -786,6 +803,23 @@ window.NT_HUB_ITEMS = [
     img: "google-datacenter-water-usage-redaction.jpg" },
 
   /* ---------------- 论文与模型（hf） ---------------- */
+  {
+    "id": "dexwam-human-data-manipulation",
+    "cat": "hf",
+    "date": "2026-12-06",
+    "source": "arXiv / Hugging Face",
+    "logo": "huggingface.svg",
+    "url": "https://huggingface.co/papers/2612.09718",
+    "title": "DexWAM：从人类视角数据学习灵巧操作",
+    "title_en": "DexWAM: dexterous control from egocentric human data",
+    "summary": "在超过 5 万小时第一视角人类数据上预训练，再适配机器人控制；12月9日 HF 日榜收录。",
+    "summary_en": "Pretraining on over 50,000 hours of egocentric human data, followed by robot adaptation; in the December 9 HF selection.",
+    "report": "DexWAM 探索利用第一视角人类示范训练通用灵巧操作策略。论文于 12 月 6 日提交，12 月 9 日进入 Hugging Face 日榜；作者使用超过五万小时的人类数据预训练世界动作模型，再微调到机器人任务。\n\n数据处理包含筛选、动作重定向、对齐和分层语言标注。后训练加入多视角适配、随机腕部视角丢弃和训练时实时分块策略，旨在缩小观察差异，让执行更连续。\n\nNT 关注的是人类数据如何转成可执行监督，而非仅扩大视频规模。论文报告域内外任务表现改善，但摘要没有统一成功率；实际采用还需检查本体差异、传感配置与真实任务覆盖。",
+    "report_en": "DexWAM investigates general dexterous policies learned from egocentric human demonstrations. Submitted on December 6 and included in the December 9 Hugging Face selection, it pretrains a world action model on more than 50,000 hours of human data before adapting it to robot control.\n\nThe curation pipeline filters, retargets and aligns demonstrations and adds hierarchical language annotations. Post-training includes multi-view adaptation, random wrist-view dropout and training-time RTC to reduce observation mismatch and support smooth execution.\n\nNT focuses on how human recordings become usable action supervision, rather than video volume alone. The abstract reports improvements on in-domain and out-of-domain tasks without giving one overall success rate. Deployment still needs checks on embodiment, sensing and real-task coverage.",
+    "added": "2026-12-10",
+    "img": "dexwam-human-data-manipulation.jpg"
+  },
+
   {
     "id": "snowball-reusable-robot-experience",
     "cat": "hf",
@@ -1202,6 +1236,23 @@ window.NT_HUB_ITEMS = [
 
   /* ---------------- 会议与竞赛 ---------------- */
   {
+    "id": "guangzhou-wind-thermal-modeling",
+    "cat": "contest",
+    "date": "",
+    "deadline": "2026-12-20",
+    "source": "亚洲城市2050",
+    "source_en": "AC2050",
+    "url": "https://www.ac2050.com/c/sessions/26",
+    "title": "广州论坛：街区风热环境与 AI 快速预测",
+    "title_en": "Guangzhou forum: urban wind, heat and AI prediction",
+    "summary": "12月19—20日大会，广州南沙；分会列出4场特邀、10场专题报告，涵盖CFD、PINN与低空风风险。",
+    "summary_en": "December 19–20 conference in Guangzhou; four invited and ten topical talks covering CFD, PINNs and low-altitude wind risk.",
+    "report": "亚洲城市2050大会在广州南沙国际会展中心举行，会期为 12 月 19—20 日。街区风热环境分会由安徽工业大学仲怀玉主持，联合西安建筑科技大学、上海理工大学学者，讨论多尺度建模与调控。\n\n官网列出四场特邀、十场专题报告，涉及城市污染物扩散、WRF 精细化模拟、物理信息神经网络快速预测，以及屋顶 eVTOL 起降风风险。研究方法覆盖数值模拟、实验观测和 AI 预测。\n\nNT 认为，这适合关注 CFD 与物理 AI 交叉应用的研究者，可比较代理模型如何处理尺度、边界条件和复杂几何。页面未给投稿截止日，本条结束日期用于活动归档，具体时段以最终日程为准。",
+    "report_en": "AC2050 runs December 19–20 at Nansha International Convention and Exhibition Center in Guangzhou. Its urban wind and thermal-environment session is chaired by Huaiyu Zhong, with colleagues from Xi'an University of Architecture and Technology and the University of Shanghai for Science and Technology.\n\nThe official page lists four invited and ten topical talks. Subjects include pollutant dispersion, refined WRF modelling, physics-informed neural-network prediction and rooftop eVTOL wind-risk assessment, combining simulation, observations and AI.\n\nNT sees relevance for researchers connecting CFD with physical AI: compare how fast models address scale, boundary conditions and complex geometry. The page does not state a submission deadline. The end date here is for event archiving; check the final programme for the session time.",
+    "added": "2026-12-10"
+  },
+
+  {
     "id": "guangzhou-datacenter-thermal-forum",
     "cat": "contest",
     "date": "",
@@ -1482,6 +1533,52 @@ window.NT_HUB_ITEMS = [
     logo: "ctf-for-science.svg" },
 
   /* ---------------- 实习与工作（jobs） ---------------- */
+  {
+    "id": "1x-simulation-tools-engineer",
+    "cat": "jobs",
+    "date": "2026-07-29",
+    "source": "1X",
+    "url": "https://jobs.ashbyhq.com/1x/a7e8ba31-8369-4b44-ae26-efd4a23f7118",
+    "title": "1X：机器人仿真工具与平台工程师",
+    "title_en": "1X: simulation tooling and platform engineering",
+    "summary": "San Carlos 现场办公；仿真资产、自动测试与CI/CD，薪资范围19万—28万美元另加股权。",
+    "summary_en": "Onsite in San Carlos; simulation assets, automated tests and CI/CD; $190k–280k plus equity.",
+    "report": "家用人形机器人公司 1X 招聘仿真工具工程师，在加州 San Carlos 现场办公。职责包括资产导入、场景构建、版本管理和验证流水线，将仿真器接入自动测试与 CI/CD，在硬件部署前检验机器人行为。\n\n页面标题为 Principal，但要求段分别列出 Senior 六年以上、Staff 十年以上经验，职级需向招聘方确认。要求相关本科背景，掌握 C++、C# 或 Python，具备游戏引擎、仿真平台及开发工具经验；熟悉 Isaac Sim、MuJoCo 或 ROS 为加分项。薪资范围为 19万—28万美元，另加股权。\n\nNT 认为，这更偏平台工程，而非单纯求解器研究。适合有大型内容管线与自动化验证经历的人。官方时间戳为 7 月 29 日，本期复核仍可申请。",
+    "report_en": "1X is hiring for simulation tooling onsite in San Carlos, California. Responsibilities include asset ingestion, environment creation, versioning and validation pipelines, plus integrating simulators into automated testing and CI/CD before software reaches physical robots.\n\nAlthough the title says Principal, the requirements distinguish six-plus years for Senior and ten-plus for Staff; candidates should clarify level. A relevant bachelor's degree, C++, C# or Python, and game-engine or simulation-platform tooling experience are expected. Familiarity with Isaac Sim, MuJoCo or ROS is advantageous. The listed compensation range is $190,000–280,000 plus equity.\n\nNT sees a platform-engineering role rather than purely solver research. Content pipelines and automated validation matter. The official timestamp is July 29; the application remains available at this check.",
+    "added": "2026-12-10",
+    "logo": "1x.png"
+  },
+  {
+    "id": "1x-actuator-mechanical-engineer",
+    "cat": "jobs",
+    "date": "2026-07-23",
+    "source": "1X",
+    "url": "https://jobs.ashbyhq.com/1x/fe801c98-3344-47d0-8b8f-3958fc453fc0",
+    "title": "1X：机器人执行器机械工程师",
+    "title_en": "1X: mechanical engineering for robot actuators",
+    "summary": "San Carlos；机械相关本硕、7—10年经验，覆盖电机接口、热行为、公差与量产验证。",
+    "summary_en": "San Carlos; relevant BS/MS and 7–10 years of experience; motor interfaces, thermal behavior, tolerances and production validation.",
+    "report": "1X 的执行器机械岗位位于加州 San Carlos，围绕家用人形机器人 NEO 开发机电系统。工作从方案可行性、结构布局与详细设计，延伸到样机装配、性能测试和制造准备。\n\n职位特别强调电机与电磁部件的机械接口，包括气隙、磁体、叠片、传感器、热行为和装配约束。要求机械相关本科或硕士、七至十年机械设计或产品开发经验，熟悉 CAD、工程图、公差和硬件迭代；页面未列薪资数字。\n\nNT 认为，电机与热管理经验可成为切入点，但还需证明完整机电集成和制造能力。官方发布时间为 7 月 23 日，本期确认页面仍开放，不把长期在招职位写成刚发布的新岗。",
+    "report_en": "1X's actuator mechanical role is based in San Carlos and supports electromechanical systems for the NEO home robot. Work spans feasibility, packaging and detailed design through prototype assembly, performance testing and manufacturing readiness.\n\nThe listing emphasizes interfaces with motors and electromagnetic components: air gaps, magnets, laminations, sensors, thermal behavior and assembly constraints. It requires a relevant bachelor's or master's degree and seven to ten years of mechanical-design or product-development experience, with CAD, drawings, tolerances and hardware iteration. No salary figure is stated.\n\nNT sees motor and thermal experience as useful entry points, provided candidates can demonstrate broader integration and manufacturability. The official publication timestamp is July 23; the page remains open at this check, rather than representing a newly announced vacancy.",
+    "added": "2026-12-10",
+    "logo": "1x.png"
+  },
+  {
+    "id": "1x-robot-controls-engineer",
+    "cat": "jobs",
+    "date": "2026-07-30",
+    "source": "1X",
+    "url": "https://jobs.ashbyhq.com/1x/a02d07dc-851d-4246-bc1d-1f50412015c0",
+    "title": "1X：机器人状态估计与控制工程师",
+    "title_en": "1X: robot state estimation and controls",
+    "summary": "San Carlos；5年以上经验或高学位加同等实践，薪资20万—30万美元另加股权。",
+    "summary_en": "San Carlos; 5+ years or an advanced degree with equivalent practical experience; $200k–300k plus equity.",
+    "report": "1X 在加州 San Carlos 招聘机器人控制高级软件工程师，为 NEO 的全身运动提供状态估计、运动学模型、系统辨识和传感信号处理基础。职责包括识别关节退化或热限制，并设计安全降级响应。\n\n要求在真实机器人或机电系统交付控制软件的经历，熟悉滤波器、刚体运动学、执行器标定及实时 Linux C++，并用 Python 做分析。门槛为五年以上相关行业经验，或高学位加同等实践；薪资范围 20万—30万美元，另加股权。\n\nNT 关注热状态、机械特性与控制限幅如何形成闭环，而非仅训练动作策略。适合能拿真实传感数据说明辨识与诊断能力的人。原文时间戳为 7 月 30 日，本次核查仍在招。",
+    "report_en": "1X's senior robotic-controls role in San Carlos provides state estimation, kinematics, system identification and signal conditioning for NEO's whole-body motion. Responsibilities explicitly include detecting degraded joints or thermal limits and defining safe degraded responses.\n\nApplicants need experience shipping controls or estimation software on real robots or comparable electromechanical systems, including filters, rigid-body kinematics, actuator calibration and production real-time C++ on Linux, with Python for analysis. The requirement is five-plus years of relevant industry experience or an advanced degree with equivalent practical work. Listed compensation is $200,000–300,000 plus equity.\n\nNT highlights the connection between thermal state, mechanical behavior and control limits. Candidates should demonstrate identification and diagnostics with real sensor data. The original timestamp is July 30; this check confirms continued availability.",
+    "added": "2026-12-10",
+    "logo": "1x.png"
+  },
+
   {
     "id": "figure-hand-structures-engineer",
     "cat": "jobs",
