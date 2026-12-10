@@ -13,7 +13,59 @@
 window.NT_HUB_ITEMS = [
   /* ---------------- 物理 AI 与先进计算（ai / compute） ---------------- */
   {
+    "id": "mit-theseus-efficient-networks",
+    top: 1,
+    "cat": "ai",
+    "added": "2026-12-10",
+    "date": "2026-12-09",
+    "source": "MIT News",
+    "title": "MIT：逐层换模型，降低部署内存与功耗",
+    "title_en": "MIT changes network architecture for efficient deployment",
+    "summary": "Network of Theseus 逐层迁移内部表征；研究测试中较随机替换层提高约22%。",
+    "summary_en": "Network of Theseus transfers representations layer by layer; tests report about 22% improvement over random layer replacement.",
+    "url": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
+    "report": "MIT 等机构提出 Network of Theseus（NoT），把容易训练的网络逐层迁移到更适合部署的架构。方法通过对齐各层内部表征，让目标模型继承计算能力，再按实际任务微调。\n\n研究测试中，NoT 相比随机替换网络层提高约22%的表现；小网络可达到所测 Transformer 和卷积网络的水平。该数字不是功耗降低比例。\n\nNT 关注其对工业传感与边缘设备的价值：模型选择有机会同时考虑计算性能、内存和能耗。但部署收益仍须在具体硬件和任务上实测。",
+    "report_en": "MIT and collaborators introduce Network of Theseus, a method for transferring a trainable guide network into an architecture better suited to deployment. It replaces layers progressively while aligning their internal representations, then allows task-specific fine-tuning.\n\nIn the reported experiments, target-network performance improved by about 22% relative to random layer replacement. Smaller networks matched the tested transformer and convolutional models. That percentage measures task performance, not a measured reduction in electrical power.\n\nNT sees potential for industrial sensing and edge devices, where memory and energy budgets matter alongside accuracy. Whether a converted model delivers useful latency, memory or power savings still needs measurement on the intended hardware and workload.",
+    "logo": "mit.svg",
+    "img": "mit-theseus-efficient-networks.jpg"
+  },
+  {
+    "id": "panasonic-integrated-liquid-cooling",
+    top: 2,
+    "cat": "compute",
+    "added": "2026-12-10",
+    "date": "2026-12-04",
+    "source": "Panasonic",
+    "title": "松下：把 CDU 与自然冷却冷机联合设计",
+    "title_en": "Panasonic co-designs CDUs and free-cooling chillers",
+    "summary": "12月技术报道披露系统控制与冗余设计；两类设备已于3月在欧洲接受订单。",
+    "summary_en": "A December technical report details joint controls and redundancy; European orders began in March.",
+    "url": "https://news.panasonic.com/global/stories/19208",
+    "report": "松下12月4日介绍欧洲数据中心液冷系统的研发过程，将 CDU 与自然冷却冷机作为整体设计，协调水温、流量与控制策略。产品3月已接受订单，本次是新的技术报道。\n\n文中举例，800 kW 服务器负载对应两台 CDU 约20 kW耗电；该数字不包含完整制冷系统能耗。泵与传感器采用冗余设计，并配置双电源、漏液及水质监测。\n\nNT 关注系统温差与冷机运行的耦合：提高冷冻水温可扩大自然冷却时段，实际节能仍取决于气候、负载和完整系统边界。",
+    "report_en": "Panasonic’s December 4 report explains how it co-designed a CDU and free-cooling chiller for European AI data centers. Orders began in March; this is a new engineering account rather than a December product launch.\n\nThe company gives an example of two CDUs consuming about 20 kW for an 800 kW server load. This is CDU consumption, not total cooling-system power. It also describes redundant pumps and sensors, dual power inputs, leak detection and water-quality monitoring.\n\nNT focuses on the coupling between heat-exchanger temperature differences and chiller operation. Warmer chilled water can extend free-cooling hours, but actual savings depend on local weather, server loading and the boundary used for energy accounting.",
+    "img": "panasonic-integrated-liquid-cooling.jpg"
+  },
+  {
+    "id": "nvidia-vera-agent-computing",
+    top: 3,
+    "cat": "compute",
+    "added": "2026-12-10",
+    "date": "2026-12-01",
+    "source": "NVIDIA Newsroom",
+    "title": "NVIDIA：面向智能体工具的 Vera RTX PRO 服务器",
+    "title_en": "NVIDIA introduces Vera RTX PRO for agent tools",
+    "summary": "官方称特定 CUDA-X 工具负载最高加速200倍，并扩展 OpenShell 权限治理。",
+    "summary_en": "NVIDIA reports up to 200× for selected CUDA-X tool workloads and expands OpenShell governance.",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-and-us-technology-leaders-make-agents-faster-and-safer",
+    "report": "NVIDIA 在12月1日发布面向智能体工具调用的计算与安全方案，包括 Vera RTX PRO Server、经过验证的 CUDA-X 技能，以及 OpenShell 运行时扩展。\n\n公司称，特定 CUDA-X 工具在新平台上的性能最高为纯 x86 CPU 服务器的200倍；这一上限来自厂商所选负载，不能套用于所有模型或工程软件。合作系统供应商包括戴尔、惠普企业、联想与思科。\n\nNT 关注工程智能体如何调用数值工具并受到权限约束。选型应核对实际工具链、端到端延迟和资源成本，而非只比较峰值加速倍数。",
+    "report_en": "NVIDIA announced computing and governance infrastructure for tool-using agents on December 1. The package includes Vera RTX PRO Server, verified skills for CUDA-X libraries and extensions to the OpenShell runtime.\n\nThe company reports up to 200 times the performance of CPU-only x86 servers for selected CUDA-X-accelerated tool workloads. This is a vendor-reported upper bound, not a universal speedup for models or engineering applications. Cisco, Dell Technologies, HPE and Lenovo are listed as system suppliers.\n\nNT is interested in connecting engineering agents to numerical tools with explicit permission boundaries. Evaluation should use the actual toolchain, end-to-end latency and resource cost, rather than assuming a headline acceleration factor transfers to every workload.",
+    "logo": "nvidia.png",
+    "img": "nvidia-vera-agent-computing.jpg"
+  },
+
+  {
     "id": "mit-workspace-robot-memory",
+    top: 5,
     "cat": "ai",
     "added": "2026-12-03",
     "date": "2026-12-01",
@@ -46,6 +98,7 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "biohybrid-muscle-feedback-robot",
+    top: 4,
     "cat": "ai",
     "added": "2026-12-03",
     "date": "2026-12-02",
@@ -76,7 +129,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "poseidon-aircraft-cfd-workflow",
-    top: 1,
     "cat": "ai",
     "added": "2026-11-30",
     "date": "2026-11-17",
@@ -155,7 +207,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "mit-human-loop-design",
-    top: 3,
     "cat": "ai",
     "added": "2026-11-28",
     "source": "MIT News",
@@ -235,7 +286,6 @@ window.NT_HUB_ITEMS = [
 
   {
     id: "mit-flying-microrobot-onboard-autonomy",
-    top: 5,
     cat: "ai",
     added: "2026-11-19",
     date: "2026-11-18",
@@ -268,7 +318,6 @@ window.NT_HUB_ITEMS = [
     logo: "nvidia.png" },
   {
     id: "ecolab-coolit-chx3000-smart-cdu",
-    top: 2,
     cat: "compute",
     added: "2026-11-19",
     date: "2026-11-16",
@@ -285,7 +334,6 @@ window.NT_HUB_ITEMS = [
     logo: "coolit.svg" },
   {
     id: "compal-rubin-rack-liquid-cooling",
-    top: 4,
     cat: "compute",
     added: "2026-11-19",
     date: "2026-11-18",
@@ -804,6 +852,39 @@ window.NT_HUB_ITEMS = [
 
   /* ---------------- 论文与模型（hf） ---------------- */
   {
+    "id": "code-any-shape-programs",
+    "cat": "hf",
+    "added": "2026-12-10",
+    "date": "2026-12-07",
+    "source": "Hugging Face / arXiv",
+    "title": "Code Any Shape：从单张图生成可编辑三维程序",
+    "title_en": "Code Any Shape turns one image into an editable 3D program",
+    "summary": "61.7万组三元数据，覆盖约1.98万类别；单次前向生成 GeoFunc 几何程序。",
+    "summary_en": "617,000 triplets span about 19,800 categories; one forward pass generates a GeoFunc geometry program.",
+    "url": "https://huggingface.co/papers/2612.11712",
+    "report": "Code Any Shape 用视觉语言模型把单张图像转成可编辑的三维程序，避免反复渲染、比较再修改的昂贵推理流程。论文于12月7日发布，12月9日进入 Hugging Face 日榜。\n\n团队提出 GeoFunc 几何语言，并构建61.7万组图像、三维形状与代码数据，覆盖五个领域、约1.98万类别。作者在指定基准上报告接近智能体方法的效果，成本约为其二百分之一。\n\nNT 认为它可帮助生成仿真场景初稿，但视觉相似不等于工程可用；尺寸、拓扑、材料与边界条件仍需校验。",
+    "report_en": "Code Any Shape generates editable 3D programs from a single image using a vision-language model. Its December 7 paper appeared in Hugging Face’s December 9 selection. Unlike iterative render-and-compare agents, it generates a program in one forward pass.\n\nThe authors introduce the GeoFunc geometry language and 617,000 image–shape–code triplets across five domains and roughly 19,800 categories. On their benchmarks, they report performance comparable to agent-based methods at roughly one two-hundredth of the cost.\n\nNT sees a possible route to initial simulation-scene geometry. Visual alignment alone does not establish engineering validity: dimensions, topology, material assignments and boundary conditions still need independent checks before analysis.",
+    "logo": "huggingface.svg",
+    "img": "code-any-shape-programs.jpg"
+  },
+  {
+    "id": "metromesh-city-geometry",
+    "cat": "hf",
+    "added": "2026-12-10",
+    "date": "2026-12-08",
+    "source": "Hugging Face / arXiv",
+    "title": "MetroMesh：稀疏航拍重建带尺度的城市网格",
+    "title_en": "MetroMesh reconstructs metric city meshes from sparse views",
+    "summary": "三个未见城市测试中，极稀疏输入下 Chamfer 距离比最优对照低26%–66%。",
+    "summary_en": "Across three unseen cities, Chamfer distance fell 26–66% versus the best baseline in extremely sparse settings.",
+    "url": "https://huggingface.co/papers/2612.13005",
+    "report": "MetroMesh 将生成式三维先验用于城市网格重建，输入少量航拍图像，按具有真实尺度的重叠区块生成体素和带纹理网格，再拼成完整场景。论文于12月8日发布。\n\n方法通过遮蔽体素补全恢复楼宇遮挡区，并用观测几何约束生成过程。三个未参与训练的城市中，极稀疏输入下的 Chamfer 距离比各城市最优对照低26%–66%。\n\nNT 关注它对城市风环境建模的前处理价值。不过几何补全会引入推断，风道、建筑间隙及网格质量仍需现场数据和仿真检查。",
+    "report_en": "MetroMesh applies generative 3D priors to city reconstruction from sparse aerial photographs. Published on December 8, it generates overlapping chunks with metric scale, predicting voxel occupancy and textured meshes before assembling a complete scene.\n\nMasked voxel completion infers obscured regions while observed geometry anchors generation. In tests on three cities absent from training, the authors report 26–66% lower Chamfer distance than the strongest baseline for each city under extremely sparse inputs.\n\nNT sees potential in preparing geometry for urban wind and thermal studies. Generated completion remains an inference, however. Building gaps, flow passages and mesh quality require independent observations and simulation checks; the reconstruction benchmark does not validate downstream CFD predictions.",
+    "logo": "huggingface.svg",
+    "img": "metromesh-city-geometry.jpg"
+  },
+
+  {
     "id": "dexwam-human-data-manipulation",
     "cat": "hf",
     "date": "2026-12-06",
@@ -1115,6 +1196,41 @@ window.NT_HUB_ITEMS = [
 
   /* ---------------- 硕博留学 ---------------- */
   {
+    "id": "surrey-ai-unsteady-cfd",
+    "cat": "study",
+    "added": "2026-12-10",
+    "date": "2026-12-01",
+    "source": "University of Surrey / jobs.ac.uk",
+    "title": "萨里博士：用 AI 加速非定常 CFD",
+    "title_en": "Surrey PhD: AI for unsteady CFD",
+    "summary": "资助42个月，津贴£26,805/年；仅限英国本土学费资格，1月17日截止。",
+    "summary_en": "42 months of funding and £26,805/year; home-fee eligibility required. Deadline: January 17.",
+    "url": "https://www.jobs.ac.uk/job/DTU834/phd-studentship-artificial-intelligence-for-accelerating-unsteady-fluid-flow-simulations",
+    "report": "萨里大学12月1日发布博士项目，以高保真 CFD 数据训练机器学习模型，加速燃气轮机非定常流动预测，并研究训练样本需求与数据生成成本。项目属于罗尔斯·罗伊斯牵头的合作计划。\n\n资助42个月，覆盖英国本土学费，津贴为每年£26,805，另有项目研究培训经费。计划2027年4月开始，申请截止2027年1月17日。\n\n该名额明确仅向具备英国本土学费资格者开放，不是面向所有国际学生的全奖。适合流体力学、数值方法基础扎实，希望结合机器学习的申请者。",
+    "report_en": "The University of Surrey posted this PhD on December 1. It will use high-fidelity CFD data to train models for unsteady gas-turbine flows, examining training-data requirements and the cost of generating samples within a Rolls-Royce-led collaboration.\n\nFunding covers 42 months, home-rate tuition and a stated stipend of £26,805 per year, with additional project research and training support. The planned start is April 2027 and the application deadline is January 17, 2027.\n\nEligibility is explicitly restricted to candidates paying UK/home fees; this is not an unrestricted international scholarship. NT considers it relevant to applicants with strong fluid-mechanics or numerical-methods foundations who want to develop physically grounded machine-learning approaches.",
+    "deadline": "2027-01-17",
+    "when": "英国 Guildford · 仅限本土学费资格",
+    "when_en": "Guildford, UK · Home-fee eligibility required"
+  },
+  {
+    "id": "greenwich-multiphysics-solidification",
+    "cat": "study",
+    "added": "2026-12-10",
+    "date": "2026-12-02",
+    "source": "University of Greenwich / jobs.ac.uk",
+    "title": "格林威治博士：电磁场、流动与凝固多物理建模",
+    "title_en": "Greenwich PhD: coupled flow and solidification modelling",
+    "summary": "12月2日发布，含国际申请资格；研究从枝晶到铸锭尺度的热流耦合，12月29日截止。",
+    "summary_en": "Posted December 2 and open to international applicants; thermal-flow coupling across scales. Closes December 29.",
+    "url": "https://www.jobs.ac.uk/job/DTV082/phd-studentship-electromagnetic-control-of-metal-solidification-multiscale-multiphysics-modelling-from-dendritic-to-bulk-scales",
+    "report": "格林威治大学12月2日发布全资助博士，研究时变电磁场如何控制液态金属流动与凝固组织，联立电磁、传热、流体和溶质输运模型，贯通枝晶与宏观尺度。\n\n项目结合X射线实验和铸造实验验证，列出 COMSOL、Python 与 AI 工具。公告资助金额为£22,780–£24,780，列明可接受国际申请者，截止12月29日；具体资助期限与学费安排需向项目确认。\n\nNT 认为它更适合多物理场数值模拟与实验交叉背景，重点是有物理验证的耦合建模，而非只训练单一代理网络。",
+    "report_en": "The University of Greenwich advertised this funded PhD on December 2. It studies how time-varying electromagnetic fields control liquid-metal flow and solidification, coupling electromagnetism, heat transfer, fluid motion and solute transport from dendrites to bulk scales.\n\nThe project combines X-ray and casting experiments with modelling and mentions COMSOL, Python and AI tools. The advertisement lists funding of £22,780–£24,780, includes international eligibility and closes on December 29. Applicants should confirm funding duration and detailed tuition arrangements directly.\n\nNT sees a strong fit for candidates bridging multiphysics numerics and experimental validation. The central challenge is reliable coupled modelling across scales, rather than training a stand-alone surrogate without physical checks.",
+    "deadline": "2026-12-29",
+    "when": "英国伦敦 · 含国际申请资格",
+    "when_en": "London, UK · International applicants eligible"
+  },
+
+  {
     "id": "sjtu-chip-thermal-phd",
     "cat": "study",
     "added": "2026-11-27",
@@ -1235,6 +1351,25 @@ window.NT_HUB_ITEMS = [
     logo: "cwru.svg" },
 
   /* ---------------- 会议与竞赛 ---------------- */
+  {
+    "id": "china-simulation-finals-december",
+    "cat": "contest",
+    "added": "2026-12-10",
+    "date": "2026-12-07",
+    "source": "中国仿真学会",
+    "title": "中国仿真创新应用大赛：12月总决赛安排",
+    "title_en": "China simulation competition: December finals schedule",
+    "summary": "12月7日正式通知：总决赛12月8–15日分赛道进行，仅面向已入围团队。",
+    "summary_en": "December 7 notice: track-specific finals run December 8–15 for already qualified teams.",
+    "url": "https://www.siac.net.cn/article/37",
+    "report": "中国仿真学会12月7日发布全国总决赛通知，2026年中国仿真创新应用大赛于12月8日至15日按赛道组织决赛。具体答辩时段由赛道工作组另行通知已入围团队。\n\n评审采用线上答辩、作品材料评审两类形式；团队答辩不少于两人，且必须是报名系统中的原成员。展示时长、问答与评分细则以各赛道专项通知和赛事章程为准。\n\nNT 提醒，这是一份决赛安排，不是新的开放报名。相关团队应检查所属赛道最新通知，并准备模型依据、验证结果与应用价值，避免只展示软件操作过程。",
+    "report_en": "The China Simulation Federation issued its national-finals notice on December 7. Finals for the 2026 China Simulation Innovation and Application Competition run by track from December 8 to 15. Qualified teams receive their specific presentation slots from track organizers.\n\nAssessment combines online defenses and submitted materials. Team defenses require at least two participants, all of whom must be original registered members. Presentation duration, questions and scoring follow the relevant track notice and competition rules.\n\nNT emphasizes that this announces finals arrangements, not a new open registration round. Participating teams should check their track’s latest instructions and prepare evidence for model assumptions, validation and application value rather than relying only on a software demonstration.",
+    "source_en": "China Simulation Federation",
+    "deadline": "2026-12-15",
+    "when": "12月8–15日 · 已入围团队参赛",
+    "when_en": "December 8–15 · Qualified teams only"
+  },
+
   {
     "id": "guangzhou-wind-thermal-modeling",
     "cat": "contest",
@@ -1533,6 +1668,58 @@ window.NT_HUB_ITEMS = [
     logo: "ctf-for-science.svg" },
 
   /* ---------------- 实习与工作（jobs） ---------------- */
+  {
+    "id": "physicsx-senior-research-newyork",
+    "cat": "jobs",
+    "added": "2026-12-10",
+    "date": "2026-12-03",
+    "source": "PhysicsX",
+    "title": "PhysicsX 纽约：物理 AI 高级研究科学家",
+    "title_en": "PhysicsX New York: Senior Research Scientist",
+    "summary": "12月3日新发布；博士背景，神经算子、几何学习或时空生成模型方向。",
+    "summary_en": "First published December 3; PhD expertise in neural operators, geometric learning or spatiotemporal generation.",
+    "url": "https://job-boards.eu.greenhouse.io/physicsx/jobs/5058261101",
+    "report": "PhysicsX 为工业工程开发物理 AI 与仿真软件，此岗位位于纽约，官方招聘接口记录首次发布于12月3日。职责包括带领研究工作、把客户工程问题转为数学建模任务，并协同团队将模型交付到生产系统。\n\n要求相关领域博士，专长可为神经算子、PDE 概率方法、网格与点云学习或几何及时空生成模型；理想候选人有超过四年行业数据建模经验，熟悉 Python、PyTorch/CUDA 等。\n\n岗位未公开薪资。NT 建议重点展示物理问题定义、泛化验证和模型落地证据，这是研究带队岗位，不是入门实习。",
+    "report_en": "PhysicsX develops physics-AI and simulation software for industrial engineering. Its official recruiting feed records this New York position as first published on December 3. The scientist will lead research streams, formulate engineering problems mathematically and help turn models into production-ready software.\n\nA relevant PhD is required, with expertise in neural operators or probabilistic PDE methods, geometric learning for meshes and point clouds, or generative geometry and spatiotemporal models. More than four years of industrial data-driven experience is desirable, alongside Python and frameworks such as PyTorch/CUDA.\n\nNo salary is published. NT recommends demonstrating physical problem formulation, generalization studies and deployment evidence. This is a research-leadership position, not an entry-level internship.",
+    "logo": "physicsx.png",
+    "when": "美国纽约",
+    "when_en": "New York, USA"
+  },
+  {
+    "id": "figure-agent-developer-platform",
+    "cat": "jobs",
+    "added": "2026-12-10",
+    "date": "2026-12-03",
+    "source": "Figure",
+    "title": "Figure：机器人研发与多智能体工具平台工程师",
+    "title_en": "Figure: agentic developer-platform engineer",
+    "summary": "12月3日发布；7年以上经验，年基本薪资18万–25万美元。",
+    "summary_en": "Posted December 3; 7+ years of experience and $180,000–250,000 annual base salary.",
+    "url": "https://job-boards.greenhouse.io/figureai/jobs/4733823006",
+    "report": "Figure 招聘 Senior/Staff 开发效率工程师，地点为美国圣何塞，官方接口记录12月3日发布。工作覆盖人形机器人软件的构建、测试、持续集成与研发环境，并让多智能体协同参与工程任务。\n\n要求计算机相关本科或硕士、七年以上行业经验，熟悉 C++/Python 构建工具、Linux、容器和大型 CI 系统，并有 AI 编程智能体的实际使用经验。年基本薪资为18万–25万美元。\n\nNT 关注其对可验证工程自动化的强调：快速测试、共享上下文和权限隔离同样重要。适合机器人软件基础设施背景，而不是只会编写提示词的申请者。",
+    "report_en": "Figure’s Senior/Staff development-productivity position was first published on December 3 in its official feed. Based in San Jose, it covers build systems, testing, CI and development environments for humanoid-robot software, including infrastructure for parallel and supervised coding agents.\n\nRequirements include a relevant bachelor’s or master’s degree, at least seven years of industry experience, strong C++/Python build-tool knowledge, Linux, containers and large-scale CI. Hands-on work with AI coding agents is also required. The stated annual base salary is $180,000–250,000.\n\nNT highlights the emphasis on verification and permission-aware engineering context. Candidates should demonstrate reliable automation and infrastructure outcomes, not simply familiarity with prompting language models.",
+    "logo": "figure.png",
+    "when": "美国圣何塞",
+    "when_en": "San Jose, USA"
+  },
+  {
+    "id": "figure-robot-prototype-machining",
+    "cat": "jobs",
+    "added": "2026-12-10",
+    "date": "2026-12-04",
+    "source": "Figure",
+    "title": "Figure：人形机器人原型制造 CNC 技师",
+    "title_en": "Figure: CNC machinist for robot prototyping",
+    "summary": "12月4日发布；相关经验5年以上，基本时薪50–75美元。",
+    "summary_en": "Posted December 4; 5+ years of relevant experience and $50–75/hour base pay.",
+    "url": "https://job-boards.greenhouse.io/figureai/jobs/4734056006",
+    "report": "Figure 在圣何塞招聘 CNC 技师，官方接口记录12月4日发布，面向人形机器人原型车间与制造团队。工作包括评估材料和工装、编程与操作机床、改进设计可制造性，以及维护设备和生产记录。\n\n岗位要求五年以上相关行业经验，熟练使用数控车床和铣床，能读懂工程文件；带动力刀具车床、三轴铣床及手动车铣设备均在工作范围内。基本时薪为50–75美元。\n\nNT 将其作为机器人实体制造岗位收录。适合精密加工与快速原型经验者，申请应突出零件质量、交付效率和安全操作，而非算法研究。",
+    "report_en": "Figure posted this San Jose CNC machinist role on December 4, according to its official recruitment feed. The position supports a humanoid-robot prototyping shop and manufacturing teams, covering materials, tooling, machine programming, design feedback and equipment maintenance.\n\nApplicants need at least five years of relevant industry experience, competence with CNC lathes and mills, and the ability to interpret engineering documentation. Work includes live-tooling lathes, three-axis mills and manual machinery. The stated base pay is $50–75 per hour.\n\nNT includes it as a hands-on robotics manufacturing opportunity. Precision machining and rapid-prototyping experience are the relevant strengths; applicants should show quality, delivery and safe-operation outcomes rather than algorithm-research credentials.",
+    "logo": "figure.png",
+    "when": "美国圣何塞",
+    "when_en": "San Jose, USA"
+  },
+
   {
     "id": "1x-simulation-tools-engineer",
     "cat": "jobs",

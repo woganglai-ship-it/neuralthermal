@@ -15,7 +15,7 @@
       xhsDone: '已复制标题和链接，打开小红书粘贴即可', wxTitle: '用微信扫一扫', wxNote: '在微信里打开后，点右上角「···」即可发给朋友或分享到朋友圈。',
       wxIn: '点右上角「···」，即可发给朋友或分享到朋友圈。', close: '关闭', copyFail: '复制失败，请手动复制地址栏里的链接',
       orig: { ai: '阅读原文', compute: '阅读原文', oss: '打开项目主页', hf: '在 Hugging Face 查看', study: '查看原始招生信息并申请', contest: '前往官网查看详情', jobs: '查看原始岗位并申请' }, origFrom: '原文来自',
-      ai: '物理 AI', compute: '先进计算', oss: '开源工具', hf: '论文与模型', study: '硕博留学', contest: '会议与论坛', jobs: '实习与工作', more: '查看更多', past: n => `往期（${n} 条）`, empty: '暂无条目。',
+      ai: '物理 AI', compute: '先进计算', oss: '开源工具', hf: '论文与模型', study: '硕博留学', contest: '会议与论坛', jobs: '实习与工作', more: '查看更多', past: n => `往期（${n} 条）`, empty: '暂无已核实的本月新条目，可查看往期。',
       due: '截止', closed: '已截止', tabs: '栏目',
       askH: '想申这个方向？', ask: '不确定自己的背景对不对口，可以加微信，说说你的专业和想申的岗位，我们从课题角度给些建议。', askScan: '微信扫码或长按识别', askAlt: '微信二维码',
       studyNote: '不确定背景是否对口？每篇解读末尾可以加微信聊聊。',
@@ -31,7 +31,7 @@
       xhsDone: 'Title and link copied. Paste them into Xiaohongshu.', wxTitle: 'Scan with WeChat', wxNote: 'Open it in WeChat, then tap “···” at the top right to send it to a chat or post it to Moments.',
       wxIn: 'Tap “···” at the top right to send this to a chat or post it to Moments.', close: 'Close', copyFail: 'Could not copy. Please copy the link from the address bar.',
       orig: { ai: 'Read the original', compute: 'Read the original', oss: 'Open the project', hf: 'View on Hugging Face', study: 'See the original posting and apply', contest: 'Go to the official page', jobs: 'See the original job and apply' }, origFrom: 'Original from',
-      ai: 'Physical AI', compute: 'Advanced computing', oss: 'Open-source tools', hf: 'Papers & models', study: 'Graduate study abroad', contest: 'Conferences & forums', jobs: 'Internships & jobs', more: 'Show more', past: n => `Archive (${n})`, empty: 'Nothing here yet.',
+      ai: 'Physical AI', compute: 'Advanced computing', oss: 'Open-source tools', hf: 'Papers & models', study: 'Graduate study abroad', contest: 'Conferences & forums', jobs: 'Internships & jobs', more: 'Show more', past: n => `Archive (${n})`, empty: 'No verified new items this month. See the archive.',
       due: 'Deadline', closed: 'Closed', tabs: 'Sections',
       askH: 'Considering this direction?', ask: 'Not sure your background fits? Add us on WeChat, tell us your field and the position you have in mind, and we will share our view on the research fit.', askScan: 'Scan with WeChat, or press and hold to open', askAlt: 'WeChat QR code',
       studyNote: 'Not sure your background fits? Each brief ends with a WeChat contact.',
@@ -75,13 +75,15 @@
   });
   const daysAgo = d => (Date.parse(today) - Date.parse(d)) / 864e5;
 
-  // Newest collection day first; inside a day, newest publish date first, undated last.
-  items.sort((a, b) => (b.added || '').localeCompare(a.added || '') || (b.date || '0').localeCompare(a.date || '0'));
+  // Collection dates must not promote old sources into the latest issue.
+  items.sort((a, b) => (b.date || '').localeCompare(a.date || '') || (b.added || '').localeCompare(a.added || ''));
 
   // An item expires once its deadline passes; without a deadline, 物理 AI and 先进计算 keep 30 days from collection, others 90.
   const expired = x => x.deadline ? x.deadline < today : daysAgo(x.added || today) > (x.cat === 'ai' || x.cat === 'compute' ? 30 : x.cat === 'jobs' ? 45 : 90);
-  const current = items.filter(x => !expired(x));
-  const past = items.filter(expired);
+  const monthStart = today.slice(0, 7) + '-01';
+  const archived = x => !x.date || x.date < monthStart || expired(x);
+  const current = items.filter(x => !archived(x));
+  const past = items.filter(archived).sort((a, b) => (b.date || b.added || '').localeCompare(a.date || a.added || ''));
 
   function card(x, rank) {
     const meta = [`<span class="hub-cat ${x.cat}">${CAT[x.cat] || ''}</span>`, `<span>${esc(pick(x, 'source'))}</span>`];
@@ -126,7 +128,7 @@
   function renderPast() {
     let html = '', last = '';
     for (const x of past) {
-      const m = (x.added || '').slice(0, 7);
+      const m = (x.date || x.added || '').slice(0, 7);
       if (m !== last) { last = m; html += `<h3 class="hub-month">${day(m)}</h3>`; }
       html += card(x);
     }
