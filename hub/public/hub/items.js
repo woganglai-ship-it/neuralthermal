@@ -13,8 +13,71 @@
 window.NT_HUB_ITEMS = [
   /* ---------------- 物理 AI 与先进计算（ai / compute） ---------------- */
   {
+    "id": "tue-agent-chip-design",
+    "cat": "compute",
+    "added": "2026-12-12",
+    "date": "2026-12-10",
+    "source": "TU Eindhoven",
+    "title": "TU/e：AI 智能体协作设计类脑芯片",
+    "title_en": "TU/e uses AI agents to design a neuromorphic chip",
+    "summary": "设计改动后，完整重跑与验证不到3小时；130 nm 芯片尚未流片。",
+    "summary_en": "A modified design can be rerun and verified in under three hours; the 130 nm chip has not been fabricated.",
+    "url": "https://www.tue.nl/en/news-and-events/news-overview/10-12-2026-tue-designs-a-complete-brain-inspired-chip-with-ai-agents-on-its-own-supercomputer",
+    "report": "TU/e 团队让 AI 智能体参与类脑芯片从逻辑代码到制造前检查的流程，关键决策仍由专家负责。芯片采用130 nm工艺，结合 RISC-V 处理器与脉冲神经网络加速器。\n\n校方称，设计修改后可在不到3小时内重跑并验证，已通过设计规则和版图一致性检查，计划2027年初流片，目前没有实测芯片结果。配图为校方提供的 AI 示意图。\n\nNT 关注可重复的验证流程：自动改代码的速度，只有与检查覆盖率和后续硅验证结合，才有工程意义。",
+    "report_en": "TU Eindhoven reports an agent-assisted workflow for a neuromorphic chip, spanning logic code and checks before fabrication. Human experts retain critical decisions. The 130 nm design combines a RISC-V processor with a spiking neural-network accelerator.\n\nThe university says a modified design can be rerun and verified in under three hours. It passed design-rule and layout-versus-schematic checks, with fabrication planned for early 2027. There are no measured silicon results yet. The university supplied the accompanying AI-generated illustration.\n\nNT sees the engineering value in repeatable verification. Faster code revision becomes useful when it is backed by adequate checks and, eventually, validation on manufactured silicon.",
+    "top": 1,
+    "img": "tue-agent-chip-design.jpg"
+  },
+  {
+    "id": "sandia-glare-grayscale-lithography",
+    "cat": "compute",
+    "added": "2026-12-12",
+    "date": "2026-12-10",
+    "source": "Sandia National Laboratories",
+    "title": "GLARE：缩短灰度光刻掩模试制周期",
+    "title_en": "GLARE shortens grayscale lithography mask prototyping",
+    "summary": "3D 打印树脂经高温碳化形成灰度掩模；团队报告试制可缩短至一天内。",
+    "summary_en": "Printed resin is carbonized into grayscale masks; the team reports prototyping in less than a day.",
+    "url": "https://www.sandia.gov/labnews/2026/12/10/glare-that-redefines-view/",
+    "report": "Sandia 介绍 GLARE 灰度光刻技术：先用商用3D打印机制作树脂结构，再经高温处理形成保留表面形貌的碳结构，控制不同位置的透光量。该方法获得2026年 R&D 100 奖。\n\n团队称，传统试制掩模可能耗时数月，GLARE 可缩短到一天内，适用于微型光学元件等结构探索；成熟设计仍可转向成本更高的生产方案。\n\nNT 关注它降低微结构迭代成本的可能性。这是原型制造方法，不能据此推断已适用于所有先进芯片量产工艺。",
+    "report_en": "Sandia describes GLARE, a method for grayscale lithography masks that starts with commercially printed resin structures. Heating converts them into smaller carbon structures that retain the surface topography and regulate light transmission. The technology received a 2026 R&D 100 Award.\n\nThe researchers report reducing prototype-mask turnaround from months to less than a day. Potential applications include micro-optical components. Once a design is settled, engineers can still move to more expensive production approaches.\n\nNT is interested in faster iteration of microstructures, where fabrication delays can dominate development. This is a prototyping method; the report does not establish its suitability for every advanced semiconductor production process.",
+    "top": 2,
+    "img": "sandia-glare-grayscale-lithography.jpg"
+  },
+  {
+    "id": "sandia-spot-local-autonomy",
+    "cat": "ai",
+    "added": "2026-12-12",
+    "date": "2026-12-08",
+    "source": "Sandia National Laboratories",
+    "title": "Sandia：机器狗离线完成感知与巡检",
+    "title_en": "Sandia develops offline perception for robot inspection",
+    "summary": "Spot 结合激光雷达、视觉模型与本地 GPU；复杂环境中的操作交互仍是难点。",
+    "summary_en": "Spot combines lidar, vision models and an onboard GPU; physical interaction remains a challenge.",
+    "url": "https://www.sandia.gov/labnews/2026/12/08/how-to-train-your-robot/",
+    "report": "Sandia 为商用机器狗 Spot 开发巡检能力，通过激光雷达与相机建立环境地图，再用视觉模型识别容器和封签，减少人员重复检查的负担。\n\n团队使用真实与合成图像训练检测模型，也测试了小型视觉语言模型。算法在机载 GPU 上运行，适应无法联网的场所；大范围探索和调整目标姿态等物理交互仍未完全解决。\n\nNT 关注本地计算与任务约束的结合：边缘部署不能只看模型识别率，还要同时验证导航、续航和真实环境中的可靠性。",
+    "report_en": "Sandia is developing inspection capabilities for the commercial Spot robot. Lidar and cameras support mapping, while vision models detect containers and inspection seals. The aim is to reduce repetitive inspection work for personnel.\n\nThe team trained detection models with real and synthetic images and also tested small vision-language models. An onboard GPU enables inference without internet access. Exploring larger areas and physically repositioning objects remain challenges, so the work is not a demonstration of unrestricted autonomy.\n\nNT sees a useful connection between local computing and operational constraints. Evaluating an edge robot requires more than object-detection accuracy: navigation, endurance and reliability in the actual environment must be assessed together.",
+    "top": 3,
+    "img": "sandia-spot-local-autonomy.jpg"
+  },
+  {
+    "id": "crashtral-vehicle-foundation-model",
+    "cat": "ai",
+    "added": "2026-12-12",
+    "date": "2026-12-02",
+    "source": "Mistral AI / arXiv",
+    "title": "Crashtral：把整车碰撞仿真变成代理模型",
+    "title_en": "Crashtral learns a surrogate for full-vehicle crashes",
+    "summary": "5.5万组碰撞仿真，4万组用于预训练；以12月2日论文首版为发布日期。",
+    "summary_en": "55,000 crash simulations, including 40,000 for pretraining; dated to the December 2 preprint.",
+    "url": "https://arxiv.org/abs/2612.04257",
+    "report": "Mistral 的 Crashtral 面向整车正面碰撞，学习跨车型、材料与部件厚度的仿真响应。论文首版发表于12月2日，数据集含5.5万组仿真，其中4万组用于预训练。\n\n作者报告，在比预训练网格细10倍的设置下，微调达到3%相对误差，所需仿真样本比从头训练少18倍。该数字属于论文的特定测试；官方计划2027年1月开放权重，目前仍是预览。\n\nNT 关注跨几何迁移与样本成本。它适合探索快速方案筛选，不能直接替代安全验证或高保真有限元复核。",
+    "report_en": "Crashtral is a Mistral foundation model for frontal full-vehicle crash responses across vehicle designs, materials and part thicknesses. Its December 2 preprint describes 55,000 simulations, including 40,000 used for pretraining.\n\nOn meshes ten times finer than the pretraining meshes, the authors report 3% relative error after fine-tuning with 18 times fewer simulations than training from scratch. These numbers refer to the tested setup. Mistral plans a January 2027 weights release; the current offering is a preview.\n\nNT is interested in transfer across geometries and reduced sample costs for engineering surrogates. The work suggests opportunities for early design screening, rather than a substitute for safety validation or high-fidelity finite-element checks.",
+    "top": 4,
+    "img": "crashtral-vehicle-foundation-model.jpg"
+  },
+  {
     "id": "mit-theseus-efficient-networks",
-    top: 1,
     "cat": "ai",
     "added": "2026-12-10",
     "date": "2026-12-09",
@@ -31,7 +94,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "panasonic-integrated-liquid-cooling",
-    top: 2,
     "cat": "compute",
     "added": "2026-12-10",
     "date": "2026-12-04",
@@ -47,7 +109,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "nvidia-vera-agent-computing",
-    top: 3,
     "cat": "compute",
     "added": "2026-12-10",
     "date": "2026-12-01",
@@ -65,7 +126,6 @@ window.NT_HUB_ITEMS = [
 
   {
     "id": "mit-workspace-robot-memory",
-    top: 5,
     "cat": "ai",
     "added": "2026-12-03",
     "date": "2026-12-01",
@@ -82,6 +142,7 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "nvidia-physical-ai-factory-stack",
+    top: 5,
     "cat": "ai",
     "added": "2026-12-03",
     "date": "2026-12-01",
@@ -98,7 +159,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "biohybrid-muscle-feedback-robot",
-    top: 4,
     "cat": "ai",
     "added": "2026-12-03",
     "date": "2026-12-02",
@@ -851,6 +911,53 @@ window.NT_HUB_ITEMS = [
     img: "google-datacenter-water-usage-redaction.jpg" },
 
   /* ---------------- 论文与模型（hf） ---------------- */
+  {
+    "id": "wm4vla-execution-aligned-control",
+    "cat": "hf",
+    "added": "2026-12-12",
+    "date": "2026-12-10",
+    "source": "arXiv",
+    "title": "WM4VLA：预测执行时刻，减少控制错位",
+    "title_en": "WM4VLA forecasts observations for real-time robot control",
+    "summary": "世界模型预测环节在 RTX 4090 上从4.18秒降至31.3毫秒；测试包含动态传送带抓取。",
+    "summary_en": "The world-model pipeline drops from 4.18 s to 31.3 ms on an RTX 4090, with dynamic conveyor-picking tests.",
+    "url": "https://arxiv.org/abs/2612.17132",
+    "report": "WM4VLA 针对视觉语言动作模型的延迟问题：机器人执行动作时，下一段动作往往依据已经过时的画面规划。方法先预测实际执行时刻的观测，再交给策略生成动作。\n\n作者用按预测时距条件化的世界模型直接生成目标帧，并将相关预测流程从4.18秒加速到31.3毫秒，硬件为单张 RTX 4090。测试覆盖仿真与真实动态传送带抓取。\n\nNT 关注预测误差与计算延迟的联合设计。这是预印本实验，31.3毫秒不应理解为整套机器人任务的端到端耗时。",
+    "report_en": "WM4VLA addresses a timing problem in vision-language-action policies: a robot may plan its next action chunk using an image that is already outdated when execution begins. It forecasts the execution-time observation before asking the policy to plan.\n\nA horizon-conditioned world model predicts the target observation directly. The authors report accelerating the forecasting pipeline from 4.18 seconds to 31.3 milliseconds on one RTX 4090. Evaluation covers simulation and a real dynamic conveyor-picking task.\n\nNT is interested in jointly designing prediction accuracy and latency. These are preprint experiments, and the reported 31.3 milliseconds should not be interpreted as the end-to-end duration of the complete robot task.",
+    "logo": "arxiv.svg"
+  },
+  {
+    "id": "world-model-codec-shortcuts",
+    "cat": "hf",
+    "added": "2026-12-12",
+    "date": "2026-12-10",
+    "source": "arXiv",
+    "title": "世界模型懂时间，还是记住了压缩痕迹？",
+    "title_en": "Do world models learn time or video codec shortcuts?",
+    "summary": "COCOCHAOS 与 AoT Codec-Free 两类评估，检查正放/倒放识别是否依赖编码伪影。",
+    "summary_en": "COCOCHAOS and AoT Codec-Free test whether forward/backward video judgments rely on codec artifacts.",
+    "url": "https://arxiv.org/abs/2612.17284",
+    "report": "一篇新预印本重新检查世界模型的时间理解能力：判断视频正放还是倒放，看似需要理解物理过程，但视频编码产生的不对称痕迹可能提供捷径。\n\n作者提出 COCOCHAOS 检查模型对编码信息的敏感性，并用 AoT Codec-Free 在去除相关线索后评估表现。两种常见评估范式均显示，压缩伪影会影响结果。\n\nNT 认为这对物理 AI 评测很重要：高分可能混入数据处理痕迹。测试时应控制编码与预处理条件，但不能据此断言所有世界模型都不理解物理。",
+    "report_en": "A new preprint revisits whether video and world models understand the direction of time. Distinguishing forward from backward playback seems to require physical reasoning, but asymmetric video-compression artifacts can provide an unintended shortcut.\n\nThe authors introduce COCOCHAOS to measure sensitivity to codec information and AoT Codec-Free to evaluate performance without those cues. Results across two evaluation paradigms indicate that codec artifacts can influence judgments previously attributed to temporal understanding.\n\nNT considers this relevant to physical-AI benchmarking: a high score can partly reflect preprocessing rather than the intended capability. Encoding and preprocessing should be controlled during evaluation. The finding does not establish that every world model lacks physical understanding.",
+    "img": "world-model-codec-shortcuts.jpg",
+    "logo": "arxiv.svg"
+  },
+  {
+    "id": "steer-s1-guided-manipulation",
+    "cat": "hf",
+    "added": "2026-12-12",
+    "date": "2026-12-09",
+    "source": "arXiv",
+    "title": "Steer-S1：推理指导与精细动作分工",
+    "title_en": "Steer-S1 separates reasoning from precise robot actions",
+    "summary": "6,500小时预训练数据；RoboTwin 2.0 实验总体成功率80.1%。",
+    "summary_en": "Pretrained with 6,500 hours of data; the paper reports 80.1% overall success on RoboTwin 2.0.",
+    "url": "https://arxiv.org/abs/2612.15277",
+    "report": "Steer-S1 将任务理解与动作执行分工：外部视觉语言模型给出目标、对象和运动提示，世界动作模型把这些提示转为机器人动作，避免每一步都依赖昂贵推理。\n\n作者构建6,500小时 SteerData，联合子任务指令、目标框和二维末端轨迹进行预训练。在 RoboTwin 2.0 测试中，总体成功率为80.1%；具体收益取决于实验设置。\n\nNT 关注分层系统如何减少推理开销，同时保留操作精度。这是预印本，基准成功率仍需要在目标设备、物体与任务上重新验证。",
+    "report_en": "Steer-S1 separates task understanding from precise robot execution. An external vision-language model supplies guidance about the objective, target object and motion, while a world-action model converts that guidance into actions.\n\nThe authors build a 6,500-hour SteerData corpus aligned with subtask instructions, target boxes and two-dimensional end-effector trajectories. Their experiments report 80.1% overall success on RoboTwin 2.0. The reported gains depend on the benchmark and guidance setup.\n\nNT is interested in reducing expensive reasoning calls while retaining manipulation precision. The architecture offers a useful way to divide responsibilities across models. As a preprint result, its benchmark success rate still requires independent validation on the intended robot, objects and tasks.",
+    "img": "steer-s1-guided-manipulation.jpg",
+    "logo": "arxiv.svg"
+  },
   {
     "id": "code-any-shape-programs",
     "cat": "hf",
