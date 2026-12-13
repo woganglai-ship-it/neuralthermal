@@ -34,7 +34,7 @@
 
 ## 2. 更新频率
 
-- **每天一期**（2026-11-18 起，原为每两天一期）。本机用定时任务每天上午 9 点左右自动运行。
+- **每天一期**（2026-11-18 起，原为每两天一期）。云端工作流按北京时间每天上午 10 点触发，运行时间受 GitHub 队列影响。
 - **每期必须重选 Top 5**。Top 5 同时决定页面头部的轮播大图和「Top 5」栏，不能出现条目更新了、轮播还是上一期的情况。
   - 5 条里至少 3 条是当天新收录的，新条目足够好就 5 条全换。
   - **Top 5 只收有高清头图的条目**（2026-11-18 用户要求，避免轮播显得廉价）：原图宽度至少 1200 px、清晰、不是标志或文字卡片，下载后先用 `sips -g pixelWidth` 看**原图**尺寸（`sips -Z 1400` 会把小图放大，处理后的尺寸不算数）。新闻原图不够清晰时，可以找同一来源的高清版（例如 YouTube 封面把 `hqdefault.jpg` 换成 `maxresdefault.jpg`、新闻稿多媒体页的大图）；找不到高清图的条目不进 Top 5，只放在它自己的栏目里。
@@ -155,8 +155,10 @@
 
 **不要动**：主站源码（仓库根目录的 `src/`、`public/`）和主站 Worker `neuralthermal`。NT Hub 是独立 Worker `nt-hub`，只接管 `neuralthermal.com/hub*`。
 
-## 10. 在新电脑上恢复自动更新
+## 10. 云端自动更新
 
-1. 克隆本仓库，装好 Node、pnpm、wrangler（登录 Cloudflare 账号）和 GitHub CLI（`gh auth login`）。
-2. 在 Claude 桌面版里新建一个定时任务，每天上午 9 点运行，提示词写：「按仓库 `hub/UPDATE_RULES.md` 的规则发布今天的 NT Hub，并用中文汇报」。
-3. 先手动运行一次，把需要的工具权限批准好，之后就能自动运行。
+使用 GitHub Actions 的 NT Hub daily（.github/workflows/nt-hub.yml）。北京时间每天 10:00 触发。以本节取代自动任务中的本机路径和工具命令，人工发布仍可参考第 9 节。采编只输出结构化草稿和原图，不持有发布令牌。独立作业从 main 的同一提交重新检出，检查稿件、压缩图片、生成当期记录、验证页面并按顺序推送和部署。无新内容且无过期变化时保留当前版本。
+
+仓库 Actions secrets 需要 OPENAI_API_KEY、CLOUDFLARE_API_TOKEN，Actions variable 需要 CLOUDFLARE_ACCOUNT_ID。密钥不写进仓库。更换电脑后不需要重复创建定时任务。云端发布成功后，可在本机干净的 main 分支执行 git pull --ff-only 同步。
+
+Run workflow 默认 check 只检查，不调用采编 API 或部署。publish 执行当期采编与发布，若已有本日记录则转为检查。如推送成功、部署失败，核实当前 main 后选 redeploy 重发已提交版本。发生冲突或校验失败时先检查 Actions 日志。上一版 ID 见当期记录及发布作业摘要。云端正式启用后停用相同的本地任务，避免重复。

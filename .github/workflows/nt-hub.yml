@@ -1,0 +1,163 @@
+name: NT Hub daily
+on:
+  schedule:
+    - cron: '0 2 * * *' # 10:00 Asia/Shanghai
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Check only, publish a new issue, or retry deployment of main
+        type: choice
+        options: [check, publish, redeploy]
+        default: check
+
+permissions:
+  contents: read
+concurrency:
+  group: nt-hub-production
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    if: github.repository == 'woganglai-ship-it/neuralthermal' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      mode: ${{ steps.plan.outputs.mode }}
+      day: ${{ steps.plan.outputs.day }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          sparse-checkout: hub
+      - id: plan
+        env:
+          MODE: ${{ inputs.mode || 'publish' }}
+          HAS_AI: ${{ secrets.OPENAI_API_KEY != '' }}
+          HAS_DEPLOY: ${{ secrets.CLOUDFLARE_API_TOKEN != '' && vars.CLOUDFLARE_ACCOUNT_ID != '' }}
+        run: |
+          day=$(TZ=Asia/Shanghai date +%F)
+          if [[ "$MODE" == publish && -f "hub/issues/$day.md" ]]; then
+            echo "Already published $day" >> "$GITHUB_STEP_SUMMARY"
+            MODE=check
+          fi
+          if [[ "$MODE" == publish && "$HAS_AI" != true ]]; then
+            echo "::error::Missing OPENAI_API_KEY"
+            exit 1
+          fi
+          if [[ "$MODE" != check && "$HAS_DEPLOY" != true ]]; then
+            echo "::error::Missing Cloudflare deployment credentials"
+            exit 1
+          fi
+          echo "day=$day" >> "$GITHUB_OUTPUT"
+          echo "mode=$MODE" >> "$GITHUB_OUTPUT"
+
+  research:
+    needs: plan
+    if: needs.plan.outputs.mode == 'publish'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          sparse-checkout: hub
+      - name: Prepare isolated research workspace
+        env:
+          DAY: ${{ needs.plan.outputs.day }}
+        run: |
+          mkdir draft "$RUNNER_TEMP/hub-codex"
+          cp hub/automation/config.toml "$RUNNER_TEMP/hub-codex/"
+          echo "$DAY" > issue-date.txt
+      - uses: openai/codex-action@7c536bb5d85a1862fb9196883f1e73ac7f857114
+        with:
+          openai-api-key: ${{ secrets.OPENAI_API_KEY }}
+          prompt-file: hub/automation/research.md
+          codex-home: ${{ runner.temp }}/hub-codex
+          permission-profile: research
+          codex-args: '["--search","--ephemeral"]'
+          effort: medium
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: hub-draft
+          path: draft/
+          if-no-files-found: error
+          retention-days: 1
+
+  publish:
+    needs: [plan, research]
+    if: >-
+      !cancelled() && needs.plan.result == 'success' &&
+      (needs.research.result == 'success' || needs.plan.outputs.mode != 'publish')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    env:
+      DAY: ${{ needs.plan.outputs.day }}
+      MODE: ${{ needs.plan.outputs.mode }}
+      WRANGLER_SEND_METRICS: 'false'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            hub
+            public/assets
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Install pinned publishing tools
+        working-directory: hub/automation
+        run: |
+          npm install --global pnpm@11.25.0
+          pnpm install --frozen-lockfile
+          sudo apt-get update -qq
+          sudo apt-get install -y fonts-noto-cjk
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        if: env.MODE == 'publish'
+        with:
+          name: hub-draft
+          path: draft/
+      - name: Identify rollback version
+        if: env.MODE != 'check'
+        env: &cloudflare
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          hub/automation/node_modules/.bin/wrangler deployments list --config hub/wrangler.toml --json > "$RUNNER_TEMP/versions.json"
+          previous=$(jq -er 'max_by(.created_on) | .versions[] | select(.percentage == 100) | .version_id' "$RUNNER_TEMP/versions.json")
+          echo "PREVIOUS=$previous" >> "$GITHUB_ENV"
+          echo "Previous nt-hub version: $previous" >> "$GITHUB_STEP_SUMMARY"
+      - name: Validate draft and assemble static pages
+        id: build
+        if: env.MODE == 'publish'
+        run: node hub/automation/build.mts
+      - name: Test bilingual site and Worker
+        run: |
+          node hub/automation/check.mts
+          hub/automation/node_modules/.bin/wrangler deploy --dry-run --config hub/wrangler.toml
+      - name: Push only validated NT Hub changes
+        if: steps.build.outputs.changed == 'yes'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -- hub/public/hub/items.js hub/public/hub/index.html hub/public/hub/a/index.html hub/public/hub/img "hub/issues/$DAY.md"
+          git diff --cached --check
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Keep NT Hub current with verified sources for $DAY"
+          git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin HEAD:main
+          echo "[Published source](https://github.com/$GITHUB_REPOSITORY/commit/$(git rev-parse HEAD))" >> "$GITHUB_STEP_SUMMARY"
+      - name: Check that main has not advanced
+        if: steps.build.outputs.changed == 'yes' || env.MODE == 'redeploy'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)" = "$(git rev-parse HEAD)"
+      - name: Deploy only nt-hub
+        if: steps.build.outputs.changed == 'yes' || env.MODE == 'redeploy'
+        env: *cloudflare
+        run: hub/automation/node_modules/.bin/wrangler deploy --config hub/wrangler.toml
+      - name: Verify production
+        if: env.MODE == 'check' || env.MODE == 'redeploy' || steps.build.outputs.changed == 'yes'
+        run: |
+          node hub/automation/check.mts --live || (sleep 15 && node hub/automation/check.mts --live)
+          echo "[NT Hub](https://neuralthermal.com/hub/) 中英文检查通过" >> "$GITHUB_STEP_SUMMARY"

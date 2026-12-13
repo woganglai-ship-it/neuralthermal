@@ -1,0 +1,7 @@
+web_search = "live"
+
+[permissions.research]
+extends = ":workspace"
+
+[permissions.research.network]
+enabled = true
