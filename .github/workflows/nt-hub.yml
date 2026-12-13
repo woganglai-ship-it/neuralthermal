@@ -74,7 +74,7 @@ jobs:
           prompt-file: hub/automation/research.md
           codex-home: ${{ runner.temp }}/hub-codex
           permission-profile: research
-          codex-args: '["--search","--ephemeral"]'
+          codex-args: '["--ephemeral"]'
           effort: medium
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
