@@ -13,6 +13,98 @@
 window.NT_HUB_ITEMS = [
   /* ---------------- 物理 AI 与先进计算（ai / compute） ---------------- */
   {
+    "id": "impedance-mimic-ground-forces",
+    "cat": "ai",
+    "date": "2026-12-11",
+    "source": "Harvard Kempner Institute",
+    "title": "动作看起来一样，脚下的力也一样吗？",
+    "title_en": "ImpedanceMimic learns how hard a foot pushes",
+    "summary": "哈佛团队用 129 人的动作和测力台数据，让虚拟关节在落地与蹬伸时改变刚度和阻尼。",
+    "summary_en": "Motion and force data from 129 people teach simulated joints when to yield and when to stiffen.",
+    "url": "https://kempnerinstitute.harvard.edu/news/uncovering-the-hidden-intelligence-of-movement/",
+    "report": "跑步时，膝盖落地要缓冲，蹬地又要发力。两个虚拟人即使跑姿一样，脚下的力也可能相差很大。哈佛大学团队开发的 ImpedanceMimic 让控制器在模仿动作时，一起调整关节目标角度、刚度和阻尼。\n\n研究人员整理了 129 人约 20 小时的动作捕捉和测力台记录。每轮用六类动作中的五类训练，留一类测试，测试时不给控制器看测力数据。团队还在仿真的宇树 G1 上做了迁移。评价步态时，把脚底受力曲线与关节轨迹放在一起，更容易看出落地冲击是否合理。真实硬件表现仍需另测。",
+    "report_en": "A knee needs to absorb impact at touchdown and then stiffen for push-off. Two simulated runners can follow similar trajectories while exerting very different forces. Harvard researchers built ImpedanceMimic to adjust target joint angles, stiffness and damping together as it imitates a movement.\n\nThe team assembled roughly 20 hours of motion capture and force-plate recordings from 129 people. Each run trained on five of six activities and tested on the remaining one, withholding force measurements at test time. The controller also transferred to a simulated Unitree G1. Comparing ground reaction forces alongside joint trajectories can reveal an implausible landing that looks convincing on video. Testing on a physical robot is a separate step.",
+    "added": "2026-12-13",
+    "img": "impedance-mimic-ground-forces.jpg"
+  },
+  {
+    "id": "robot-learning-live-corrections",
+    "cat": "ai",
+    "date": "2026-12-11",
+    "source": "UT Austin",
+    "title": "机器人做错一步，人能当场教会它吗？",
+    "title_en": "Can a robot learn from a correction mid-task?",
+    "summary": "得州大学奥斯汀分校介绍一篇观点文章，提出用 4 类交互检验机器人能否接受指导。",
+    "summary_en": "A Science Robotics viewpoint proposes four ways to test how robots accept guidance and share skills.",
+    "url": "https://www.cs.utexas.edu/news/2026/teaching-robots-be-taught",
+    "report": "如果机器人把毛巾叠歪了，人能不能直接指给它看，让它下次就叠对？得州大学奥斯汀分校介绍了一篇发表于《科学·机器人学》的观点文章。作者提出，训练后的机器人也应能接受人的指导。\n\n文章将交互分成四类。人可以在任务中途改目标，追问机器人看到了什么，用少量新示范纠正动作，或把学到的技能交给另一种机型。评估时可以记下纠正几次才奏效、机器人说有把握时实际成功多少次。这些是作者建议的测试方法，文章没有给出某款产品的实测成绩。",
+    "report_en": "If a robot folds a towel badly, could someone point out the mistake and have it get the next fold right? UT Austin describes a Science Robotics viewpoint arguing that robots should remain teachable after their initial training.\n\nThe authors distinguish four forms of interaction. A person could redirect a task in progress, ask what the robot sees, refine its behavior with a few demonstrations or transfer a skill to another machine. A useful evaluation would count the corrections needed for a fix to stick and compare the robot’s reported confidence with its actual success rate. These are proposed ways to evaluate learning. The article reports no product benchmark.",
+    "added": "2026-12-13",
+    "img": "robot-learning-live-corrections.jpg"
+  },
+  {
+    "id": "pudu-mall-robot-handoff",
+    "top": 1,
+    "cat": "ai",
+    "date": "2026-12-10",
+    "source": "Pudu Robotics",
+    "title": "普渡商场演示：双臂取箱，移动底盘接运",
+    "title_en": "Pudu pairs a two-arm robot with a delivery robot",
+    "summary": "普渡在迪拜展示升级版 D9，另用 D7 和最大载重 300 公斤的 T300 演示搬运接力。",
+    "summary_en": "Pudu showed its updated D9 in Dubai and paired the D7 with a T300 rated for payloads up to 300 kg.",
+    "url": "https://www.prnewswire.com/ae/news-releases/pudu-robotics-debuts-upgraded-pudu-d9-humanoid-showcases-multi-robot-smart-mall-at-gitex-global-2026-302963121.html",
+    "report": "在迪拜 GITEX 展会上，普渡机器人展示了升级版双足人形机器人 D9。商场补货环节由另外两款设备配合完成。带双臂的 D7 拾取并移动货箱，随后由 T300 自主运到指定位置。厂商给出的 300 公斤是 T300 的最大载重，现场箱重未披露。\n\n同一展区里，清洁机器人也按空间分工，一台负责指定地面，另一台进入桌下等低矮区域。要判断这套分工能否缩短补货时间，可以从取箱开始计时，把交接等待和异常恢复也算进去。展会演示还缺少连续运营数据。",
+    "report_en": "Pudu Robotics showed its upgraded D9 biped at GITEX in Dubai. Two other machines handled the replenishment demonstration. The D7 picked up and moved boxes with its arms, then the T300 transported them autonomously to a designated location. Pudu lists a maximum payload of 300 kg for the T300. It did not specify the weight of the boxes on display.\n\nThe cleaning demonstration also split work by access, with one machine covering designated floor areas and another reaching under tables. To evaluate the replenishment workflow, start the clock at pickup and include handoff delays and recovery from errors. The exhibition provides no sustained operating data for that comparison.",
+    "added": "2026-12-13",
+    "img": "pudu-mall-robot-handoff.jpg"
+  },
+  {
+    "id": "storm-observation-weather-model",
+    "top": 2,
+    "cat": "ai",
+    "date": "2026-12-10",
+    "source": "ORNL",
+    "title": "STORM 如何把零散观测融入天气预报",
+    "title_en": "STORM folds sparse observations into forecasting",
+    "summary": "橡树岭团队在 Frontier 上训练 STORM，把天气预报和观测校正两个步骤合并。",
+    "summary_en": "Researchers trained STORM on Frontier to combine forecasting and observation updates in one step.",
+    "url": "https://www.olcf.ornl.gov/2026/12/10/ornls-frontier-supercharges-weather-forecasts-for-science/",
+    "report": "气象站分布不均，模型却要给出整片区域的天气。常见的做法是先往前预测一步，再用最新观测校正结果。橡树岭国家实验室在 12 月 10 日的报道中介绍了团队此前在 SC26 展示的 STORM，模型在 Frontier 超算上训练，把两步放在一起做。\n\n团队结合时空 Transformer 和扩散后验采样，估计哪些状态更符合观测，以及各自的可能性。他们用飓风记录和长期气象再分析资料做了验证。对用少量测点重建温度场的工程师，值得借鉴的是同时评估预测和不确定性。热场精度要用独立测温数据检验。",
+    "report_en": "Weather stations sample only part of the atmosphere, yet a model must estimate conditions across a whole region. Conventional systems first advance a forecast and then correct it with new observations. In a December 10 account of work presented at SC26, Oak Ridge describes STORM, a model trained on Frontier that combines the two steps.\n\nThe team paired a spatiotemporal transformer with diffusion posterior sampling to estimate which states fit the observations and how likely they are. It checked forecasts against hurricane records and long-term weather reanalysis. Engineers reconstructing temperature fields from sparse sensors could borrow the idea of testing uncertainty alongside predictions. Thermal accuracy would still need validation against independent temperature measurements.",
+    "added": "2026-12-13",
+    "img": "storm-observation-weather-model.jpg"
+  },
+  {
+    "id": "sentaurus-device-package-simulation",
+    "cat": "compute",
+    "date": "2026-12-10",
+    "source": "Synopsys",
+    "title": "新思科技把器件仿真延伸到封装散热",
+    "title_en": "Sentaurus II links device physics to package cooling",
+    "summary": "Sentaurus II 将工艺与器件模型接入 Ansys 多物理分析，首批功能计划于 2027 年初普遍开放。",
+    "summary_en": "Synopsys plans general availability for the first Sentaurus II capabilities in early 2027.",
+    "url": "https://www.prnewswire.com/news-releases/synopsys-announces-next-generation-tcad-platform-to-advance-semiconductor-rd-and-manufacturing-302963412.html",
+    "report": "芯片堆叠后，相邻器件发热会怎样影响工作状态？新思科技发布的 Sentaurus II 把工艺和器件仿真接到 Ansys 多物理分析中，研发人员可以更早地检查封装内电、热和机械效应的相互影响。平台目前向早期用户开放。\n\n厂商披露，在一个宽禁带功率器件算例中，新版 CPU 直接求解器把工作分给多台服务器，相比未启用新版功能的自家工具，仿真提速超过 10 倍。评估自家封装项目时，还需固定网格、精度要求和服务器规模，单独比较整套流程耗时。",
+    "report_en": "How does heat from neighboring devices affect a stacked chip? Synopsys introduced Sentaurus II to connect process and device simulation with Ansys multiphysics analysis. Teams can examine electrical, thermal and mechanical interactions in the package earlier in development. The platform is currently available to early access customers.\n\nIn one wide-bandgap power device example, Synopsys reports that its new CPU direct solver distributed work across several servers and ran more than ten times faster than its TCAD software without the new capabilities. To assess the benefit for a particular package, hold mesh resolution, accuracy targets and server resources constant and time the full workflow.",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "frontier-reusable-graph-search",
+    "top": 4,
+    "cat": "compute",
+    "date": "2026-12-08",
+    "source": "ORNL",
+    "title": "Frontier 怎样减少大规模图搜索的重复工作",
+    "title_en": "How Frontier reuses work across graph searches",
+    "summary": "橡树岭披露 Graph500 测试细节，64 个起点的搜索共用一张预先建立的图谱。",
+    "summary_en": "Oak Ridge describes how Frontier reused a map across searches from 64 starting vertices in Graph500.",
+    "url": "https://www.olcf.ornl.gov/2026/12/08/does-frontier-supercomputer-sets-record-with-new-algorithm-for-data-intensive-problems/",
+    "report": "在一张有约 1.1 万亿个顶点、17.6 万亿条边的图里，换个起点搜索，哪些计算可以省下？橡树岭国家实验室 12 月 8 日介绍了 Frontier 的图搜索算法。相关 Graph500 榜单已在 11 月公布。\n\n测试要求从 64 个随机起点分别搜索。团队先选一个连接密集的节点建立地图，随后各次搜索复用这份结果，只在发现更短路径的地方追加工作。这类负载很考验内存访问和处理器通信。分析非结构网格上的邻接查询时，也可以先测清楚，有多少时间用在反复读取同一批连接上。",
+    "report_en": "What work can be saved when the starting point changes in a graph with roughly 1.1 trillion vertices and 17.6 trillion edges? On December 8, Oak Ridge described the algorithm behind Frontier’s Graph500 run. The ranking itself was announced in November.\n\nThe test calls for searches from 64 random starting points. The team builds an initial map from a well-connected hub, then reuses it across searches and does additional work where a shorter route exists. Memory access and communication between processors weigh heavily in this workload. A useful question for teams profiling adjacency queries on unstructured meshes is how much time goes into retrieving the same connections repeatedly.",
+    "added": "2026-12-13",
+    "img": "frontier-reusable-graph-search.jpg"
+  },
+  {
     "id": "tue-agent-chip-design",
     "cat": "compute",
     "added": "2026-12-12",
@@ -25,7 +117,6 @@ window.NT_HUB_ITEMS = [
     "url": "https://www.tue.nl/en/news-and-events/news-overview/10-12-2026-tue-designs-a-complete-brain-inspired-chip-with-ai-agents-on-its-own-supercomputer",
     "report": "TU/e 团队让 AI 智能体参与类脑芯片从逻辑代码到制造前检查的流程，关键决策仍由专家负责。芯片采用130 nm工艺，结合 RISC-V 处理器与脉冲神经网络加速器。\n\n校方称，设计修改后可在不到3小时内重跑并验证，已通过设计规则和版图一致性检查，计划2027年初流片，目前没有实测芯片结果。配图为校方提供的 AI 示意图。\n\nNT 关注可重复的验证流程：自动改代码的速度，只有与检查覆盖率和后续硅验证结合，才有工程意义。",
     "report_en": "TU Eindhoven reports an agent-assisted workflow for a neuromorphic chip, spanning logic code and checks before fabrication. Human experts retain critical decisions. The 130 nm design combines a RISC-V processor with a spiking neural-network accelerator.\n\nThe university says a modified design can be rerun and verified in under three hours. It passed design-rule and layout-versus-schematic checks, with fabrication planned for early 2027. There are no measured silicon results yet. The university supplied the accompanying AI-generated illustration.\n\nNT sees the engineering value in repeatable verification. Faster code revision becomes useful when it is backed by adequate checks and, eventually, validation on manufactured silicon.",
-    "top": 1,
     "img": "tue-agent-chip-design.jpg"
   },
   {
@@ -41,7 +132,6 @@ window.NT_HUB_ITEMS = [
     "url": "https://www.sandia.gov/labnews/2026/12/10/glare-that-redefines-view/",
     "report": "Sandia 介绍 GLARE 灰度光刻技术：先用商用3D打印机制作树脂结构，再经高温处理形成保留表面形貌的碳结构，控制不同位置的透光量。该方法获得2026年 R&D 100 奖。\n\n团队称，传统试制掩模可能耗时数月，GLARE 可缩短到一天内，适用于微型光学元件等结构探索；成熟设计仍可转向成本更高的生产方案。\n\nNT 关注它降低微结构迭代成本的可能性。这是原型制造方法，不能据此推断已适用于所有先进芯片量产工艺。",
     "report_en": "Sandia describes GLARE, a method for grayscale lithography masks that starts with commercially printed resin structures. Heating converts them into smaller carbon structures that retain the surface topography and regulate light transmission. The technology received a 2026 R&D 100 Award.\n\nThe researchers report reducing prototype-mask turnaround from months to less than a day. Potential applications include micro-optical components. Once a design is settled, engineers can still move to more expensive production approaches.\n\nNT is interested in faster iteration of microstructures, where fabrication delays can dominate development. This is a prototyping method; the report does not establish its suitability for every advanced semiconductor production process.",
-    "top": 2,
     "img": "sandia-glare-grayscale-lithography.jpg"
   },
   {
@@ -57,7 +147,6 @@ window.NT_HUB_ITEMS = [
     "url": "https://www.sandia.gov/labnews/2026/12/08/how-to-train-your-robot/",
     "report": "Sandia 为商用机器狗 Spot 开发巡检能力，通过激光雷达与相机建立环境地图，再用视觉模型识别容器和封签，减少人员重复检查的负担。\n\n团队使用真实与合成图像训练检测模型，也测试了小型视觉语言模型。算法在机载 GPU 上运行，适应无法联网的场所；大范围探索和调整目标姿态等物理交互仍未完全解决。\n\nNT 关注本地计算与任务约束的结合：边缘部署不能只看模型识别率，还要同时验证导航、续航和真实环境中的可靠性。",
     "report_en": "Sandia is developing inspection capabilities for the commercial Spot robot. Lidar and cameras support mapping, while vision models detect containers and inspection seals. The aim is to reduce repetitive inspection work for personnel.\n\nThe team trained detection models with real and synthetic images and also tested small vision-language models. An onboard GPU enables inference without internet access. Exploring larger areas and physically repositioning objects remain challenges, so the work is not a demonstration of unrestricted autonomy.\n\nNT sees a useful connection between local computing and operational constraints. Evaluating an edge robot requires more than object-detection accuracy: navigation, endurance and reliability in the actual environment must be assessed together.",
-    "top": 3,
     "img": "sandia-spot-local-autonomy.jpg"
   },
   {
@@ -73,11 +162,11 @@ window.NT_HUB_ITEMS = [
     "url": "https://arxiv.org/abs/2612.04257",
     "report": "Mistral 的 Crashtral 面向整车正面碰撞，学习跨车型、材料与部件厚度的仿真响应。论文首版发表于12月2日，数据集含5.5万组仿真，其中4万组用于预训练。\n\n作者报告，在比预训练网格细10倍的设置下，微调达到3%相对误差，所需仿真样本比从头训练少18倍。该数字属于论文的特定测试；官方计划2027年1月开放权重，目前仍是预览。\n\nNT 关注跨几何迁移与样本成本。它适合探索快速方案筛选，不能直接替代安全验证或高保真有限元复核。",
     "report_en": "Crashtral is a Mistral foundation model for frontal full-vehicle crash responses across vehicle designs, materials and part thicknesses. Its December 2 preprint describes 55,000 simulations, including 40,000 used for pretraining.\n\nOn meshes ten times finer than the pretraining meshes, the authors report 3% relative error after fine-tuning with 18 times fewer simulations than training from scratch. These numbers refer to the tested setup. Mistral plans a January 2027 weights release; the current offering is a preview.\n\nNT is interested in transfer across geometries and reduced sample costs for engineering surrogates. The work suggests opportunities for early design screening, rather than a substitute for safety validation or high-fidelity finite-element checks.",
-    "top": 4,
     "img": "crashtral-vehicle-foundation-model.jpg"
   },
   {
     "id": "mit-theseus-efficient-networks",
+    "top": 3,
     "cat": "ai",
     "added": "2026-12-10",
     "date": "2026-12-09",
@@ -94,6 +183,7 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "panasonic-integrated-liquid-cooling",
+    "top": 5,
     "cat": "compute",
     "added": "2026-12-10",
     "date": "2026-12-04",
@@ -142,7 +232,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "nvidia-physical-ai-factory-stack",
-    top: 5,
     "cat": "ai",
     "added": "2026-12-03",
     "date": "2026-12-01",
@@ -641,6 +730,36 @@ window.NT_HUB_ITEMS = [
 
   /* ---------------- 开源工具（oss） ---------------- */
   {
+    "id": "warp-deterministic-camera-rendering",
+    "cat": "oss",
+    "date": "2026-12-12",
+    "source": "NVIDIA Warp",
+    "title": "Warp 1.20.1 修复 Newton 相机渲染报错",
+    "title_en": "Warp 1.20.1 fixes a Newton camera rendering error",
+    "summary": "修复针对确定性模式下的一类 CUDA 数组读取。涉及原子更新的另一种情况仍未解决。",
+    "summary_en": "Warp fixes an array read in deterministic mode. A related case involving atomic updates remains open.",
+    "url": "https://github.com/NVIDIA/warp/releases/tag/v1.20.1",
+    "report": "同一套机器人仿真，开启确定性模式后，相机可能在渲染前就报错。NVIDIA 发布的 Warp 1.20.1 修复了这个问题的一种触发方式。CUDA 内核从结构体数组的某个元素中读取数组字段时，原先可能触发内部错误，导致 Newton 的相机传感器无法渲染。\n\n如果团队用固定场景做视觉回归测试，可以保留原来的确定性设置，升级后先重跑相机用例。发布说明也列出了限制。如果内核在前向计算时还执行确定性原子更新，仍可能遇到同类报错，排查时要区分这两种操作。",
+    "report_en": "A robot simulation can fail before its camera renders a frame when deterministic execution is enabled. NVIDIA’s Warp 1.20.1 fixes one trigger. A CUDA kernel reading an array field from an element of a structure array could raise an internal determinism error. This prevented the Newton camera sensor from rendering.\n\nTeams running visual regression tests can keep deterministic execution enabled and rerun a fixed camera scene after upgrading. The release notes identify a remaining limitation. Kernels that also perform deterministic atomic updates during the forward pass can still encounter the error. Separating reads from updates in a small reproduction can help establish which case affects a particular simulation.",
+    "logo": "nvidia.png",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "newton-shared-motor-supply",
+    "cat": "oss",
+    "date": "2026-12-10",
+    "source": "Newton",
+    "title": "Newton 1.9：多台电机可以共用一个电源",
+    "title_en": "Newton 1.9 lets simulated motors share a supply",
+    "summary": "实验性执行器模型能模拟电源电压下跌和传动间隙，求解器也升级到 MuJoCo 4.1。",
+    "summary_en": "Experimental actuator models capture supply sag and backlash. The release also adopts MuJoCo 4.1.",
+    "url": "https://github.com/newton-physics/newton/releases/tag/v1.9.0",
+    "report": "机器人多个关节同时发力时，共用电源的电压可能下跌。如果仿真里每个关节都能独立输出指定力矩，这种相互影响就很难出现。Newton 1.9 加入实验性的电气执行器模型，可组合直流电机、编码器和共享电源，也能表示传动间隙。\n\n做关节选型时，可以让同一台机器人分别执行单关节加速和多关节同步加速，比较供电条件变化后动作还能否跟上指令。要进一步估算温升，还需把电机损耗和散热条件纳入计算，并用实际工况标定。",
+    "report_en": "Several robot joints accelerating together can pull down the voltage of a shared supply. Giving every joint an independent, ideal torque source hides that interaction. Newton 1.9 introduces experimental electrical actuators with DC motors, encoders and shared supplies. The models can also represent backlash in the drivetrain.\n\nFor a joint selection study, run one joint through an acceleration profile and then repeat it while other joints accelerate. Compare how well the robot tracks the same command as the supply conditions change. Estimating temperature rise would require additional information about motor losses and cooling, along with calibration under real operating conditions.",
+    "logo": "newton.png",
+    "added": "2026-12-13"
+  },
+  {
     "id": "diffrax-differentiable-equation-solvers",
     "cat": "oss",
     "date": "2026-02-18",
@@ -911,6 +1030,21 @@ window.NT_HUB_ITEMS = [
     img: "google-datacenter-water-usage-redaction.jpg" },
 
   /* ---------------- 论文与模型（hf） ---------------- */
+  {
+    "id": "pyrua-coder-robot-actions",
+    "cat": "hf",
+    "date": "2026-12-10",
+    "source": "arXiv",
+    "title": "PyRUA：让机器人用代码组织动作",
+    "title_en": "PyRUA uses code to organize robot actions",
+    "summary": "这款 270 亿参数模型只用仿真训练。作者报告它在 RoboTwin 2.0 上的任务成功率为 57.1%。",
+    "summary_en": "The 27B model trained entirely in simulation. Its authors report 57.1% success on RoboTwin 2.0.",
+    "url": "https://arxiv.org/abs/2612.17172",
+    "report": "机器人伸手取物时，先后顺序和相对位置可以写进代码。PyRUA-Coder 1.0 把末端控制和高层函数调用放在同一种表示里，只在代码行旁补充动作本身没有表达的上下文，减少逐步解释动作的开销。\n\n这篇预印本报告，在五个仿真基准中，模型相对同等规模的推理模型消耗的词元降至约十八分之一到四十五分之一，每轮推理约一秒。在 RoboTwin 2.0 上，任务成功率为 57.1%。工程选型还要分别测量感知、推理和机械执行的耗时，才能判断整机节拍。",
+    "report_en": "When a robot reaches for an object, code can express spatial relationships and the order of operations. PyRUA-Coder 1.0 combines end-effector commands and higher-level function calls in one representation. Short annotations add context that the actions themselves leave implicit.\n\nAcross five simulation benchmarks, the preprint reports token use between one eighteenth and one forty-fifth of that of a reasoning agent of the same size. Inference took around one second per turn. The authors report 57.1% task success on RoboTwin 2.0. For a production system, measure perception, inference and mechanical execution separately before estimating how many complete cycles a robot can perform per hour.",
+    "logo": "arxiv.svg",
+    "added": "2026-12-13"
+  },
   {
     "id": "wm4vla-execution-aligned-control",
     "cat": "hf",
@@ -1775,6 +1909,51 @@ window.NT_HUB_ITEMS = [
     logo: "ctf-for-science.svg" },
 
   /* ---------------- 实习与工作（jobs） ---------------- */
+  {
+    "id": "1x-neo-controls-engineer",
+    "cat": "jobs",
+    "date": "2026-12-11",
+    "source": "1X",
+    "title": "1X 招聘 NEO 产线高级控制工程师",
+    "title_en": "1X seeks a senior controls engineer for NEO production",
+    "summary": "美国加州圣卡洛斯现场全职。薪资区间为 14 万至 17.9 万美元，另有股权。",
+    "summary_en": "On-site in San Carlos, California. The listed compensation range is $140,000 to $179,000 plus equity.",
+    "url": "https://jobs.ashbyhq.com/1x/2821caf5-016b-45b9-9f5b-6b037b8e80d8",
+    "report": "人形机器人公司 1X 在美国加州圣卡洛斯招聘高级控制工程师，负责制造 NEO 的自动化设备。工程师要制定产线控制标准，选定 PLC 平台，设计人机界面和报警逻辑，并让每件产品的生产记录都能追溯。工作还包括多轴伺服编程、电气柜设计和现场调试。\n\n岗位为现场全职。电气、机电一体化、控制、机械等相关专业本科需至少六年自动化生产设备控制经验，硕士至少四年。要求熟练掌握至少一种主流 PLC 平台，有工业机器人集成和机械安全设计经验。招聘页列出的薪资为 14 万至 17.9 万美元，另有股权。\n\n适合做过整线调试的工程师。准备项目案例时，可以讲清一次工位报警如何触发停机、怎样恢复生产，以及如何从生产记录查到受影响的零件。",
+    "report_en": "Humanoid robot maker 1X is hiring a senior controls engineer in San Carlos, California, for the automated equipment that builds NEO. The engineer will set line standards, design operator interfaces and alarms, and connect machine records to production tracking. The work includes multi-axis servo programming, panel design and commissioning.\n\nThis on-site role requires six years of automated equipment controls experience with a relevant bachelor’s degree or four with a master’s. Candidates need expertise in a major PLC platform, industrial robot integration and machine safety. The listed range is $140,000 to $179,000 plus equity.\n\nApplicants with commissioning experience could describe how a station alarm stopped a line, how production resumed and how they traced affected parts through machine records.",
+    "logo": "1x.png",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "figure-lathrop-service-technician",
+    "cat": "jobs",
+    "date": "2026-12-10",
+    "source": "Figure",
+    "title": "Figure 招聘人形机器人现场维修技师",
+    "title_en": "Figure hires a humanoid service technician in Lathrop",
+    "summary": "美国加州拉思罗普全职岗，要求至少 3 年复杂系统经验，基本时薪 35 至 55 美元。",
+    "summary_en": "Full-time in Lathrop, California. Three years of complex systems experience required. Base pay is $35–55 per hour.",
+    "url": "https://job-boards.greenhouse.io/figureai/jobs/4735602006",
+    "report": "Figure 在美国加州拉思罗普招聘服务技师，维护客户现场的人形机器人和配套设备。工作包括例行检查，排查机械、电气与软件问题，验证维修后机器人能否稳定执行原任务，并把故障现象和维修记录交给开发团队。\n\n岗位要求有三年以上复杂系统经验，会读电路板和线束图，能使用示波器、数字万用表、电流探头和扭矩工具。还需要能拆装最重 50 磅的部件，持有效驾照并有良好驾驶记录。招聘页未列硬性学历门槛，公布的全职基本时薪为 35 至 55 美元。\n\n熟悉机器人装配、无刷电机或数据采集系统的候选人，可以准备一个现场案例，说明如何从间歇性故障追到具体部件，以及换件后做了哪些复测。",
+    "report_en": "Figure is hiring a service technician in Lathrop, California, to maintain humanoids and supporting equipment at customer sites. Duties include inspections, troubleshooting mechanical, electrical and software problems, verifying task stability after repairs and documenting findings for development teams.\n\nThe role requires at least three years working with complex systems. Candidates should read board and harness schematics, use an oscilloscope, multimeter, current probes and torque tools, and handle components weighing up to 50 pounds. A valid driver’s license and clean driving record are required. No degree requirement is listed. Full-time base pay is $35 to $55 per hour.\n\nApplicants with assembly or data acquisition experience could explain how they traced an intermittent fault to one component and verified the repair.",
+    "logo": "figure.png",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "1x-factory-process-cooling",
+    "cat": "jobs",
+    "date": "2026-12-07",
+    "source": "1X",
+    "title": "1X 招聘工厂暖通与工艺冷却工程师",
+    "title_en": "1X seeks a facilities engineer for HVAC and process cooling",
+    "summary": "加州圣卡洛斯现场全职，负责机器人产线和实验室的冷却与通风，要求至少 4 年相关设计经验。",
+    "summary_en": "The San Carlos role covers cooling and ventilation for robot manufacturing and labs. It requires four years of design experience.",
+    "url": "https://jobs.ashbyhq.com/1x/75d44c5a-d293-4620-b15c-2fdd1b2b35fa",
+    "report": "1X 在美国加州圣卡洛斯招聘厂务机械工程师，为人形机器人 NEO 的生产线、实验室和测试空间提供冷却、通风、压缩空气及工艺气体。新设备进场前，工程师要核算负荷、选择设备、安排管路和风管走向，并跟进施工许可、承包商和系统调试。\n\n岗位要求至少四年制造、工业、实验室或商业设施机械系统设计经验，熟悉加州机械、管道及能源规范。招聘页列出机械工程本科或同等经验，学历一栏仍有待确认的标记，申请前可向招聘方核实。页面未列具体薪资。\n\n有工厂扩建或实验室改造经验的人，可以选一次新增热负荷的项目，说明怎样核对已有冷量、安排接入和现场验收，展示从计算到交付的完整过程。",
+    "report_en": "1X is hiring a facilities mechanical engineer in San Carlos, California, to support NEO production lines, laboratories and test spaces. The work covers cooling, ventilation, compressed air and process gases. Engineers calculate loads, size equipment, lay out piping and ductwork, and manage permitting, contractors and commissioning.\n\nThe on-site role requires four years of relevant facilities design experience and familiarity with California mechanical, plumbing and energy codes. The listing mentions a mechanical engineering degree or equivalent experience but flags that line for confirmation. No salary figure is listed.\n\nApplicants could walk through a plant expansion that added heat load, explaining how they checked available cooling capacity, planned connections and verified performance during commissioning.",
+    "logo": "1x.png",
+    "added": "2026-12-13"
+  },
   {
     "id": "physicsx-senior-research-newyork",
     "cat": "jobs",
