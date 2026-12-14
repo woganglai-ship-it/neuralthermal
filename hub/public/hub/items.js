@@ -13,6 +13,85 @@
 window.NT_HUB_ITEMS = [
   /* ---------------- 物理 AI 与先进计算（ai / compute） ---------------- */
   {
+    "id": "pathfinder-quantum-cooling",
+    "top": 1,
+    "cat": "compute",
+    "date": "2026-12-11",
+    "source": "ORNL",
+    "title": "20 个量子比特，为什么要冷到 10 毫开尔文以下？",
+    "title_en": "Why Pathfinder runs below 10 millikelvin",
+    "summary": "橡树岭用低温系统维持超导量子比特的工作环境，研究量子机怎样与超算分工。",
+    "summary_en": "Oak Ridge uses a cryogenic system to cool 20 superconducting qubits while exploring how to pair quantum and classical computers.",
+    "url": "https://www.ornl.gov/news/preparing-for-a-quantum-leap-in-scientific-quantum-computing/",
+    "report": "橡树岭国家实验室给一台 20 量子比特的 IQM Radiance 起名 Pathfinder。这台机器的超导量子比特工作在低于 10 毫开尔文的环境里，由 Bluefors 低温系统维持。这个温度指的是量子比特所在的冷端，不能拿来当作整间机房的环境要求。\n\n冷却的目的在于抑制热噪声，让量子操作在足够长的时间内保持精度。团队还在研究如何把量子计算接入现有超算中心。评价这类系统，除了看最低温度，还要问低温下能稳定完成哪些操作，以及任务如何在两类机器间分配。",
+    "report_en": "Oak Ridge National Laboratory calls its 20-qubit IQM Radiance computer Pathfinder. A Bluefors cryogenic system keeps its superconducting qubits below 10 millikelvin. The temperature applies to the cold stage that houses the qubits. It tells us little about the ambient conditions needed in the computer room.\n\nCooling suppresses thermal noise so quantum operations can maintain their fidelity long enough to be useful. The team is also investigating how to integrate quantum processors into existing supercomputing centers. Beyond the minimum temperature, two questions matter for evaluating the system. Which operations remain reliable under those conditions, and how should a scientific workload be split between the two machines?",
+    "added": "2026-12-14",
+    "img": "pathfinder-quantum-cooling.jpg"
+  },
+  {
+    "id": "mimic-industrial-robot-hands",
+    "top": 2,
+    "cat": "ai",
+    "date": "2026-12-11",
+    "source": "ETH Zürich",
+    "title": "Black Forest Labs 收购灵巧手团队 Mimic",
+    "title_en": "Black Forest Labs acquires robotic hand maker Mimic",
+    "summary": "苏黎世联邦理工学院披露，Mimic 从实验室走向汽车工厂，团队已超过 60 人。",
+    "summary_en": "The ETH Zurich spin-off has grown to over 60 employees and deployed its technology with industrial customers including Audi.",
+    "url": "https://mavt.ethz.ch/news-and-events/d-mavt-news/2026/12/spin-off-mimic-von-black-forest-labs-uebernommen.html",
+    "report": "工业机器人拿起零件时，手指的形状、传感数据和控制策略会一起影响抓取结果。苏黎世联邦理工学院披露，德国生成式 AI 公司 Black Forest Labs 已收购灵巧手团队 Mimic，具体交易金额未公布。\n\nMimic 于 2024 年从该校软体机器人实验室独立出来。团队超过 60 人，自研机械手、数据采集设备、模型和软件，技术已在奥迪等客户处部署。对制造企业来说，评估这套技术时可以换一批外形、材质不同的零件，记录重新采集数据和调试抓取动作要花多长时间。",
+    "report_en": "Finger geometry, sensor data and control policies all affect how reliably a robot picks up a part. ETH Zurich reports that German generative AI company Black Forest Labs has acquired robotic hand developer Mimic. The companies have not disclosed the exact price.\n\nMimic emerged from ETH’s Soft Robotics Lab in 2024. Its team of more than 60 develops hands, data collection devices, models and software. Industrial customers including Audi have deployed the technology. Manufacturers evaluating the approach could introduce parts with different shapes and materials and measure the time needed to collect fresh examples and tune the grasp for each change.",
+    "added": "2026-12-14",
+    "img": "mimic-industrial-robot-hands.jpg"
+  },
+  {
+    "id": "eindhoven-campus-heat-dispatch",
+    "top": 4,
+    "cat": "ai",
+    "date": "2026-12-11",
+    "source": "TU/e",
+    "title": "光伏有富余，校园该先供热、充电还是制氢？",
+    "title_en": "How Eindhoven plans to shift campus energy demand",
+    "summary": "埃因霍温理工大学把供热和储能放在一起调度，计划用多日预测协调 40 台热泵等设备。",
+    "summary_en": "TU/e plans to coordinate 40 heat pumps with storage, charging and hydrogen production using measurements and multi-day forecasts.",
+    "url": "https://www.tue.nl/en/news-and-events/news-overview/11-12-2026-from-smart-control-to-smart-energy-carriers-tue-continues-to-build-a-new-generation-of-energy-systems",
+    "report": "中午光伏发电有富余，充电桩、电池和制氢设备都能接手。哪一项先用电，取决于接下来几天的需求。埃因霍温理工大学此前在 GENIUS 项目中把电池、供热管网和充电站接入同一套能源管理系统。\n\n后续项目 BACH 将制氢也纳入调度。按校方规划，系统最终会控制 40 台热泵，结合实测数据和多日预测安排用电。对园区热管理团队，一个可借鉴的做法是先测算供热负荷可以前后移动多久，再看这种调节能为电网高峰腾出多少容量。",
+    "report_en": "At midday, surplus solar electricity could charge a vehicle, fill a battery or run an electrolyzer. Which use should come first depends on demand over the next few days. Eindhoven University of Technology’s GENIUS project connected batteries, district heating and charging stations to one energy management system.\n\nIts successor, BACH, adds hydrogen production. TU/e expects the system to control 40 heat pumps and use measurements and multi-day forecasts to schedule loads. Campus engineers could start by estimating how far heating demand can shift in time while meeting users’ needs. They can then estimate how much grid capacity that flexibility frees up at peak hours.",
+    "added": "2026-12-14",
+    "img": "eindhoven-campus-heat-dispatch.jpg"
+  },
+  {
+    "id": "wse2-gate-hole-doping",
+    "cat": "compute",
+    "date": "2026-12-11",
+    "source": "中国科学院金属研究所",
+    "title": "二维晶体管怎样兼顾低接触电阻与低关态电流？",
+    "title_en": "A gate adjusts hole doping in a 2D transistor",
+    "summary": "金属所用两层材料间的电子相互作用调节掺杂，100 纳米沟道器件的开关比接近十亿。",
+    "summary_en": "A gate tunes the interaction between two material layers. A 100 nm channel device reached an on/off ratio close to a billion.",
+    "url": "https://www.cas.cn/syky/202612/t20261207_5125768.shtml",
+    "report": "二维半导体薄到只有几个原子层，留给掺杂原子的空间很少。中科院金属所把硒化铋与二硒化钨叠在一起，利用层间轨道相互作用形成能接收电子的状态，让二硒化钨中出现更多参与导电的空穴。\n\n负栅压增强这种作用，正栅压则把它减弱，降低关态电流。研究报告的接触电阻低至 42 ± 4 Ω·μm，100 纳米沟道器件的开关比接近十亿。要评估这类器件的发热，还需要知道实际电流和接触处的压降，单凭开关比推不出工作温度。",
+    "report_en": "An atomically thin semiconductor leaves little room for conventional dopants. Researchers at the Institute of Metal Research paired bismuth selenide with tungsten diselenide. Interactions between orbitals in the two layers create states that accept electrons, leaving more mobile holes in the tungsten diselenide.\n\nA negative gate voltage strengthens the effect. A positive voltage suppresses it and reduces off-state current. The team reports contact resistance as low as 42 ± 4 Ω·μm and an on/off ratio near a billion for a 100 nm channel. Estimating local heating still requires the operating current and the voltage drop at the contact. The switching ratio alone cannot predict temperature.",
+    "source_en": "Institute of Metal Research, CAS",
+    "added": "2026-12-14"
+  },
+  {
+    "id": "laser-tracked-panel-alignment",
+    "top": 5,
+    "cat": "ai",
+    "date": "2026-12-10",
+    "source": "ORNL",
+    "title": "预制墙板吊装，激光跟踪器能省几次调平？",
+    "title_en": "Laser tracking guides precast panels into position",
+    "summary": "橡树岭团队用三天现场演示检验实时定位，也发现了墙角遮挡带来的测量困难。",
+    "summary_en": "An Oak Ridge team tested real-time positioning over three days and found that corners can block the tracker’s view.",
+    "url": "https://www.ornl.gov/news/nolan-hayes-reshapes-construction-with-robotics/",
+    "report": "一块约 5.4 吨的预制墙板悬在空中，左右两侧各要调整多少？橡树岭国家实验室的实时评估工具把自动激光跟踪器测得的位置与虚拟模型对齐，直接给现场人员两端的调整量，减少反复测量。\n\n在美国阿拉巴马州一处办公楼工地演示三天后，团队估算安装时间最多可缩短一半。现场也暴露出限制，墙板进入角落时，跟踪器可能看不清目标。对想把同类测量方式用到工厂大件装配的人，先检查整个移动路径上的视线遮挡，比只测空旷区域的定位精度更有用。",
+    "report_en": "When a precast panel weighing roughly 5.4 metric tons is suspended above a building site, how far should each end move? Oak Ridge’s Real-Time Evaluator compares measurements from an automated laser tracker with a virtual model. It tells installers how much to adjust each side, reducing repeated measurements.\n\nAfter a three-day demonstration at an Alabama office building, the researchers estimated that installation time could fall by up to half. They also found that corners could obstruct the tracker’s view. For teams considering a similar method for large factory assemblies, checking visibility along the full path of travel is a useful first step before relying on positioning accuracy measured in open space.",
+    "added": "2026-12-14",
+    "img": "laser-tracked-panel-alignment.jpg"
+  },
+  {
     "id": "impedance-mimic-ground-forces",
     "cat": "ai",
     "date": "2026-12-11",
@@ -44,7 +123,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "pudu-mall-robot-handoff",
-    "top": 1,
     "cat": "ai",
     "date": "2026-12-10",
     "source": "Pudu Robotics",
@@ -60,7 +138,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "storm-observation-weather-model",
-    "top": 2,
     "cat": "ai",
     "date": "2026-12-10",
     "source": "ORNL",
@@ -90,7 +167,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "frontier-reusable-graph-search",
-    "top": 4,
     "cat": "compute",
     "date": "2026-12-08",
     "source": "ORNL",
@@ -166,7 +242,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "mit-theseus-efficient-networks",
-    "top": 3,
     "cat": "ai",
     "added": "2026-12-10",
     "date": "2026-12-09",
@@ -183,7 +258,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "panasonic-integrated-liquid-cooling",
-    "top": 5,
     "cat": "compute",
     "added": "2026-12-10",
     "date": "2026-12-04",
@@ -730,6 +804,23 @@ window.NT_HUB_ITEMS = [
 
   /* ---------------- 开源工具（oss） ---------------- */
   {
+    "id": "genesis-terrain-contact",
+    "top": 3,
+    "cat": "oss",
+    "date": "2026-12-11",
+    "source": "Genesis",
+    "title": "Genesis 1.5.1 修复地形接触漂移与下陷",
+    "title_en": "Genesis 1.5.1 fixes drift and sinking on terrain",
+    "summary": "更新覆盖地形碰撞、轨迹记录和渲染。项目报告可微刚体仿真速度约为此前的 1.8 倍。",
+    "summary_en": "The release revises terrain collisions, trajectory recording and rendering. The team reports about 1.8× the speed for differentiable rigid simulation.",
+    "url": "https://github.com/Genesis-Embodied-AI/genesis-world/releases/tag/v1.5.1",
+    "report": "机器人站在坡面上慢慢滑动，可能是控制器的问题，也可能是接触计算引入了漂移。Genesis 1.5.1 重做了地形碰撞处理，修复抖动、漂移和下陷等现象。新版还扩展了轨迹记录与场景导出功能，并改善光照和材质渲染。\n\n项目报告的约 1.8 倍速度针对可微刚体仿真。升级已有步态实验时，可以先固定地形、时间步和初始姿态，记录静止状态下的位移，再回放同一段控制指令。这样比较新旧结果时，更容易分清接触算法和策略各自的影响。",
+    "report_en": "A robot slowly sliding down a slope may have a control problem, or the contact calculation itself may be introducing drift. Genesis 1.5.1 revises terrain collisions to address drift, chatter and sinking. It also extends scene export and trajectory recording and improves lighting and material rendering.\n\nThe project reports a speedup of roughly 1.8 times for differentiable rigid simulation. When upgrading a gait experiment, keep terrain, time step and starting pose fixed. Measure displacement at rest before replaying identical control commands. Comparing those two runs across versions makes it easier to distinguish changes in contact behavior from changes in the policy.",
+    "logo": "github.png",
+    "added": "2026-12-14",
+    "img": "genesis-terrain-contact.jpg"
+  },
+  {
     "id": "warp-deterministic-camera-rendering",
     "cat": "oss",
     "date": "2026-12-12",
@@ -1030,6 +1121,21 @@ window.NT_HUB_ITEMS = [
     img: "google-datacenter-water-usage-redaction.jpg" },
 
   /* ---------------- 论文与模型（hf） ---------------- */
+  {
+    "id": "midivla-video-latent-actions",
+    "cat": "hf",
+    "date": "2026-12-10",
+    "source": "arXiv",
+    "title": "MiDiVLA 从普通视频里分离可复用的动作",
+    "title_en": "MiDiVLA learns reusable actions from unlabeled video",
+    "summary": "作者报告，经 EgoDex 预训练后，四项 Franka 实机任务的平均成功率从 38.7% 升至 61.7%。",
+    "summary_en": "The authors report a rise from 38.7% to 61.7% average success on four real Franka tasks after EgoDex pretraining.",
+    "url": "https://arxiv.org/abs/2612.16918",
+    "report": "网上有大量操作视频，却很少标明机械臂每一步该怎么动。MiDiVLA 把视频变化拆到多个尺度上，将关键动作尽量集中到最粗的尺度，减少背景和物体外观的干扰。模型据此生成训练标签，再用少量机器人数据适配。\n\n这篇预印本报告，采用 EgoDex 预训练后，SimplerEnv 平均成功率从 52.1% 提升到 64.6%，四项 Franka 实机任务从 38.7% 提升到 61.7%。在新产线上试用时，可以先固定工件与动作，逐步改变背景和拍摄角度，检查模型究竟学到了什么。",
+    "report_en": "Internet videos show people handling objects but rarely specify what a robot arm should do at each step. MiDiVLA separates changes across several scales and encourages the coarsest one to retain critical motion while suppressing appearance details. It turns those inferred actions into training labels and adapts the model with a limited amount of robot data.\n\nThe preprint reports that EgoDex pretraining raised average success from 52.1% to 64.6% in SimplerEnv and from 38.7% to 61.7% across four physical Franka tasks. A useful factory trial would keep the part and motion fixed while varying the background and camera angle to test what the model learned.",
+    "logo": "arxiv.svg",
+    "added": "2026-12-14"
+  },
   {
     "id": "pyrua-coder-robot-actions",
     "cat": "hf",
@@ -1437,6 +1543,23 @@ window.NT_HUB_ITEMS = [
 
   /* ---------------- 硕博留学 ---------------- */
   {
+    "id": "surrey-engine-boundary-conditions",
+    "cat": "study",
+    "date": "2026-12-01",
+    "source": "University of Surrey",
+    "title": "萨里大学博士：用 AI 预测发动机仿真边界条件",
+    "title_en": "Surrey PhD on predicting engine boundary conditions",
+    "summary": "项目资助 42 个月，限符合英国本土学费资格的申请人。2027 年 1 月 17 日截止。",
+    "summary_en": "Funding covers 42 months for applicants eligible for UK home fees. Applications close January 17, 2027.",
+    "url": "https://www.jobs.ac.uk/job/DTU838/phd-studentship-intelligent-boundary-condition-prediction-for-computational-engineering-simulations",
+    "report": "英国萨里大学这个博士项目研究怎样把发动机流场计算得到的温度、压力和换热系数传给有限元模型。课题既要预测边界条件的数值，也要判断这些数值应当施加在哪一块表面。适合有工程背景、熟悉数值方法，或想把数值算法用于实际问题的申请人。\n\n项目限符合英国本土学费资格者申请，计划 2027 年 4 月入学，资助 42 个月，覆盖本土学费，年津贴 26,805 英镑，另有总计 5,000 英镑的研究培训经费。申请截止日为 2027 年 1 月 17 日，项目编号 PGR-2627-007。",
+    "report_en": "This University of Surrey PhD investigates how to transfer temperatures, pressures and heat transfer coefficients from engine flow simulations to finite element models. A key challenge is predicting both the values and the surfaces where they belong. The project suits engineers interested in numerical methods and numerical specialists looking for an applied problem.\n\nOnly applicants eligible for UK home fees can apply. The planned start is April 2027. Funding covers 42 months, including home tuition, an annual stipend of £26,805 and £5,000 in research and training support over the project. Applications close on January 17, 2027. The project reference is PGR-2627-007.",
+    "deadline": "2027-01-17",
+    "when": "英国吉尔福德 · 2027 年 4 月入学",
+    "when_en": "Guildford, UK · April 2027 start",
+    "added": "2026-12-14"
+  },
+  {
     "id": "surrey-ai-unsteady-cfd",
     "cat": "study",
     "added": "2026-12-10",
@@ -1592,6 +1715,24 @@ window.NT_HUB_ITEMS = [
     logo: "cwru.svg" },
 
   /* ---------------- 会议与竞赛 ---------------- */
+  {
+    "id": "ccf-wuhan-tactile-data",
+    "cat": "contest",
+    "date": "2026-12-11",
+    "source": "中国计算机学会",
+    "title": "武汉｜触觉操作数据如何用于具身智能与 AI4S",
+    "title_en": "Wuhan forum on tactile data for robotics and AI4S",
+    "summary": "12 月 18 日下午，7 位讲者讨论触觉数据采集和应用。报名请在 12 月 17 日 15:00 前完成。",
+    "summary_en": "Seven speakers will discuss tactile data on December 18. Register by 15:00 China time on December 17.",
+    "url": "https://www.ccf.org.cn/Focus/2026-12-11/956918.shtml",
+    "report": "工人装配零件时，摄像头能拍下手怎么动，却不一定看得出用了多少力。中国计算机学会第 190 期技术前线围绕这类操作数据展开，12 月 18 日 14:00 至 17:00 在武汉湖北人形机器人创新中心举行，CCF 视频号同步直播。\n\n七位讲者将讨论触觉、视觉和第一人称数据的采集、存储与流通，以及产线和临床场景中的应用。做灵巧手、传感器和机器人数据平台的读者可以重点关注。主办方要求在 12 月 17 日 15:00 前报名，会员免费，非会员每人 99 元。报名入口见原通知。",
+    "report_en": "A camera can record how a worker moves a hand during assembly while missing how hard the fingers press. The China Computer Federation’s 190th Technology Frontiers event explores this gap. It runs from 14:00 to 17:00 on December 18 at the Hubei Humanoid Robot Innovation Center in Wuhan, with a simultaneous stream on CCF’s WeChat video channel.\n\nSeven speakers will cover the collection, storage and sharing of tactile, visual and first-person data, including factory and clinical applications. The program is relevant to dexterous hand, sensor and robotics data teams. Register through the original notice by 15:00 China time on December 17. CCF members attend free. The fee for nonmembers is CNY 99.",
+    "source_en": "China Computer Federation",
+    "deadline": "2026-12-17",
+    "when": "12 月 18 日 · 武汉及线上",
+    "when_en": "Dec 18 · Wuhan and online",
+    "added": "2026-12-14"
+  },
   {
     "id": "china-simulation-finals-december",
     "cat": "contest",
@@ -1909,6 +2050,51 @@ window.NT_HUB_ITEMS = [
     logo: "ctf-for-science.svg" },
 
   /* ---------------- 实习与工作（jobs） ---------------- */
+  {
+    "id": "1x-neo-production-tooling",
+    "cat": "jobs",
+    "date": "2026-12-11",
+    "source": "1X",
+    "title": "1X 招聘 NEO 量产工装设计工程师",
+    "title_en": "1X seeks a staff engineer for NEO production tooling",
+    "summary": "负责夹具、模具和精密布线工装，招聘页列出 17.6 万至 22.4 万美元薪资及股权。",
+    "summary_en": "Design fixtures, molds and cable-routing tools. The listed compensation range is $176,000–224,000 plus equity.",
+    "url": "https://jobs.ashbyhq.com/1x/fa66eee4-893c-47ac-ac85-c22c5179f659",
+    "report": "人形机器人公司 1X 在美国加州圣卡洛斯招聘资深制造设计工程师，负责 NEO 自动化产线中直接接触零件的工装。工作从设计定位夹具、模具和线缆布设工具开始，还要与供应商一起试制，用量产零件验证公差，并兼顾换型速度、使用寿命和维护便利性。\n\n这是现场全职岗位。机械、制造、机电一体化等相关专业本科需至少五年大批量生产工装设计经验，硕士至少三年。要求熟练使用 CAD、绘制工程图并掌握几何尺寸与公差。招聘页列出的薪资为 17.6 万至 22.4 万美元，另有股权。\n\n适合做过工装从样件到量产验证的人。面试时可用一组跨班次测量结果，解释夹具怎样保持重复定位精度。",
+    "report_en": "Humanoid robot maker 1X is hiring a staff manufacturing design engineer in San Carlos, California. The focus is tooling that touches parts on NEO’s automated lines, including locating fixtures, molds and cable-routing tools. The engineer works with suppliers on trials and verifies tolerances on production parts while considering changeover time, service life and maintenance.\n\nThis full-time, on-site role requires five years of high-volume tooling design with a relevant bachelor’s degree or three with a master’s. Applicants need CAD, detailed drawings and geometric tolerancing skills. The listed range is $176,000 to $224,000 plus equity.\n\nCandidates could bring measurements from several production shifts to explain how their fixture maintained repeatable positioning.",
+    "logo": "1x.png",
+    "added": "2026-12-14"
+  },
+  {
+    "id": "1x-hand-electronics-diagnostics",
+    "cat": "jobs",
+    "date": "2026-12-11",
+    "source": "1X",
+    "title": "1X 招聘机器人手部电子故障分析技师",
+    "title_en": "1X hires a technician for robot hand electronics",
+    "summary": "加州现场岗位，负责定位 NEO 手部电路板和机电组件故障，时薪 35 至 65 美元。",
+    "summary_en": "Diagnose NEO hand electronics and electromechanical assemblies in California. The hourly range is $35–65 plus equity.",
+    "url": "https://jobs.ashbyhq.com/1x/516f2f73-37dc-4730-b919-7cdc5c2b6de3",
+    "report": "人形机器人 NEO 的手指偶尔不响应，故障究竟来自电路板、连接器还是机电组件？1X 在美国加州圣卡洛斯招聘电子工程技师，负责复现这类故障，结合原理图和测量结果找到原因，完成板级返修并写下判断依据。\n\n岗位为现场全职，要求有两年以上偏电气方向的工程技师实操经验，或具备工程学位。候选人需要有电路板组件或复杂机电系统的失效分析经验，能读电路图，熟悉示波器、万用表、台式电源和焊接返修设备。时薪 35 至 65 美元，另有股权。\n\n有电子制造测试经验的人，可以准备一个间歇故障案例，展示如何复现现象、排除其他原因，再通过复测确认修复有效。",
+    "report_en": "When a NEO robot finger stops responding intermittently, does the fault lie in the board, a connector or the electromechanical assembly? 1X is hiring an electronics engineering technician in San Carlos, California, to reproduce faults, interpret measurements and schematics, perform board rework and document the evidence.\n\nThe full-time, on-site role calls for at least two years of hands-on electrical technician experience or an engineering degree. Applicants need failure analysis experience with circuit board assemblies or complex electromechanical systems. They must be comfortable with oscilloscopes, multimeters, bench supplies and rework equipment. Pay is $35 to $65 per hour plus equity.\n\nA useful interview example would show how an intermittent failure was reproduced, isolated and retested after repair.",
+    "logo": "1x.png",
+    "added": "2026-12-14"
+  },
+  {
+    "id": "1x-neo-automation-equipment",
+    "cat": "jobs",
+    "date": "2026-12-11",
+    "source": "1X",
+    "title": "1X 招聘人形机器人产线高级设备工程师",
+    "title_en": "1X seeks a senior engineer for automated equipment",
+    "summary": "负责 NEO 生产设备的设计、调试和产能爬坡，薪资区间为 14 万至 17.9 万美元，另有股权。",
+    "summary_en": "Take NEO manufacturing equipment from design to production ramp. Listed pay is $140,000–179,000 plus equity.",
+    "url": "https://jobs.ashbyhq.com/1x/614dbf54-910c-4097-a573-4e850a0432ac",
+    "report": "1X 在美国加州圣卡洛斯招聘高级设备工程师，负责制造人形机器人 NEO 的自动化设备。这个岗位关注整台设备怎样工作。工程师要和制造及工艺团队确定工位布局、物料流向和生产节拍，判断哪些部件自行设计、哪些采购，再交付图纸和物料清单，参与设备调试和产能爬坡。\n\n岗位为现场全职。机械、机电一体化或制造等相关专业本科需至少五年定制自动化或生产设备设计经验，硕士至少三年。要求熟悉 CAD、公差叠加和精密运动机构，经历过设备从概念到量产的完整过程。薪资区间为 14 万至 17.9 万美元，另有股权。\n\n准备项目时，可以用一台实际投产的设备说明瓶颈在哪里，改动后怎样验证节拍和稳定性。",
+    "report_en": "1X is recruiting a senior equipment engineer in San Carlos, California, for machines that manufacture its NEO humanoid. The engineer works with process and manufacturing teams on station layout, material flow, cycle time and make-or-buy decisions. Responsibilities extend to drawings, bills of materials, commissioning and production ramp.\n\nThis full-time, on-site role calls for five years designing custom automation or production equipment with a relevant bachelor’s degree, or three with a master’s. CAD, tolerance analysis, precision motion and experience taking machinery into volume production are important. The range is $140,000 to $179,000 plus equity.\n\nApplicants could walk through a bottleneck on a machine they delivered and show how they verified cycle time and reliability after the change.",
+    "logo": "1x.png",
+    "added": "2026-12-14"
+  },
   {
     "id": "1x-neo-controls-engineer",
     "cat": "jobs",
