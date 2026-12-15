@@ -13,8 +13,53 @@
 window.NT_HUB_ITEMS = [
   /* ---------------- 物理 AI 与先进计算（ai / compute） ---------------- */
   {
-    "id": "pathfinder-quantum-cooling",
+    "id": "allex-mobile-reach",
     "top": 1,
+    "cat": "ai",
+    "date": "2026-12-14",
+    "source": "WIRobotics",
+    "title": "轮式人形机器人如何从地面够到两米以上",
+    "title_en": "ALLEX-02 reaches from the floor to above two meters",
+    "summary": "ALLEX-02 有 52 个自由度，将在 CES 2027 首次亮相。",
+    "summary_en": "The 52-degree-of-freedom mobile humanoid will debut at CES 2027.",
+    "url": "https://www.prnewswire.com/news-releases/wirobotics-to-debut-allex-02-mobile-humanoid-at-ces-2027-302966177.html",
+    "report": "拣取地面的物品，再放上两米高的货架，机器人要同时解决站位、伸展和抓握问题。WIRobotics 预告的 ALLEX-02 把上身装在四轮底盘上，四个轮子分别驱动和转向，能横移，也能原地转身。整机有 52 个自由度，每只手占 15 个。\n\n腰腿和手臂一起改变作业高度，机械重力补偿帮助机器人保持姿态，手指则感知接触力。厂商给出的作业范围从地面延伸到两米以上。评估具体货架任务，还要看伸到最高处时能拿多重、放得多准。实机计划在明年 1 月的 CES 首展。",
+    "report_en": "Picking something up from the floor and placing it on a high shelf puts three demands on a robot at once. It must position the base, reach the shelf and maintain its grip. WIRobotics gives ALLEX-02 four independently driven and steered wheels so it can move sideways or turn in place. Each hand accounts for 15 of its 52 degrees of freedom.\n\nThe lower body and arms adjust working height, mechanical gravity compensation helps hold a pose, and the fingers sense contact forces. The company quotes a reach from floor level to above two meters. A warehouse team would still need payload and placement accuracy at full extension. The platform is scheduled to debut at CES in January 2027.",
+    "added": "2026-12-15",
+    "img": "allex-mobile-reach.jpg"
+  },
+  {
+    "id": "lg-factory-vla-review",
+    "top": 5,
+    "cat": "ai",
+    "date": "2026-12-14",
+    "source": "LG Electronics",
+    "title": "LG 的工业机器人模型拿到认证，审查了什么",
+    "title_en": "What LG’s industrial robot AI certification covers",
+    "summary": "UL 3115 评估覆盖模型、训练与运维，证据来自美国田纳西州工厂试点。",
+    "summary_en": "The UL 3115 assessment drew on a factory pilot in Tennessee.",
+    "url": "https://www.prnewswire.com/news-releases/lg-electronics-earns-worlds-first-ul-3115-certification-for-robot-ai-software-302966220.html",
+    "report": "LG 公布，面向工业机器人的视觉语言动作模型取得 UL 3115 认证。这类模型接收图像和语言指令，输出机器人动作。评估范围包括数据怎样管理、模型怎样训练，以及上线后的运行和治理。\n\n部分证据来自 LG 在美国田纳西州工厂的初步验证，团队把现场数据和验证结果交给评估方。读这份公告时要分清软件和整机。换一条产线，工件、照明和动作节拍都可能变化。工厂在引入模型前，仍需用自己的工位条件检验它能否稳定完成任务。",
+    "report_en": "LG says its vision-language-action model for industrial robots has received UL 3115 certification. The software turns visual input and language instructions into actions. UL Solutions examined both the model and how LG manages data, trains the model and oversees its operation after deployment.\n\nAn initial trial at LG’s Tennessee factory supplied field data and verification results for the review. The scope matters for teams comparing systems. An assessment of this software does not establish how a complete robot will perform on every line. A different workpiece, lighting setup or cycle time can change the task. A factory considering the model would still need to test repeatability under conditions at the intended workstation.",
+    "added": "2026-12-15",
+    "img": "lg-factory-vla-review.jpg"
+  },
+  {
+    "id": "rapidus-core-chiplet-partners",
+    "cat": "compute",
+    "date": "2026-12-08",
+    "source": "Rapidus",
+    "title": "Rapidus 将芯粒封装和测试纳入设计合作网",
+    "title_en": "Rapidus adds chiplet packaging and test to its design network",
+    "summary": "CORE 扩至 37 家企业，芯粒组列出 9 家，覆盖设计、封装与测试。",
+    "summary_en": "CORE now lists 37 companies, including nine covering chiplet design, packaging and test.",
+    "url": "https://www.rapidus.inc/en/news_topics/news-info/20261208-1/",
+    "report": "一颗芯片拆成多颗芯粒后，设计团队要提前知道封装能支持怎样的互连，测试设备又能测到哪些信号。Rapidus 扩大了 CORE 合作计划，名单从首批 17 家设计服务商扩展到 37 家企业，新增知识产权、设计自动化、云服务及芯粒方案四类。\n\n芯粒组列出 9 家企业，包括爱德万测试、是德科技和京瓷。做封装评估时，可以沿这份名单分别核对设计工具、基板与测试能力。具体项目能采用哪些工艺组合，还要看各家的验证数据和交付条件。",
+    "report_en": "Splitting a chip into several dies raises questions early in design. Which interconnects can the package support, and which signals will test equipment be able to reach? Rapidus has expanded its CORE program from an initial group of 17 design service companies to 37 participants. Four new categories cover intellectual property, design automation, cloud services and chiplet solutions.\n\nThe chiplet group names nine companies, including Advantest, Keysight and Kyocera. A package engineer can use the list to identify whom to ask about design tools, substrates and testing. Choosing a combination for a specific product still requires evidence that the processes work together and that suppliers can deliver on schedule.",
+    "added": "2026-12-15"
+  },
+  {
+    "id": "pathfinder-quantum-cooling",
     "cat": "compute",
     "date": "2026-12-11",
     "source": "ORNL",
@@ -30,7 +75,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "mimic-industrial-robot-hands",
-    "top": 2,
     "cat": "ai",
     "date": "2026-12-11",
     "source": "ETH Zürich",
@@ -46,7 +90,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "eindhoven-campus-heat-dispatch",
-    "top": 4,
     "cat": "ai",
     "date": "2026-12-11",
     "source": "TU/e",
@@ -77,7 +120,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "laser-tracked-panel-alignment",
-    "top": 5,
     "cat": "ai",
     "date": "2026-12-10",
     "source": "ORNL",
@@ -138,6 +180,7 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "storm-observation-weather-model",
+    "top": 4,
     "cat": "ai",
     "date": "2026-12-10",
     "source": "ORNL",
@@ -182,6 +225,7 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "tue-agent-chip-design",
+    "top": 2,
     "cat": "compute",
     "added": "2026-12-12",
     "date": "2026-12-10",
@@ -804,8 +848,22 @@ window.NT_HUB_ITEMS = [
 
   /* ---------------- 开源工具（oss） ---------------- */
   {
+    "id": "lerobot-trackio-local-runs",
+    "cat": "oss",
+    "date": "2026-12-10",
+    "source": "Hugging Face",
+    "title": "LeRobot 升级后，训练记录默认存到哪里",
+    "title_en": "Where LeRobot 0.7.1 sends training logs by default",
+    "summary": "0.7.1 改了登录用户的日志同步方式，也调整了自定义代码和设备支持。",
+    "summary_en": "Version 0.7.1 changes logging for signed-in users, custom code permissions and device support.",
+    "url": "https://github.com/huggingface/lerobot/releases/tag/v0.7.1",
+    "report": "用同一份脚本重跑机器人训练，升级 LeRobot 后先确认日志去了哪里。0.7.1 默认启用 Trackio，已登录用户的运行记录会同步至个人账号下的私有 Space。若实验记录只允许保存在本机，可将 trackio.push_to_hub 设为 false。\n\n版本还要求部分策略和自定义编码器取得明确授权才能运行自定义代码，并移除了 Reachy2 支持。依赖这款机器人的团队可以按发布说明暂留在 0.7.0。其他项目升级前，建议先跑一轮短实验，核对记录位置与设备连接。",
+    "report_en": "A training script can write its logs to a different place after a LeRobot upgrade. Version 0.7.1 enables Trackio by default and syncs runs for signed-in users to a private Space under their account. Teams that keep experiment logs on the lab machine can set trackio.push_to_hub to false.\n\nThe release also requires explicit consent to run custom code for certain policies and encoders. It removes support for Reachy2, including the robot, teleoperator and camera. The release notes advise teams using that hardware to stay on 0.7.0. For other projects, a short run can confirm log destination and device connectivity before anyone schedules a full training session.",
+    "logo": "huggingface.svg",
+    "added": "2026-12-15"
+  },
+  {
     "id": "genesis-terrain-contact",
-    "top": 3,
     "cat": "oss",
     "date": "2026-12-11",
     "source": "Genesis",
@@ -1121,6 +1179,36 @@ window.NT_HUB_ITEMS = [
     img: "google-datacenter-water-usage-redaction.jpg" },
 
   /* ---------------- 论文与模型（hf） ---------------- */
+  {
+    "id": "openphysics-bench-reference-results",
+    "cat": "hf",
+    "date": "2026-12-11",
+    "source": "arXiv",
+    "title": "物理难题没有标准答案，怎样衡量 AI 进展",
+    "title_en": "How to score AI progress on open physics problems",
+    "summary": "1,200 次自主研究中，智能体在 41 道开放问题中的 30 道超过已有参考结果。",
+    "summary_en": "Across 1,200 runs, agents improved on reference results for 30 of 41 open problems.",
+    "url": "https://arxiv.org/abs/2612.18501",
+    "report": "物理研究中，最优解往往还没人知道。OpenPhysics-Bench 从七个物理方向选出 50 项任务，其中 41 项是开放问题。研究者为每道题找出文献或已验证的参考结果，再用程序检查新答案是否推进了已知边界。\n\n团队比较了 20 种模型和运行框架组合，给每项任务六小时，共运行 1,200 次。智能体在 30 道开放问题上超过参考结果。这个数字统计的是取得进展的题目数。比如找到更好的解，距离证明它是全局最优解，仍可能差一步。",
+    "report_en": "How do you evaluate an answer when nobody knows the optimum? OpenPhysics-Bench collects 50 tasks across seven areas of physics, including 41 open problems. Each task starts with a reference result from the literature or a verified calculation. A program checks whether a proposed answer advances that result.\n\nThe researchers tested 20 combinations of models and execution frameworks across 1,200 autonomous runs, allowing six hours per task. Agents improved on the reference for 30 open problems. That figure counts problems where the agents made progress. Finding a better solution, for example, can move the known bound while leaving the question of global optimality unresolved.",
+    "logo": "arxiv.svg",
+    "added": "2026-12-15"
+  },
+  {
+    "id": "collaparte-robot-pause",
+    "cat": "hf",
+    "date": "2026-12-10",
+    "source": "arXiv",
+    "title": "搭档停了八秒，机械臂会等吗",
+    "title_en": "What happens when a robot’s partner pauses for eight seconds?",
+    "summary": "真实双臂实验中，调整等待动作的训练样本后，成功率从 22% 升至 50%。",
+    "summary_en": "Changing the waiting examples in training raised success from 22% to 50% in a physical two-arm test.",
+    "url": "https://arxiv.org/abs/2612.17541",
+    "report": "两个机械臂一起搬东西，右臂还没抓稳，左臂却已经抬起来了。CollaParte 把双臂示范拆开，学习策略只管左臂，让右臂沿原来的路径运动，但改变节奏。遇到需要等待的长停顿时，π0.5 的成功率从 46% 降到 10%。\n\n研究者尝试修改等待末尾的训练样本，用保持姿态替换过早离开的动作。在真实双臂平台上，当搭档停顿八秒，成功率从 22% 提高到 50%。评估协作机器人时，可以单独改变搭档的停顿时长，观察它何时重新起步。",
+    "report_en": "Two arms are lifting an object together. One begins to lift before the other has a grip. CollaParte separates the two arms in demonstrations, giving a learned policy control of the left arm while the right follows its original path at a different pace. Long pauses at critical handoffs cut the success rate of π0.5 from 46% to 10%.\n\nThe researchers changed training examples near the end of a wait, replacing a premature departure with a held pose. On physical hardware with an eight-second pause, success rose from 22% to 50%. A useful test of coordination is to vary only the partner’s pause and see when the other arm resumes motion.",
+    "logo": "arxiv.svg",
+    "added": "2026-12-15"
+  },
   {
     "id": "midivla-video-latent-actions",
     "cat": "hf",
@@ -1543,6 +1631,25 @@ window.NT_HUB_ITEMS = [
 
   /* ---------------- 硕博留学 ---------------- */
   {
+    "id": "birmingham-jet-noise-phd",
+    "cat": "study",
+    "date": "2026-12-11",
+    "source": "伯明翰大学",
+    "title": "伯明翰大学博士：从湍流中找出噪声源",
+    "title_en": "Birmingham PhD on turbulence and jet noise",
+    "summary": "面向国际生，资助 3.5 年，年津贴 20,780 英镑，2027 年 3 月 11 日截止。",
+    "summary_en": "Open to international applicants with 3.5 years of funding and a £20,780 annual stipend. Apply by March 11, 2027.",
+    "url": "https://www.jobs.ac.uk/job/DTY348/phd-studentship-data-driven-modelling-and-control-of-turbulence-generated-noise",
+    "report": "伯明翰大学招收一名计算气动声学博士生，计划 2027 年入学。研究从湍流射流入手，用高保真流体仿真追踪噪声如何产生，再从数据中提取主导过程，建立低阶模型，寻找降噪办法。做过风机气动噪声的同学也可以关注。\n\n项目接受国际生申请，提供最长 3.5 年的学费资助和每年 20,780 英镑免税津贴。申请人需有相关专业一等本科或硕士学位或同等资历，掌握流体力学，有编程经验更佳。建议先向导师发简历，3 月 11 日前提交申请信、简历和两位推荐人联系方式。",
+    "report_en": "The University of Birmingham is recruiting one PhD student in computational aeroacoustics for a planned 2027 start. The project uses high-fidelity flow simulations to trace how turbulent jets generate sound. Data from those simulations will inform a reduced model of the dominant processes and help identify ways to suppress noise. Experience with cooling fan noise could also be relevant.\n\nInternational candidates can apply. Funding covers tuition for up to 3.5 years and a tax-free annual stipend of £20,780. Applicants need a first-class undergraduate or master’s degree or equivalent in a relevant field and a grounding in fluid mechanics. Programming experience helps. Contact the supervisor with a CV before applying. Submit a cover letter, CV and contact details for two referees by March 11, 2027.",
+    "logo": "birmingham.svg",
+    "source_en": "University of Birmingham",
+    "deadline": "2027-03-11",
+    "when": "英国伯明翰 · 2027 年入学",
+    "when_en": "Birmingham, UK · 2027 start",
+    "added": "2026-12-15"
+  },
+  {
     "id": "surrey-engine-boundary-conditions",
     "cat": "study",
     "date": "2026-12-01",
@@ -1715,6 +1822,44 @@ window.NT_HUB_ITEMS = [
     logo: "cwru.svg" },
 
   /* ---------------- 会议与竞赛 ---------------- */
+  {
+    "id": "ces-foundry-edge-computing",
+    "top": 3,
+    "cat": "contest",
+    "date": "2026-12-14",
+    "source": "CTA",
+    "title": "CES 首场 Foundry 主旨对谈聚焦端侧计算",
+    "title_en": "CES Foundry keynote to explore AI across devices and data centers",
+    "summary": "2027 年 1 月 6 日，高通 CEO 将讨论数据中心、个人设备与智能机器如何分担计算。",
+    "summary_en": "Qualcomm’s CEO will discuss computing across data centers, personal devices and intelligent machines on January 6, 2027.",
+    "url": "https://www.prnewswire.com/news-releases/qualcomm-president-and-ceo-cristiano-amon-to-headline-first-ces-foundry-keynote-as-program-expands-to-three-days-302966858.html",
+    "report": "CES 主办方公布了 2027 年 Foundry 的首场主旨对谈。1 月 6 日当地时间上午 10 点 40 分，高通首席执行官克里斯蒂亚诺·安蒙将与彭博主持人讨论 AI 如何改变数据中心、个人设备和智能机器的计算方式。\n\n本届活动从两天延长至三天，地点在拉斯维加斯枫丹白露酒店，议题还涵盖机器人和计算基础设施。做机器人硬件的团队可以带着一个问题听这场对谈：哪些任务值得放到机身上算，节省的通信时间要付出多少功耗和散热代价？",
+    "report_en": "CTA has announced the first keynote conversation at CES Foundry 2027. Qualcomm CEO Cristiano Amon will join Bloomberg’s Ed Ludlow at 10:40 a.m. local time on January 6 to discuss how AI is changing computing in data centers, personal devices and intelligent machines.\n\nThe program expands from two days to three at Fontainebleau Las Vegas, with sessions covering robotics and computing infrastructure. Robot hardware teams can listen for a practical tradeoff. Which tasks benefit enough from running on the machine to justify the extra power and cooling they require? The answer depends in part on how much communication delay the team can avoid by processing data locally.",
+    "deadline": "2027-01-06",
+    "when": "2027 年 1 月 6 日 · 拉斯维加斯",
+    "when_en": "January 6, 2027 · Las Vegas",
+    "added": "2026-12-15",
+    "img": "ces-foundry-edge-computing.jpg"
+  },
+  {
+    "id": "beijing-thermal-ai-call",
+    "cat": "contest",
+    "date": "2026-12-02",
+    "source": "中国工程热物理学会",
+    "title": "北京能源动力 AI 大会征稿，设先进热管理分会场",
+    "title_en": "Beijing energy AI meeting invites thermal management papers",
+    "summary": "摘要 2027 年 1 月 28 日截止，全文 3 月 25 日截止。企业可在 1 月 8 日前提交赛题。",
+    "summary_en": "Abstracts are due January 28, 2027 and papers March 25. Companies can propose challenges by January 8.",
+    "url": "https://cset.kejie.org.cn/a444.html",
+    "report": "中国工程热物理学会与中国制冷学会拟于 2027 年 5 月 21 日至 23 日在北京举办能源动力创新暨人工智能应用大会。21 日报到，随后两天开会。首轮通知列出的方向包括先进热管理、工程热物理方程求解、制冷与热泵。\n\n论文摘要和全文分别在 1 月 28 日、3 月 25 日截止，不接收综述。企业还有另一种参与方式，可以在 1 月 8 日前提交竞赛题目、工程需求和评价指标。准备热设计赛题时，建议同时说明可用数据、误差上限和计算时间要求。",
+    "report_en": "The Chinese Society of Engineering Thermophysics and the Chinese Association of Refrigeration plan to hold a conference on AI in energy and power engineering in Beijing on May 21–23, 2027. Check-in is on May 21, followed by two days of talks. Proposed tracks include advanced thermal management, equation solvers, refrigeration and heat pumps.\n\nAbstracts are due January 28 and full papers March 25. The organizers exclude review papers. Companies can also propose competition challenges by January 8, stating the engineering need and evaluation criteria. A useful thermal design challenge would specify what data teams can use, the maximum acceptable error and how long a calculation may take.",
+    "logo": "cset.png",
+    "source_en": "Chinese Society of Engineering Thermophysics",
+    "deadline": "2027-01-28",
+    "when": "2027 年 5 月 21–23 日 · 北京",
+    "when_en": "May 21–23, 2027 · Beijing",
+    "added": "2026-12-15"
+  },
   {
     "id": "ccf-wuhan-tactile-data",
     "cat": "contest",
@@ -2050,6 +2195,51 @@ window.NT_HUB_ITEMS = [
     logo: "ctf-for-science.svg" },
 
   /* ---------------- 实习与工作（jobs） ---------------- */
+  {
+    "id": "1x-charger-thermal-design",
+    "cat": "jobs",
+    "date": "2026-12-14",
+    "source": "1X",
+    "title": "1X 招聘机器人充电系统热设计工程师",
+    "title_en": "1X seeks a mechanical engineer for charger thermal design",
+    "summary": "加州现场全职，要求相关硕士及 3 年经验，年薪 158,454 至 175,950 美元。",
+    "summary_en": "On site in California, with a relevant master’s and three years of experience. Annual pay is $158,454 to $175,950.",
+    "url": "https://jobs.ashbyhq.com/1x/6da18018-3cce-4c5d-9892-d1c1b3b56374",
+    "report": "家用人形机器人公司 1X 在美国加州圣卡洛斯招聘全职机械工程师，现场办公。工作重点是充电系统和连接器的结构与热设计，还要设计电池包、线束与测试夹具，验证焊接、灌封和产线末端测试工艺。岗位列出的年薪为 158,454 至 175,950 美元，另有股权。\n\n申请人需有机械、航空航天、汽车工程或相关专业硕士学位或同等学历，以及三年机械或电池工程相关经验。岗位要求能用 Ansys 或 SolidWorks 进行热仿真，用 Graphtec 采集器做温度测试，并能审查电路板布局。\n\n做过电池包或充电器的工程师，可以重点展示如何用样机测温修正仿真边界条件，再把验证方法交给生产团队。按招聘页说明，邮件申请需注明职位编号 10285509。",
+    "report_en": "Home humanoid developer 1X is hiring a full-time mechanical engineer on site in San Carlos, California. The role covers mechanical and thermal design of chargers and connectors, battery packs, wiring harnesses and test fixtures. It also includes validating welding, potting and end-of-line tests. Listed annual pay is $158,454 to $175,950 plus equity.\n\nApplicants need a master’s degree or equivalent in mechanical, aerospace, automotive or related engineering and three years of relevant mechanical or battery experience. The company asks for thermal simulation in Ansys or SolidWorks, temperature testing with a Graphtec data logger and experience reviewing circuit board layouts.\n\nA useful portfolio example would show how prototype measurements changed simulation boundary conditions and how the team transferred the test to production. The posting asks applicants to quote job ID 10285509 when emailing a resume.",
+    "logo": "1x.png",
+    "added": "2026-12-15"
+  },
+  {
+    "id": "figure-winter-integration-intern",
+    "cat": "jobs",
+    "date": "2026-12-14",
+    "source": "Figure",
+    "title": "Figure 招募人形机器人系统集成实习生",
+    "title_en": "Figure opens a winter internship in robot systems integration",
+    "summary": "2027 年冬季在圣何塞实习，至少 10 周，基础时薪 40 至 45 美元。",
+    "summary_en": "The winter 2027 internship in San Jose requires at least 10 weeks and pays $40 to $45 per hour.",
+    "url": "https://job-boards.greenhouse.io/figureai/jobs/4736285006",
+    "report": "人形机器人公司 Figure 在美国加州圣何塞招收 2027 年冬季系统集成实习生。实习至少十周，基础时薪 40 至 45 美元。工作从原型机各个子系统的上电调试开始，一直做到整机集成，验证硬件、固件和控制软件一起运行时的表现。\n\n岗位面向电气、计算机、机械、机电一体化、机器人等专业的在读本科生和硕士生。申请人要有软硬件联调经验，会用 Python 自动测试、分析数据，熟悉 Linux 和 Git。团队还看重硬件在环测试与通信总线经验。\n\n如果做过机器人项目，可以挑一次整机故障，说明如何把系统日志和示波器波形按时间对齐，定位异常，再写成能反复运行的测试。这样的例子能同时体现动手能力和排查思路。",
+    "report_en": "Humanoid robotics company Figure is recruiting a systems integration intern in San Jose, California for winter 2027. The placement requires at least ten weeks and pays a base rate of $40 to $45 per hour. Work runs from powering up early prototypes to testing how hardware, firmware and control software behave on a complete robot.\n\nCandidates should be pursuing a bachelor’s or master’s degree in electrical, computer, mechanical, mechatronics, robotics or related engineering. Figure requires hands-on integration work, Python for automated tests and data analysis, and familiarity with Linux and Git. Hardware-in-the-loop testing and communication bus experience are useful.\n\nOne strong project example would trace a fault by matching system logs to oscilloscope readings, then turn that investigation into a repeatable test. This demonstrates both lab skills and a structured approach to debugging.",
+    "logo": "figure.png",
+    "added": "2026-12-15"
+  },
+  {
+    "id": "1x-hand-electrical-design",
+    "cat": "jobs",
+    "date": "2026-12-14",
+    "source": "1X",
+    "title": "1X 招聘人形机器人手部高级电气工程师",
+    "title_en": "1X seeks a senior electrical engineer for robotic hands",
+    "summary": "圣卡洛斯现场全职，要求至少 5 年复杂电气系统交付经验，年薪 17.5 万至 25.3 万美元。",
+    "summary_en": "The San Carlos role requires at least five years of experience and pays $175,000 to $253,000 a year.",
+    "url": "https://jobs.ashbyhq.com/1x/14a3f92c-24ec-4722-8754-d0d1366c9ed7",
+    "report": "开发家用人形机器人 NEO 的 1X 在加州圣卡洛斯招聘手部方向的高级电气工程师。这个全职现场岗位覆盖电气架构、原理图、电路板调试和量产验证，还要和固件、机械、控制团队一起处理集成问题。岗位年薪为 17.5 万至 25.3 万美元，另有股权。\n\n申请人需有电气工程或相关专业本科或硕士学位，至少五年设计并交付复杂电气系统的经验，掌握模拟与数字电路，能使用示波器、电源和逻辑分析仪。做过电机驱动、功率电子、执行器控制或量产导入会更有优势。\n\n适合已经把硬件从样机带到生产线的工程师。面试时可以选一块亲自负责的板卡，讲清楚如何在性能、成本和可制造性之间取舍，以及改版后怎样验证效果。",
+    "report_en": "1X, the developer of the NEO home humanoid, is recruiting a senior electrical engineer for its hands team in San Carlos, California. This full-time, on-site role spans electrical architecture, schematics, board bring-up and production validation. The engineer will work with firmware, mechanical and controls teams. Annual pay is $175,000 to $253,000 plus equity.\n\nApplicants need a bachelor’s or master’s in electrical engineering or a related field and at least five years designing and shipping complex electrical systems. The role requires analog and digital design skills and practical experience with oscilloscopes, power supplies and logic analyzers. Motor drives, power electronics, actuator control and production ramp experience are useful.\n\nEngineers who have taken a board from prototype to production could explain a tradeoff between performance, cost and manufacturability and show how they verified the revised design.",
+    "logo": "1x.png",
+    "added": "2026-12-15"
+  },
   {
     "id": "1x-neo-production-tooling",
     "cat": "jobs",
