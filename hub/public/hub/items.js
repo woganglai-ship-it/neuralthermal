@@ -13,8 +13,71 @@
 window.NT_HUB_ITEMS = [
   /* ---------------- 物理 AI 与先进计算（ai / compute） ---------------- */
   {
-    "id": "allex-mobile-reach",
+    "id": "quettaflow-immersion-workstations",
     "top": 1,
+    "cat": "compute",
+    "date": "2026-12-15",
+    "source": "QuettaFlow",
+    "title": "浸没式液冷走进办公室，热量最后去了哪里？",
+    "title_en": "Where does the heat go in an immersion-cooled office server?",
+    "summary": "新加坡厂商将展出两款本地 AI 设备，分别面向模块化服务器和个人工作站。",
+    "summary_en": "QuettaFlow plans to show two immersion-cooled systems for local AI at CES 2027.",
+    "url": "https://www.prnewswire.com/news-releases/quettaflow-to-showcase-immersion-cooled-ai-systems-for-on-premises-deployment-at-ces-2027-302967616.html",
+    "report": "新加坡厂商 QuettaFlow 将在 2027 年 1 月 6 日至 9 日的 CES 上展示两款浸没式液冷设备。VasEdge 允许团队分别维护计算和存储模块，VasBox 则面向在本地测试模型、运行推理的小团队。两款设备都让绝缘液体直接接触发热部件。\n\n液体把热量带离芯片后，这些热量还得排到别处。办公室选型时，值得向厂商索取持续满载时的整机功耗、噪声和排热条件。公告没有列出这组数据，暂时无法据此估算房间空调需要预留多少余量。",
+    "report_en": "Singapore-based QuettaFlow plans to exhibit two immersion-cooled systems at CES on January 6–9, 2027. VasEdge lets operators service compute and storage modules separately. VasBox is a compact workstation for smaller teams testing models and running inference locally. In both machines, an electrically insulating liquid comes into direct contact with the components that produce heat.\n\nOnce the fluid carries heat away from the chips, that heat still needs somewhere to go. Teams evaluating an office installation should ask for sustained full-load power, noise levels and details of how heat leaves the enclosure. The announcement does not supply those figures, so it is too early to estimate how much extra cooling a particular room would need.",
+    "added": "2026-12-16",
+    "img": "quettaflow-immersion-workstations.jpg"
+  },
+  {
+    "id": "frontier-plasma-heat-loss",
+    "top": 3,
+    "cat": "compute",
+    "date": "2026-12-15",
+    "source": "Oak Ridge National Laboratory",
+    "title": "八千块 GPU 追踪等离子体里的热量流失",
+    "title_en": "How 8,000 GPUs helped explain heat loss in plasma",
+    "summary": "Frontier 用约 2,000 个节点模拟粒子运动，解释为什么部分扰动反而能帮助保温。",
+    "summary_en": "About 2,000 Frontier nodes helped explain why certain instabilities can improve heat confinement.",
+    "url": "https://www.olcf.ornl.gov/2026/12/15/frontier-supercomputer-shines-new-light-on-the-secret-to-self-heating-fusion-plasma/",
+    "report": "托卡马克里，湍流涡旋会把热量从高温中心带向外壁。欧洲联合环实验曾出现一个反常现象：高能粒子激发了不稳定性，等离子体却能更好地留住热量。研究团队用 Frontier 超算约 2,000 个节点、约 8,000 块 GPU 追踪这个过程。\n\n研究人员把高能离子、燃料离子和电子放进同一套多尺度仿真，发现这些不稳定性也会激发带状流。带状流切开输送热量的涡旋，削弱向外的热输运。这解释了特定实验中的现象，其他工况下效果有多大仍需验证。",
+    "report_en": "In a tokamak, turbulent eddies carry heat from the hot center toward the wall. Experiments at the Joint European Torus revealed a puzzle. Energetic particles excited instabilities, yet the plasma retained heat more effectively. Researchers used roughly 2,000 nodes and 8,000 GPUs on the Frontier supercomputer to investigate.\n\nThe simulations followed energetic ions, fuel ions and electrons together across widely different scales. The team found that the instabilities also generated bands of moving plasma called zonal flows. These flows tore apart eddies that were transporting heat outward. The mechanism helps explain the particular experimental observations. Establishing how much it contributes under other operating conditions will require further work.",
+    "added": "2026-12-16",
+    "img": "frontier-plasma-heat-loss.jpg"
+  },
+  {
+    "id": "asu-virtual-fab-course",
+    "top": 4,
+    "cat": "compute",
+    "date": "2026-12-15",
+    "source": "Lam Research",
+    "title": "在虚拟晶圆上看清刻蚀和沉积如何相互影响",
+    "title_en": "A virtual wafer shows how etching and deposition interact",
+    "summary": "亚利桑那州立大学计划在 2027 年春季把三维工艺仿真引入半导体课程。",
+    "summary_en": "Arizona State University plans to bring 3D process simulation into a semiconductor course in spring 2027.",
+    "url": "https://www.prnewswire.com/news-releases/lam-research-teams-up-with-arizona-state-university-to-prepare-future-semiconductor-engineers-for-the-ai-era-302967128.html",
+    "report": "前一道刻蚀留下的侧壁形状，会怎样影响下一层薄膜？亚利桑那州立大学计划从 2027 年春季开始，在新课程中使用泛林集团的 SEMulator3D。学生可以在虚拟晶圆上依次模拟光刻、刻蚀和沉积，查看器件的三维结构如何逐步形成。\n\n一种值得尝试的练习是只改一道工序的参数，保留后续步骤，然后对比两次仿真的最终截面。这样能看出局部尺寸偏差会在哪一步放大，也有助于学生在进入洁净室前，想清楚实物实验最需要测哪些尺寸。",
+    "report_en": "How does the sidewall left by an etch affect the next film? Arizona State University plans to introduce Lam Research’s SEMulator3D in a new course starting in spring 2027. Students will be able to simulate lithography, etching and deposition on a virtual wafer and follow the evolution of a three-dimensional device structure.\n\nOne useful exercise would be to change a parameter in a single step, keep the rest of the process fixed and compare the final cross sections. Students could see where a small dimensional difference grows through later steps. That comparison could also help them decide which dimensions to measure when they eventually work with physical wafers in a cleanroom.",
+    "added": "2026-12-16",
+    "img": "asu-virtual-fab-course.jpg"
+  },
+  {
+    "id": "microchannet-stack-thermal-prediction",
+    "cat": "ai",
+    "date": "2026-12-02",
+    "source": "中科院微电子所",
+    "title": "微流道冷却的堆叠芯片，如何逐层预测温度？",
+    "title_en": "Predicting temperatures layer by layer in liquid-cooled chips",
+    "summary": "微电子所报告，MicroChanNet 测试平均绝对误差为 0.032 K，GPU 推理较 3D-ICE 快 193.1 倍。",
+    "summary_en": "The team reports a 0.032 K mean absolute error and a 193.1× GPU inference speedup over 3D-ICE.",
+    "url": "https://ime.cas.cn/kygz/kydt/202612/t20261209_8323180.html",
+    "report": "给三维堆叠芯片调整微流道参数，设计人员关心每层的热点会移到哪里。中科院微电子所团队提出 MicroChanNet，先提取不同层共有的温度分布特征，再利用层与层之间的差异，分别预测各层温度场。\n\n团队报告，在其测试中平均绝对误差为 0.032 K。与 3D-ICE 相比，CPU 和 GPU 推理分别加速 74.4 倍和 193.1 倍。用它筛选方案时，除了看全场平均误差，还应核对热点位置、峰值误差，以及候选方案的温度排序是否稳定。",
+    "report_en": "When engineers change a microchannel design in a stacked chip, they want to know where hotspots will move on each layer. Researchers at the Institute of Microelectronics, Chinese Academy of Sciences, developed MicroChanNet to learn thermal features shared across layers while accounting for the differences that distinguish each layer’s temperature field.\n\nThe team reports a mean absolute error of 0.032 K in its tests. Relative to 3D-ICE, inference was 74.4 times faster on a CPU and 193.1 times faster on a GPU. Before using the model to rank cooling designs, engineers should also check hotspot locations, peak errors and whether the model preserves the order of the candidates by temperature.",
+    "source_en": "Institute of Microelectronics, CAS",
+    "added": "2026-12-16",
+    "img": "microchannet-stack-thermal-prediction.jpg"
+  },
+  {
+    "id": "allex-mobile-reach",
     "cat": "ai",
     "date": "2026-12-14",
     "source": "WIRobotics",
@@ -30,7 +93,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "lg-factory-vla-review",
-    "top": 5,
     "cat": "ai",
     "date": "2026-12-14",
     "source": "LG Electronics",
@@ -135,6 +197,7 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "impedance-mimic-ground-forces",
+    "top": 5,
     "cat": "ai",
     "date": "2026-12-11",
     "source": "Harvard Kempner Institute",
@@ -180,7 +243,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "storm-observation-weather-model",
-    "top": 4,
     "cat": "ai",
     "date": "2026-12-10",
     "source": "ORNL",
@@ -225,7 +287,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "tue-agent-chip-design",
-    "top": 2,
     "cat": "compute",
     "added": "2026-12-12",
     "date": "2026-12-10",
@@ -848,6 +909,21 @@ window.NT_HUB_ITEMS = [
 
   /* ---------------- 开源工具（oss） ---------------- */
   {
+    "id": "transformers-iterable-gradient-fix",
+    "cat": "oss",
+    "date": "2026-12-11",
+    "source": "Hugging Face",
+    "title": "训练跨轮次残留梯度，Transformers 发布修复",
+    "title_en": "Transformers fixes gradient carryover between training epochs",
+    "summary": "5.27.1 修复了可迭代数据集与梯度累积一起使用时的一个问题。",
+    "summary_en": "Version 5.27.1 fixes a Trainer issue affecting iterable datasets used with gradient accumulation.",
+    "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.1",
+    "report": "用流式数据训练模型时，常常会把几个小批次的梯度累积起来，再更新一次参数。Hugging Face 在 Transformers 5.27.1 中修复了一个问题：当 Trainer 同时使用可迭代数据集和梯度累积时，上一轮的梯度可能带进下一轮。\n\n如果团队正在用这两项设置对比训练方案，可以固定数据顺序和随机种子，记录每轮结束前与下一轮开始后的参数更新。先用短任务对照两个版本，再决定是否重跑完整实验。这样能把训练器版本的影响与模型结构变化分开。",
+    "report_en": "Training on streamed data often involves accumulating gradients from several small batches before updating the model. Hugging Face fixed a problem in Transformers 5.27.1 that could carry gradients from one epoch into the next when Trainer used an iterable dataset together with gradient accumulation.\n\nTeams using both settings can run a short comparison before deciding whether to repeat a full experiment. Keep the data order and random seed fixed, then record parameter updates near the end of one epoch and at the start of the next. Comparing those updates across versions helps isolate the effect of the training software from changes to the model architecture.",
+    "logo": "huggingface.svg",
+    "added": "2026-12-16"
+  },
+  {
     "id": "lerobot-trackio-local-runs",
     "cat": "oss",
     "date": "2026-12-10",
@@ -1179,6 +1255,36 @@ window.NT_HUB_ITEMS = [
     img: "google-datacenter-water-usage-redaction.jpg" },
 
   /* ---------------- 论文与模型（hf） ---------------- */
+  {
+    "id": "track-action-model",
+    "cat": "hf",
+    "date": "2026-12-14",
+    "source": "arXiv",
+    "title": "只看一帧彩色深度图，机械臂如何规划连续动作？",
+    "title_en": "Planning a manipulation sequence from one RGB-D observation",
+    "summary": "TAM 从彩色图像、深度和指令预测三维运动，作者还用 10 次示范测试新任务适应能力。",
+    "summary_en": "TAM predicts motion from color, depth and an instruction. The authors also tested adaptation with ten demonstrations.",
+    "url": "https://arxiv.org/abs/2612.22942",
+    "report": "倒水时，杯子要沿怎样的轨迹移动，夹爪又该何时松开？Track Action Model 把预训练的三维点跟踪器用作机器人策略。给它一帧带深度的彩色图像和一句指令，模型先预测场景里各个点的运动，再从任务相关位置读出机械臂姿态和夹爪指令序列。\n\n作者报告，只用合成数据训练的模型能直接执行部分真实任务，包括遇到遮挡和干扰物的场景。团队还用十次示范测试了新任务适应能力。复现时值得把直接迁移与补充示范后的结果分开记录。",
+    "report_en": "When pouring water, what path should the cup follow and when should the gripper release it? Track Action Model turns a pretrained 3D point tracker into a robot policy. Given one color image with depth and a language instruction, the model predicts how points in the scene will move. It then reads motion features at relevant locations to produce a sequence of poses and gripper commands.\n\nThe authors report that training on synthetic data alone supported direct transfer to real tasks involving occlusion, distractions and pouring. They also studied adaptation to new tasks with ten demonstrations. A replication should report direct transfer separately from performance after additional demonstrations.",
+    "logo": "arxiv.svg",
+    "added": "2026-12-16"
+  },
+  {
+    "id": "archeone-spatial-grounding",
+    "cat": "hf",
+    "date": "2026-12-11",
+    "source": "arXiv",
+    "title": "一句话指定物体，模型直接标出三维位置",
+    "title_en": "Locating an object in 3D from a text instruction",
+    "summary": "ArcheOne-3D 的训练数据包含 469 万个三维框和 850 万组指令问答。",
+    "summary_en": "The dataset includes 4.69 million 3D boxes and 8.5 million instruction and response pairs.",
+    "url": "https://arxiv.org/abs/2612.19038",
+    "report": "告诉机器人“找出桌上靠窗的杯子”，它需要从多个杯子里找到目标，还要判断目标离自己多远。ArcheOne-3D 接收图像和自然语言指令，直接给出目标的三维包围框，也能利用额外的深度信息。\n\n研究团队整理了 85.8 万张图像及对应深度图，标注了 469 万个三维框，构建了 850 万组指令问答。对准备把模型用在分拣线上的团队，建议分开记录两类失败：选错了物体，或选对了物体却估错了空间位置。后者还要结合夹爪允许的定位误差来判断。",
+    "report_en": "Ask a robot to find the cup nearest the window and it must select one cup among several and estimate its position in space. ArcheOne-3D takes an image and a natural-language instruction and returns structured three-dimensional bounding boxes. It can also use depth information when available.\n\nThe researchers assembled 858,000 images with depth maps, 4.69 million 3D boxes and 8.5 million instruction and response pairs. Teams evaluating the model for a sorting line could track two errors separately. The system might select the wrong object, or it might choose the right one but misjudge its location. The second error matters in relation to the positioning tolerance of the gripper.",
+    "logo": "arxiv.svg",
+    "added": "2026-12-16"
+  },
   {
     "id": "openphysics-bench-reference-results",
     "cat": "hf",
@@ -1631,6 +1737,25 @@ window.NT_HUB_ITEMS = [
 
   /* ---------------- 硕博留学 ---------------- */
   {
+    "id": "manchester-arm-kernel-phd",
+    "cat": "study",
+    "date": "2026-12-15",
+    "source": "曼彻斯特大学",
+    "title": "曼彻斯特大学与 Arm 联合博士：验证 AI 算子迁移",
+    "title_en": "Manchester and Arm PhD on verifying AI kernel migration",
+    "summary": "四年资助，仅限符合英国本土学费资格者，2027 年 1 月 30 日截止，可能提前关闭。",
+    "summary_en": "Four years of funding for Home fee candidates only. Applications may close before January 30, 2027.",
+    "url": "https://www.jobs.ac.uk/job/DTZ041/phd-studentship-epsrc-idla-proof-carrying-ai-kernels-verified-agentic-migration-of-arm-neon-code-to-sve2-and-sme",
+    "report": "曼彻斯特大学与 Arm 合作的工业博士项目计划于 2027 年 10 月入学。研究要让智能体把 Neon 算子改写为 SVE2 和 SME 版本，并验证计算结果一致。难点之一是同一段程序要适应 128 至 2048 位范围内不同的合法向量长度。\n\n四年资助仅面向符合英国本土学费资格的申请者，覆盖学费，2026–27 学年免税津贴标准为每年 21,805 英镑。要求相关理工科二等一荣誉学士、硕士或同等学历，具备 C 或 C++ 经验。申请截止日为 2027 年 1 月 30 日，可能提前关闭。",
+    "report_en": "The University of Manchester and Arm plan an industrial PhD starting in October 2027. The project will develop an agent that rewrites Neon kernels for SVE2 and SME and verifies that they produce equivalent results. One challenge is covering legal vector lengths ranging from 128 to 2,048 bits with the same program.\n\nThe four-year studentship is restricted to applicants eligible for UK Home fees. It covers tuition and a tax-free stipend, set at £21,805 for the 2026–27 academic year. Candidates need a relevant science or engineering degree at upper second-class honours level, a master’s or equivalent, and C or C++ experience. Applications may close before January 30, 2027.",
+    "logo": "manchester.png",
+    "source_en": "University of Manchester",
+    "deadline": "2027-01-30",
+    "when": "英国曼彻斯特 · 2027 年 10 月入学",
+    "when_en": "Manchester, UK · October 2027 start",
+    "added": "2026-12-16"
+  },
+  {
     "id": "birmingham-jet-noise-phd",
     "cat": "study",
     "date": "2026-12-11",
@@ -1823,8 +1948,26 @@ window.NT_HUB_ITEMS = [
 
   /* ---------------- 会议与竞赛 ---------------- */
   {
+    "id": "changsha-robocup-common-platform",
+    "top": 2,
+    "cat": "contest",
+    "date": "2026-12-15",
+    "source": "Zoomlion",
+    "title": "长沙机器人邀请赛，12 支队伍用同款人形机器人",
+    "title_en": "Twelve teams share one humanoid platform at RoboCup Changsha",
+    "summary": "12 月 17 至 20 日在湖南大学举行，项目包括自主足球、单项技能、工业和家庭应用。",
+    "summary_en": "Hunan University hosts four events on December 17–20, from autonomous soccer to household tasks.",
+    "url": "https://www.prnewswire.com/news-releases/zoomlions-z01-humanoid-robots-and-robotops-platform-to-power-robocup-asia-pacific-changsha-invitational-2026-302968025.html",
+    "report": "12 月 17 日至 20 日，来自五个国家的 12 支队伍将在湖南大学参加 RoboCup 亚太长沙邀请赛。中联重科提供定制版 Z01 人形机器人和 RobotOps 操作系统。各队拿到设备后有 11 天时间配置、测试和训练。\n\n四类比赛涵盖全自主足球、足球单项技能、工业应用和家庭应用。大家使用同一套软硬件平台，观众可以更直接地比较不同控制策略。看足球赛时，除了盯着进球数，还可以观察球被挡住后，机器人多久能重新找到球、调整站位并继续配合。",
+    "report_en": "Twelve teams from five countries will compete in the RoboCup Asia-Pacific Changsha Invitational at Hunan University on December 17–20. Zoomlion is providing customized Z01 humanoids and its RobotOps operating system. Teams have an 11-day period to configure the machines, test their setups and train for competition.\n\nThe four categories cover autonomous soccer, individual soccer skills, industrial applications and household tasks. A shared hardware and software platform gives spectators a closer comparison of control strategies. During a match, one useful measure beyond the score is how long it takes a robot to recover after the ball disappears behind another player, adjust its position and coordinate with a teammate again.",
+    "deadline": "2026-12-20",
+    "when": "12 月 17–20 日 · 长沙湖南大学",
+    "when_en": "Dec 17–20 · Hunan University, Changsha",
+    "added": "2026-12-16",
+    "img": "changsha-robocup-common-platform.jpg"
+  },
+  {
     "id": "ces-foundry-edge-computing",
-    "top": 3,
     "cat": "contest",
     "date": "2026-12-14",
     "source": "CTA",
@@ -2195,6 +2338,50 @@ window.NT_HUB_ITEMS = [
     logo: "ctf-for-science.svg" },
 
   /* ---------------- 实习与工作（jobs） ---------------- */
+  {
+    "id": "physicsx-large-physics-models",
+    "cat": "jobs",
+    "date": "2026-12-15",
+    "source": "PhysicsX",
+    "title": "PhysicsX 伦敦招聘大规模物理模型研究员",
+    "title_en": "PhysicsX seeks a large physics model researcher in London",
+    "summary": "要求相关硕博学历，毕业后至少 1 年商业环境下的非研究类行业经验。",
+    "summary_en": "Applicants need a relevant graduate degree and at least one year in a commercial, non-research role after graduation.",
+    "url": "https://job-boards.eu.greenhouse.io/physicsx/jobs/5079748101",
+    "report": "为工业企业开发物理 AI 的 PhysicsX 在伦敦招聘研究科学家。工作从梳理客户的工程问题开始，整理几何、时空和仿真数据，训练能够预测物理系统行为的大模型。研究员需要评估模型对新问题的泛化能力，并和仿真工程师一起把预测接入现有流程。\n\n岗位要求工程、物理、应用数学、计算机或机器学习等方向的硕士或博士学位，毕业后至少一年商业环境下的非研究类行业经验，熟悉 Python、深度学习和高维数据处理。部分工作需要到客户现场。\n\n做过流体仿真的申请人，可以用一个跨几何形状的测试说明模型在哪些工况下仍然准确，哪些情形需要回到数值求解。招聘页没有列出具体薪资。",
+    "report_en": "Industrial AI company PhysicsX is hiring a research scientist in London. The work starts with translating a customer’s engineering problem into a modeling task. Researchers prepare geometric, time-dependent and simulation data, train large models to predict physical behavior, evaluate generalization and integrate predictions into existing simulation workflows.\n\nCandidates need a relevant master’s or PhD in engineering, physics, applied mathematics, computer science, machine learning or a related field. The posting requires at least one year of commercial, non-research industry experience after graduation, along with Python, deep learning and high-dimensional data experience. Some work takes place at customer sites.\n\nA fluids specialist could present a test across unfamiliar geometries, showing where predictions remain accurate and when to return to a numerical solver. The advertisement gives no salary figure.",
+    "logo": "physicsx.png",
+    "added": "2026-12-16"
+  },
+  {
+    "id": "tenstorrent-chiplet-link-rtl",
+    "cat": "jobs",
+    "date": "2026-12-15",
+    "source": "Tenstorrent",
+    "title": "Tenstorrent 招聘芯粒互连 RTL 工程师",
+    "title_en": "Tenstorrent seeks an RTL engineer for chiplet links",
+    "summary": "美国境内远程岗位，负责 AI 芯片和 CPU 的芯粒间链路，涉及 UCIe 等接口。",
+    "summary_en": "A US-based remote role designing die-to-die links for AI chips and CPUs, including UCIe interfaces.",
+    "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5324902007",
+    "report": "Tenstorrent 为下一代 AI 芯片和 CPU 招聘芯粒互连工程师。页面标注加州圣克拉拉，正文说明可在美国境内远程工作。工程师要把协议适配器到物理层之间的链路设计落实为 RTL，处理流量控制、数据重传和链路状态切换，并跟进芯片回片后的调试。\n\n岗位看重高速链路设计经验，熟悉 UCIe 或 BoW 更佳，做过 PCIe、CXL 或以太网链路层也适合。要求能用 SystemVerilog 或 Verilog 开发，熟悉仿真、形式验证、时序收敛和低功耗设计。招聘页没有限定统一学历或年限。\n\n公司给出的 10 万至 50 万美元是全体工程师基本与浮动薪酬的合计范围。该岗位按面试定级，另有美国出口管制技术访问资格要求。",
+    "report_en": "Tenstorrent is hiring for the links between dies in its next generation of AI chips and CPUs. The posting lists Santa Clara and specifies remote work within the United States. The engineer will implement RTL between the protocol adapter and physical interface, covering flow control, replay and link state changes through silicon bring-up.\n\nThe team values high-speed link design, particularly UCIe or BoW. PCIe, CXL and Ethernet experience also counts. Candidates should know SystemVerilog or Verilog, simulation, formal verification, timing closure and low-power design. No fixed degree or experience threshold is listed.\n\nThe company quotes $100,000 to $500,000 across all engineers, including base and variable compensation. Level depends on the interview, and the offer requires eligibility to access US export-controlled technology.",
+    "added": "2026-12-16"
+  },
+  {
+    "id": "figure-robot-rf-integration",
+    "cat": "jobs",
+    "date": "2026-12-14",
+    "source": "Figure",
+    "title": "Figure 招聘人形机器人射频系统集成工程师",
+    "title_en": "Figure is hiring an RF integration engineer for humanoids",
+    "summary": "圣何塞全职，年基本工资 15 万至 25 万美元，需验证不同关节姿态下的无线性能。",
+    "summary_en": "This San Jose role pays $150,000 to $250,000 in annual base salary and tests radio performance as robots move.",
+    "url": "https://job-boards.greenhouse.io/figureai/jobs/4736405006",
+    "report": "人形机器人公司 Figure 在加州圣何塞招聘全职射频系统集成工程师。工作从样机延伸到量产，要选择天线位置、调试无线系统，测量机器人改变关节姿态时的吞吐量、延迟和接收灵敏度，还要验证无线充电与多种通信系统同时运行时的干扰。\n\n岗位要求电气、射频工程本科学历或同等经验。招聘页列出 4 至 8 年或更长的相关经验，要求熟悉无线局域网、蓝牙和蜂窝通信，能使用矢量网络分析仪、频谱仪，并用 Python 等语言自动化测试。年基本工资为 15 万至 25 万美元。\n\n做过汽车或紧凑型机电产品的工程师，可以用一组姿态变化前后的天线测试结果，说明如何区分结构遮挡和系统内部干扰。",
+    "report_en": "Humanoid robotics company Figure is hiring a full-time RF systems integration engineer in San Jose, California. Work spans antenna placement and radio bring-up through production testing. The engineer will measure throughput, latency and receiver sensitivity as joints move and assess interference when wireless charging and multiple radios operate together.\n\nThe posting asks for a bachelor’s in electrical or RF engineering or equivalent experience. It lists four to eight or more years in related work. Candidates should know Wi-Fi, Bluetooth and cellular integration, vector network analyzers, spectrum analyzers and scripting for automated tests. Annual base pay is $150,000 to $250,000.\n\nEngineers from automotive or compact electromechanical products could use measurements at several orientations to show how they distinguished physical obstruction from interference inside a system.",
+    "logo": "figure.png",
+    "added": "2026-12-16"
+  },
   {
     "id": "1x-charger-thermal-design",
     "cat": "jobs",
