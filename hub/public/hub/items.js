@@ -13,8 +13,83 @@
 window.NT_HUB_ITEMS = [
   /* ---------------- 物理 AI 与先进计算（ai / compute） ---------------- */
   {
+    "id": "server-heat-gas-expansion",
+    "cat": "compute",
+    "date": "2026-12-16",
+    "source": "GRC / Anax Power",
+    "title": "服务器余热能给天然气调压站供热吗？",
+    "title_en": "Reusing server heat at gas pressure stations",
+    "summary": "两家公司计划在北美部署至少 3 座单体 2 兆瓦的浸没式液冷数据中心。",
+    "summary_en": "The partners plan at least three 2 MW immersion-cooled data centers in North America.",
+    "url": "https://www.prnewswire.com/news-releases/anax-power-and-grc-pair-turboexpander-power-with-immersion-cooling-to-deploy-clean-sovereign-ai-data-centers-on-natural-gas-pipelines-302968801.html",
+    "report": "天然气经过膨胀机降压时，温度也会下降，管线通常要额外供热。Anax Power 和 GRC 计划把 AI 服务器布置在调压站旁。膨胀机利用压差发电，服务器用单相浸没式液冷收集余热，再通过换热器把热量传给天然气。\n\n双方计划在 2027 至 2028 年间，在美国和加拿大部署至少三座模块化数据中心，每座 2 兆瓦。评估这套方案时，可以先把逐小时的服务器负载和管线需热量叠在一起。两边的峰值如果错开，就得考虑余热排往哪里，或由谁补足热量。",
+    "report_en": "Gas cools as it expands through a turbine at a pipeline pressure station. Operators often supply extra heat to offset that drop. Anax Power and GRC plan to put AI servers beside these stations. The turbine generates electricity from the pressure drop, while a single-phase immersion system collects server heat and passes it to the gas through a heat exchanger.\n\nThe partners plan at least three modular data centers rated at 2 MW each in the US and Canada during 2027 and 2028. A useful first check would compare hourly server loads with pipeline heat demand. If the peaks occur at different times, operators need somewhere to reject excess heat and a way to cover shortfalls.",
+    "added": "2026-12-17"
+  },
+  {
+    "id": "edge-ssd-thermal-tradeoffs",
+    "cat": "compute",
+    "date": "2026-12-16",
+    "source": "Apacer",
+    "title": "SSD 降温 27%，测的是哪里？",
+    "title_en": "Where did Apacer measure a 27% SSD temperature drop?",
+    "summary": "厂商在 NAND 闪存处测温，三种方案分别面向持续高负载、振动和狭小空间。",
+    "summary_en": "Apacer measured NAND flash temperatures in tests of three designs for load, vibration and space constraints.",
+    "url": "https://www.prnewswire.com/news-releases/apacer-introduces-three-ssd-thermal-solutions-for-edge-ai-with-coreglacier-2-reducing-ssd-temperature-by-up-to-27-302966626.html",
+    "report": "宇瞻发布三种面向边缘计算设备的 SSD 散热方案。CoreGlacier 2 为主控和闪存分别配置交错翅片，Fin Clips 用六点锁紧固定散热器，Thermal-Ink 则把含陶瓷颗粒的涂层铺在电路板上，适合高度受限的机箱。\n\n厂商内部测试给出的最高降温幅度依次为 27%、20% 和 15%，测点都在 NAND 闪存。选型时还需要看主控温度以及持续写入时的降速时刻。若没有相同环境温度、风速和负载下的曲线，很难据此判断哪种方案能让整盘稳定运行更久。",
+    "report_en": "Apacer introduced three ways to cool SSDs in edge devices. CoreGlacier 2 uses separate staggered fins for the controller and flash. Fin Clips holds a heatsink in place at six points. Thermal-Ink spreads heat through a coating containing ceramic particles on the circuit board, an option for enclosures with little vertical clearance.\n\nApacer reports maximum temperature reductions of 27%, 20% and 15% respectively in internal tests. All three measurements came from the NAND flash. Engineers selecting a drive should also examine controller temperature and the onset of throttling during sustained writes. Curves collected at the same ambient temperature, airflow and workload would make it easier to compare how long each drive sustains throughput.",
+    "added": "2026-12-17"
+  },
+  {
+    "id": "frontier-molten-salt-structure",
+    "top": 2,
+    "cat": "compute",
+    "date": "2026-12-16",
+    "source": "Oak Ridge National Laboratory",
+    "title": "熔盐里是短链，还是一张三维网？",
+    "title_en": "Short chains or a 3D network in molten salt?",
+    "summary": "Frontier 超算结合拉曼光谱，发现熔融四氯化钍中的钍原子周围多有 7 个氯原子。",
+    "summary_en": "Simulations and Raman spectra point to seven chlorine neighbors around most thorium atoms in molten thorium tetrachloride.",
+    "url": "https://www.olcf.ornl.gov/2026/12/16/simulations-reveal-molten-salt-structure-for-advanced-nuclear-reactors/",
+    "report": "同一份拉曼光谱，可能对应怎样的微观结构？过去研究人员把熔融四氯化钍描绘成一段段短链，每个钍原子周围有六个氯原子。橡树岭国家实验室团队利用 Frontier 超算模拟原子运动，再计算这些结构应当呈现的光谱。\n\n结合第一性原理计算、机器学习和光谱实验，团队发现更符合观测的是相互连通的三维网络，其中以七配位结构为主。做材料仿真时，这个案例提供了一种检验模型的办法：先用模拟结构预测仪器能测到的信号，再回到实验中比较。",
+    "report_en": "What microscopic arrangement could explain a measured Raman spectrum? Earlier interpretations described molten thorium tetrachloride as short chains with six chlorine atoms around each thorium atom. A team at Oak Ridge National Laboratory used Frontier to simulate atomic motion and calculate the spectra that the resulting structures would produce.\n\nCombining first-principles calculations, machine learning and spectroscopy, the team found better agreement with a connected three-dimensional network dominated by sevenfold coordination. The study offers a practical way to evaluate a materials model. Starting from the simulated atomic arrangement, predict a signal an instrument could measure, then compare that prediction with the experiment before relying on the proposed structure.",
+    "added": "2026-12-17",
+    "img": "frontier-molten-salt-structure.jpg"
+  },
+  {
+    "id": "genopsys-optical-switching",
+    "top": 4,
+    "cat": "compute",
+    "date": "2026-12-16",
+    "source": "GeNopsys",
+    "title": "800G 光交换如何适应 AI 集群负载？",
+    "title_en": "800G optical switching for AI clusters",
+    "summary": "GeNopsys 宣布交付首套 800G 动态光交换系统，面向数据中心内部和跨中心互连。",
+    "summary_en": "GeNopsys reports its first commercial delivery of an 800G optical switching system for links within and between data centers.",
+    "url": "https://www.prnewswire.com/news-releases/genopsys-technologies-announces-commercial-delivery-of-the-worlds-first-800g-dynamic-optical-switching-system-for-ai-networking-302969131.html",
+    "report": "训练任务切换时，频繁交换数据的服务器组合也会改变。GeNopsys 宣布交付首套 800G 光虚电路交换系统。公司此前已销售多套 400G 系统，新设备面向数据中心内部和跨中心的 AI 网络。\n\n这套方案可以根据通信需求重排光连接，让数据在网络中尽量保持光信号形式，减少光电转换。评估节能效果时，适合用同一组训练任务，对照每轮通信耗时、重排连接所需的时间和整网电耗。单看端口速率，还无法判断一次训练能省下多少电。",
+    "report_en": "The servers exchanging the most data can change when a cluster switches training jobs. GeNopsys has announced its first commercial delivery of an 800G optical virtual circuit switching system. The company previously sold several 400G systems. The new equipment targets AI networks both within and between data centers.\n\nThe design rearranges optical connections as demand changes and keeps traffic in optical form across the network to reduce conversions between light and electrical signals. A useful energy comparison would replay the same training jobs and measure communication time per iteration, time spent rearranging connections and total network energy. Port speed alone cannot tell an operator how much electricity a training run will save.",
+    "added": "2026-12-17",
+    "img": "genopsys-optical-switching.jpg"
+  },
+  {
+    "id": "robot-lab-particle-size",
+    "top": 3,
+    "cat": "ai",
+    "date": "2026-12-16",
+    "source": "a.s.ist",
+    "title": "给出目标粒径，机器人能自己做实验吗？",
+    "title_en": "A robot lab starts with a target particle size",
+    "summary": "日本团队把数学优化、AI 智能体和三维机器人仿真接入同一套材料实验系统。",
+    "summary_en": "A Japanese team combines mathematical optimization, AI agents and 3D robot simulation in a materials lab.",
+    "url": "https://www.prnewswire.com/news-releases/asist-builds-an-autonomous-system-for-nanoparticle-development-302967923.html",
+    "report": "制备纳米颗粒时，研究人员往往关心整批颗粒的大小分布。日本公司 a.s.ist 公布的自动化系统从目标粒径分布出发，把条件筛选、合成、测量与数据分析串联起来。系统结合数学优化、AI 智能体和三维机器人仿真。\n\n团队在内部测试中使用扫描电子显微镜和能量色散 X 射线光谱检查材料。要判断它能否减少试验次数，下一步值得看两组数据：达到目标分布平均要做多少轮，以及换一批原料后还能否重复得到相近的结果。",
+    "report_en": "Researchers making nanoparticles often care about how sizes vary across an entire batch. Japanese company a.s.ist has described a system that starts with a target size distribution and connects the search for experimental conditions with synthesis, measurement and analysis. It combines mathematical optimization, AI agents and a 3D robot simulation environment.\n\nThe team used scanning electron microscopy and energy-dispersive X-ray spectroscopy to examine materials in internal tests. Two further measurements would help a lab judge whether the system could reduce experimental work. How many trials does it take on average to reach a chosen distribution, and how reproducible is the outcome when the starting material comes from a different batch?",
+    "added": "2026-12-17",
+    "img": "robot-lab-particle-size.jpg"
+  },
+  {
     "id": "quettaflow-immersion-workstations",
-    "top": 1,
     "cat": "compute",
     "date": "2026-12-15",
     "source": "QuettaFlow",
@@ -30,7 +105,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "frontier-plasma-heat-loss",
-    "top": 3,
     "cat": "compute",
     "date": "2026-12-15",
     "source": "Oak Ridge National Laboratory",
@@ -46,7 +120,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "asu-virtual-fab-course",
-    "top": 4,
     "cat": "compute",
     "date": "2026-12-15",
     "source": "Lam Research",
@@ -78,6 +151,7 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "allex-mobile-reach",
+    "top": 5,
     "cat": "ai",
     "date": "2026-12-14",
     "source": "WIRobotics",
@@ -197,7 +271,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "impedance-mimic-ground-forces",
-    "top": 5,
     "cat": "ai",
     "date": "2026-12-11",
     "source": "Harvard Kempner Institute",
@@ -909,6 +982,23 @@ window.NT_HUB_ITEMS = [
 
   /* ---------------- 开源工具（oss） ---------------- */
   {
+    "id": "mujoco-tendon-friction",
+    "top": 1,
+    "cat": "oss",
+    "date": "2026-12-16",
+    "source": "Google DeepMind",
+    "title": "MuJoCo 让绳索转弯处也能传递摩擦力",
+    "title_en": "MuJoCo models friction at tendon bends",
+    "summary": "4.2.0 版新增绕绳摩擦，能模拟绳索绕过导向件后两端张力不同的情况。",
+    "summary_en": "Version 4.2.0 adds capstan friction so a tendon can carry different tensions on opposite sides of a bend.",
+    "url": "https://github.com/google-deepmind/mujoco/releases/tag/4.2.0",
+    "report": "一根绳索绕过圆柱，较小的拉力就可能稳住另一端更重的负载。MuJoCo 4.2.0 把这种绕绳摩擦加入空间肌腱模型。开发者可以在绳路中间的导向点或绕行表面设置摩擦，并指定以哪一段的张力为参考。\n\n对绳驱灵巧手来说，同一个电机拉力经过不同的走线路径，传到指端的力可能不同。验证模型时，可以固定驱动端的拉力，逐次改变绕行角度，比较仿真和实测的末端张力，再检查保持姿势时是否出现缓慢滑动。",
+    "report_en": "A cord wrapped around a cylinder can hold a load heavier than the pull at the other end. MuJoCo 4.2.0 brings this capstan effect to spatial tendons. Developers can specify friction at intermediate guide points or wrapping surfaces and choose which segment supplies the reference tension.\n\nIn a tendon-driven robotic hand, a change in routing can alter how much of the motor force reaches a fingertip. One way to evaluate the model is to hold the drive force constant, change the wrap angle in steps and compare simulated output tension with measured values. A separate holding test can reveal whether the simulated tendon slowly slips under a steady load.",
+    "logo": "github.png",
+    "added": "2026-12-17",
+    "img": "mujoco-tendon-friction.jpg"
+  },
+  {
     "id": "transformers-iterable-gradient-fix",
     "cat": "oss",
     "date": "2026-12-11",
@@ -1255,6 +1345,21 @@ window.NT_HUB_ITEMS = [
     img: "google-datacenter-water-usage-redaction.jpg" },
 
   /* ---------------- 论文与模型（hf） ---------------- */
+  {
+    "id": "touchcompass-contact-feedback",
+    "cat": "hf",
+    "date": "2026-12-08",
+    "source": "arXiv",
+    "title": "机械手碰到物体后，怎样及时调整动作？",
+    "title_en": "How touch guides the next robot movement",
+    "summary": "TouchAtlas 收录 32,081 条轨迹，覆盖 105 项任务和 26 类接触行为。",
+    "summary_en": "TouchAtlas contains 32,081 trajectories across 105 tasks and 26 types of contact.",
+    "url": "https://arxiv.org/abs/2612.13532",
+    "report": "夹爪刚碰到物体时，如果还要等下一轮完整规划，可能已经把物体推偏。TouchCompass 把触觉反馈分成三个时间尺度：快速模块修正当前动作，中间模块整理接触和修正记录，较慢的模型预测后续画面、触觉和动作。\n\n团队还整理了 32,081 条多模态轨迹，保留失败和恢复过程。真实机器人实验中，模型平均任务得分为 73.75，使用这批数据额外预训练后升至 79.75。这里采用任务评分，不能直接换算成抓取成功率。",
+    "report_en": "A gripper can push an object out of position if it waits for a complete new plan after contact. TouchCompass processes tactile feedback at three speeds. A fast module corrects the current action. An intermediate module summarizes touch and corrections to guide the next action sequence. A slower model predicts future images, touch and actions together.\n\nThe team also collected 32,081 multimodal trajectories, including failures and recoveries. In real robot experiments, the model achieved an average task score of 73.75. Additional pretraining on this dataset raised the score to 79.75. These values are scores under the authors’ evaluation procedure. A grasp success percentage would require counting successful attempts separately.",
+    "logo": "arxiv.svg",
+    "added": "2026-12-17"
+  },
   {
     "id": "track-action-model",
     "cat": "hf",
@@ -1737,6 +1842,24 @@ window.NT_HUB_ITEMS = [
 
   /* ---------------- 硕博留学 ---------------- */
   {
+    "id": "durham-brine-flow-postdoc",
+    "cat": "study",
+    "date": "2026-12-16",
+    "source": "杜伦大学",
+    "title": "杜伦大学博士后：模拟地下卤水如何流动",
+    "title_en": "Durham postdoc in subsurface flow modeling",
+    "summary": "年薪 39,560 至 41,885 英镑，2027 年 1 月 11 日截止，研究涉及地热储层和锂资源。",
+    "summary_en": "The role pays £39,560 to £41,885 a year. Apply by January 11, 2027 to work on geothermal reservoirs and lithium resources.",
+    "url": "https://www.jobs.ac.uk/job/DTZ444/post-doctoral-research-associate",
+    "report": "英国杜伦大学地球科学系招聘全职博士后，研究地下卤水在花岗岩裂隙中的流动。研究人员将整合岩石物性、现场观察和实验数据，建立多物理场流动模型，开发锂资源量估算工具，并探索模型在深层地热储层中的应用。\n\n岗位年薪 39,560 至 41,885 英镑，2027 年 1 月 11 日截止。岗位从 2 月 1 日起可入职，合同长度随薪级而定，项目最晚于当年 12 月 31 日结束。适合做过裂隙流、地下水数值模拟或实验数据校准的研究者。",
+    "report_en": "Durham University’s Department of Earth Sciences is recruiting a full-time postdoctoral researcher to model how brine flows through fractures in granite. The researcher will combine rock properties, observations and experiments in a multiphysics flow model, develop tools to estimate lithium resources and explore applications in deep geothermal reservoirs.\n\nThe salary is £39,560 to £41,885 per year. Applications close on January 11, 2027. The position is available from February 1. Contract length depends on the salary point, and the project must end by December 31 that year. Researchers with experience in fracture flow, groundwater simulation or calibration against experimental data could draw on those skills in their application.",
+    "source_en": "Durham University",
+    "when": "英国杜伦 · 固定期限",
+    "when_en": "Durham, UK · Fixed term",
+    "deadline": "2027-01-11",
+    "added": "2026-12-17"
+  },
+  {
     "id": "manchester-arm-kernel-phd",
     "cat": "study",
     "date": "2026-12-15",
@@ -1948,8 +2071,25 @@ window.NT_HUB_ITEMS = [
 
   /* ---------------- 会议与竞赛 ---------------- */
   {
+    "id": "ccf-agent-decisions",
+    "cat": "contest",
+    "date": "2026-12-09",
+    "source": "中国计算机学会",
+    "title": "CCF 线上论坛：智能体的决策如何复核？",
+    "title_en": "How to review an AI agent’s decisions",
+    "summary": "12 月 19 日晚线上举行，12 月 18 日 15:00 前报名。会员免费，非会员 99 元。",
+    "summary_en": "Online December 19. Register by 3 pm Beijing time on December 18. Free for CCF members, RMB 99 for others.",
+    "url": "https://www.ccf.org.cn/Activities/Training/TF/TF/2026-12-09/956247.shtml",
+    "report": "中国计算机学会第 191 期技术前线定于 12 月 19 日 19:00 至 21:00 在线举行。嘉宾将结合游戏研发、内容电商等场景，讨论业务指标怎样定义、智能体如何解释决策，以及分析结果怎样进入实际工作流程。\n\n做工程智能体的团队也可以带一个问题去听：同一批仿真结果交给不同版本的智能体，若推荐的方案变了，能否还原当时所用的数据、筛选条件和决策过程？活动通过腾讯会议和视频号进行，12 月 18 日 15:00 前报名。会员免费，非会员 99 元。",
+    "report_en": "The China Computer Federation will host its 191st Technology Frontiers session online from 7 to 9 pm Beijing time on December 19. Speakers will use examples from game development and online commerce to examine how teams define metrics, explain agent decisions and put analysis to work.\n\nEngineering teams might bring a question of their own. If two versions of an agent recommend different designs from the same simulations, can the team reconstruct the data, filters and reasoning behind each choice? The session runs on Tencent Meeting and WeChat Channels. Register by 3 pm Beijing time on December 18. Admission is free for CCF members and costs RMB 99 for others.",
+    "source_en": "China Computer Federation",
+    "when": "12 月 19 日 19:00 · 线上",
+    "when_en": "Dec 19, 7 pm Beijing time · Online",
+    "deadline": "2026-12-18",
+    "added": "2026-12-17"
+  },
+  {
     "id": "changsha-robocup-common-platform",
-    "top": 2,
     "cat": "contest",
     "date": "2026-12-15",
     "source": "Zoomlion",
@@ -2338,6 +2478,50 @@ window.NT_HUB_ITEMS = [
     logo: "ctf-for-science.svg" },
 
   /* ---------------- 实习与工作（jobs） ---------------- */
+  {
+    "id": "tenstorrent-board-thermal-mechanics",
+    "cat": "jobs",
+    "date": "2026-12-16",
+    "source": "Tenstorrent",
+    "title": "Tenstorrent 新北市招 AI 硬件结构工程师",
+    "title_en": "Tenstorrent seeks a mechanical engineer in New Taipei",
+    "summary": "混合办公，要求至少 5 年经验，涉及服务器板卡、冷板和热应力验证。",
+    "summary_en": "Hybrid role covering board design, cooling and mechanical validation. Five years of relevant experience required.",
+    "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5326577007",
+    "report": "Tenstorrent 为 AI 硬件团队招聘高级机械工程师，在新北市混合办公。从电路板布局开始，工程师就要与电子、热设计和封装团队一起确定器件位置、安装孔、加强件和冷板的占用范围，随后完成仿真、样机验证和量产导入。\n\n岗位要求机械工程本科、硕士或同等经验，至少五年高性能计算、服务器、通信设备或高密度电力电子相关经历。申请人需要掌握三维 CAD、公差分析和有限元分析，能与电路板团队交换设计数据，并有散热器、冷板或导热界面材料等方面的经验。\n\n简历可以选一个冷板安装案例，说明如何同时满足接触压力、板卡应变和器件温度要求，再附上实测与仿真的对照。公告未列出该岗位的具体薪资。",
+    "report_en": "Tenstorrent is hiring a senior mechanical engineer for a hybrid role in New Taipei City. Starting at board layout, the engineer will work with electrical, thermal and packaging teams to define component positions, mounting holes, stiffeners and cold plate footprints. Responsibilities extend through simulation, prototype validation and production.\n\nThe team asks for a mechanical engineering degree or equivalent experience and five years or more in high-performance computing, servers, telecommunications or dense power electronics. Applicants should be comfortable with 3D CAD, tolerances, finite element analysis, exchanging layouts with board designers and designing cooling hardware or thermal interfaces.\n\nA useful example would show how a cold plate installation met contact pressure, board strain and temperature limits, with test results alongside predictions. The posting gives no specific salary for the position.",
+    "added": "2026-12-17"
+  },
+  {
+    "id": "1x-applied-ai-research",
+    "cat": "jobs",
+    "date": "2026-12-16",
+    "source": "1X",
+    "title": "1X 招聘机器人应用 AI 研究员",
+    "title_en": "1X seeks an applied AI researcher for NEO",
+    "summary": "加州现场全职，年薪 25 万至 30 万美元，另有股权。工作涵盖数据采集、微调和真机验证。",
+    "summary_en": "On site in California, paying $250,000 to $300,000 a year plus equity. Work spans data collection, fine-tuning and hardware trials.",
+    "url": "https://jobs.ashbyhq.com/1x/0ac33259-1b12-447c-95a3-d2d0c6b1a996",
+    "report": "家用人形机器人公司 1X 在加州圣卡洛斯招聘全职应用 AI 研究员，现场办公。研究员要把用户希望 NEO 完成的动作变成可测量的任务，决定采集哪些真机数据、哪些可以合成，再微调已有模型，在实机上验证新技能是否影响原有能力。\n\n申请人需有机器人、计算机、电气或机械等相关学位，或同等行业经验。团队要求熟悉 Python 和 PyTorch 等框架，有数据清洗、标注、验证和硬件测试经历。研究生项目和实习中的模型微调成果也可作为经验。年薪为 25 万至 30 万美元，另有股权。\n\n准备项目案例时，可以展示一次真实失败，说明如何区分数据不足与模型问题，以及补充数据后哪些任务有了改善。",
+    "report_en": "Home robotics company 1X is hiring a full-time applied AI researcher on site in San Carlos, California. The researcher will turn requests for NEO into measurable tasks, choose between recorded and synthetic data, fine-tune existing models and test whether new skills affect previous capabilities on the robot.\n\nCandidates need a relevant degree in robotics, computing, electrical or mechanical engineering, or equivalent industry experience. The team expects Python, a framework such as PyTorch, experience cleaning and validating labeled datasets and tests on hardware. Fine-tuning projects from graduate studies or internships count. Annual pay is $250,000 to $300,000 plus equity.\n\nA useful example would trace one real failure, explain how the team distinguished missing data from a modeling issue and show which tasks improved after new data arrived.",
+    "logo": "1x.png",
+    "added": "2026-12-17"
+  },
+  {
+    "id": "figure-embedded-summer-intern",
+    "cat": "jobs",
+    "date": "2026-12-16",
+    "source": "Figure",
+    "title": "Figure 暑期实习：给人形机器人更新固件",
+    "title_en": "Figure summer internship in robot firmware",
+    "summary": "2027 年夏季在圣何塞实习，至少 10 周，基础时薪 40 至 45 美元。",
+    "summary_en": "The San Jose internship runs at least ten weeks in summer 2027, with base pay of $40 to $45 per hour.",
+    "url": "https://job-boards.greenhouse.io/figureai/jobs/4736969006",
+    "report": "人形机器人公司 Figure 的平台团队在美国加州圣何塞招收 2027 年暑期嵌入式软件实习生。工作围绕机器人远程更新展开，涉及软件包下发、固件升级和底层 Linux 支持。实习生会在真实机器人上联调软硬件，测量修改对更新可靠性的影响。\n\n岗位面向计算机科学、计算机工程、电气工程等专业的高年级学生或近期毕业生。页面同时列有一年内毕业的条件，申请时请核对毕业时间。实习至少十周，基础时薪 40 至 45 美元。\n\n申请人应熟悉 Linux 与网络基础，能熟练使用 C、C++、Rust 或 Python。做过嵌入式系统构建、引导程序或开发板调试的同学，可以用一个完整的设备升级项目展示经验。",
+    "report_en": "Figure’s platform team is recruiting an embedded software intern for summer 2027 in San Jose, California. The humanoid robotics company needs help delivering software and firmware updates across its fleet. The intern will work with embedded Linux, integrate updates on physical robots and measure the effect of changes on reliability.\n\nThe posting mentions rising seniors or recent graduates in computer science, computer engineering, electrical engineering or related fields. It also specifies graduation within one year, so applicants should check their dates. The minimum commitment is ten weeks, with base pay of $40 to $45 per hour.\n\nCandidates should know Linux and networking and be proficient in C, C++, Rust or Python. A complete device update project could demonstrate experience with embedded builds, bootloaders or board bring-up.",
+    "logo": "figure.png",
+    "added": "2026-12-17"
+  },
   {
     "id": "physicsx-large-physics-models",
     "cat": "jobs",
