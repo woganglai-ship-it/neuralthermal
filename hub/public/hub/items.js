@@ -13,6 +13,82 @@
 window.NT_HUB_ITEMS = [
   /* ---------------- 物理 AI 与先进计算（ai / compute） ---------------- */
   {
+    "id": "romomo-joint-duty",
+    "top": 2,
+    "cat": "ai",
+    "date": "2026-12-17",
+    "source": "RomoDynamics",
+    "title": "机器人能空翻两周，关节能撑多久？",
+    "title_en": "What a double flip tells us about torque",
+    "summary": "RMM 关节模组峰值扭矩覆盖 30 至 160 N·m，连续出力还要看温升。",
+    "summary_en": "RMM joints peak at 30 to 160 N·m. Sustained output depends on heat removal.",
+    "url": "https://www.prnewswire.com/news-releases/inside-the-muscles-behind-a-720-humanoid-corkscrew-romodynamics-launches-romomo-high-performance-planetary-actuators-302970901.html",
+    "report": "RoboParty 的 RP1 在空中转了两周再落地。为它提供动力的 RomoDynamics 发布了八款行星关节模组，其中四款是 RMM 系列，另四款 EDU 面向实验室和原型开发。厂商给出的 RMM 峰值扭矩范围为 30 至 160 N·m。\n\n一次起跳只需要短时出力。RMM 把内转子电机、两级行星传动、双编码器和驱动器装进同一个金属壳体，靠自然散热。若要让机器人反复起蹲，选型时可以按实际节拍连续运行，记录绕组和驱动器温度，看看第几次动作开始需要降扭矩。",
+    "report_en": "RoboParty’s RP1 spun twice in the air before landing. Its actuator supplier RomoDynamics has announced eight planetary modules, four in the RMM line and four EDU models for labs and prototypes. The company quotes peak torques from 30 to 160 N·m across the RMM range.\n\nA jump demands a short burst of torque. Each RMM housing puts an internal rotor motor, two planetary stages, two encoders and the driver together and relies on passive cooling. For repeated squats, run the actual duty cycle while logging winding and driver temperatures. The useful result is how many repetitions the joint can complete before it has to reduce torque.",
+    "added": "2026-12-19",
+    "img": "romomo-joint-duty.jpg"
+  },
+  {
+    "id": "solix-field-treatment",
+    "top": 4,
+    "cat": "ai",
+    "date": "2026-12-18",
+    "source": "Solinftec",
+    "title": "Solix 常驻田间，逐株检查作物",
+    "title_en": "Solix checks crops one plant at a time",
+    "summary": "从抽样巡田到逐株干预，识别结果如何落到正确的植株上？",
+    "summary_en": "A field robot has to carry a visual decision through to the right plant.",
+    "url": "https://www.prnewswire.com/news-releases/brazilian-agricultural-technology-gains-a-foothold-at-the-worlds-largest-innovation-trade-show-302971833.html",
+    "report": "巴西企业 Solinftec 将在 2027 年 1 月 6 至 9 日的拉斯维加斯 CES 上展示农业机器人 Solix。按公司的介绍，机器人长期留在田间，用计算机视觉导航，逐株检查作物，发现问题后在现场采取针对性处理。\n\n从识别到执行，机器仍在向前移动。同样的处理延迟，车速越快，执行器偏离目标的位置就可能越远。评估逐株作业时，可以在不同车速下标记需要处理的植株，再逐一核对实际处理位置，分别统计误处理和漏处理。",
+    "report_en": "Brazilian company Solinftec plans to show Solix at CES in Las Vegas on January 6–9, 2027. The company says the robot stays in the field, navigates by computer vision, inspects individual plants and acts on the spot when it detects a problem.\n\nThe machine keeps moving while it decides. For a given delay between detection and actuation, faster travel can move the treatment point further from the target. In a field trial, mark the individual plants that need attention and compare them with the locations actually treated. Count missed plants and unintended treatments separately at each travel speed.",
+    "added": "2026-12-19",
+    "img": "solix-field-treatment.jpg"
+  },
+  {
+    "id": "superheat-i2c-water",
+    "top": 3,
+    "cat": "compute",
+    "date": "2026-12-17",
+    "source": "Superheat",
+    "title": "用家里的 GPU 烧热水，水热了怎么办？",
+    "title_en": "What happens when the GPU heats a full tank?",
+    "summary": "Superheat 计划将液冷 GPU 接入 50 加仑储水箱，考验用水与算力负载的匹配。",
+    "summary_en": "Superheat pairs a GPU with a 50-gallon tank. The timing of demand matters.",
+    "url": "https://www.prnewswire.com/news-releases/superheat-brings-the-ai-data-center-home-introducing-a-new-era-of-compute-powered-living-302970888.html",
+    "report": "Superheat 公布的家用计算设备 I2C 方案，将 GPU 液冷回路与一个 50 加仑的储水箱结合。用户可以在本地运行大模型，计算产生的热量则用来加热生活用水。公司将它列为即将推出的产品。\n\n能利用多少余热，取决于用水时间。清晨洗澡后，补入的冷水可以继续吸热。白天家里没人，水箱达到设定温度后，计算任务却可能还在运行。评估这类系统，可以把全天用水量和 GPU 功率按小时画在同一张图上，再查水温到顶后设备如何排热、是否需要降频。",
+    "report_en": "Superheat has outlined plans for I2C, a home computing unit that couples a liquid-cooled GPU to a 50-gallon storage tank. The proposed appliance would run AI models locally and use the heat from computation to warm domestic water. The company describes I2C as an upcoming product.\n\nAfter a morning shower, cold water entering the tank can absorb more heat. When nobody is home, the tank may reach its temperature limit while a job is still running. Plot hourly water use alongside GPU power. Then ask how the system rejects heat at the tank limit and whether it has to slow the GPU.",
+    "added": "2026-12-19",
+    "img": "superheat-i2c-water.jpg"
+  },
+  {
+    "id": "petascale-drive-airflow",
+    "cat": "compute",
+    "date": "2026-12-17",
+    "source": "Supermicro",
+    "title": "4U 装下 160 块固态盘，热量往哪走？",
+    "title_en": "Cooling 160 SSDs in a 4U server",
+    "summary": "超微公布 20 PB 原始容量和 3200 W 最大功耗，密度提高后要关注盘位温差。",
+    "summary_en": "A 20 PB raw capacity claim raises a question about airflow across the drive bays.",
+    "url": "https://www.prnewswire.com/news-releases/supermicro-pioneers-ultra-capacity-20pb-petascale-all-flash-storage-server-for-ai-data-centers-302970107.html",
+    "report": "超微发布的 Petascale 全闪存服务器，在 4U 空间内最多容纳 160 块 U.2 NVMe 固态盘，还可加装四块 E1.S 盘。按厂商给出的配置，原始容量最高约 20 PB，系统最大功耗为 3200 W。计算实际可用空间时，还得扣除冗余和预留容量。\n\n对机房来说，把同样的数据装进更少的机柜，也会改变热量在机柜里的分布。验收时可以挑选靠近进风口和远离进风口的盘位，同步记录持续写入时的温度、风扇转速和吞吐量。只看整机平均温度，可能错过个别盘先降速的时刻。",
+    "report_en": "Supermicro’s Petascale flash server fits up to 160 U.2 NVMe drives and four additional E1.S drives into 4U. The company lists approximately 20 PB of raw capacity and maximum system power of 3,200 W. Usable space depends on redundancy and spare capacity.\n\nPacking the same data into fewer racks also changes where heat is released. For an acceptance test, pick drives near the air inlet and others further along the airflow path. During sustained writes, log their temperatures alongside fan speed and throughput. A single average temperature can hide the point at which one drive begins to throttle.",
+    "added": "2026-12-19"
+  },
+  {
+    "id": "kelvin-inference-power",
+    "cat": "compute",
+    "date": "2026-12-18",
+    "source": "Normal Computing",
+    "title": "Kelvin 推理机柜的十倍数字是怎么算的？",
+    "title_en": "Reading the Kelvin rack simulation",
+    "summary": "Callosum 预订存内计算机柜产能，首批部署计划在 2028 年。",
+    "summary_en": "Callosum reserves rack capacity ahead of planned 2028 deployments.",
+    "url": "https://www.prnewswire.com/news-releases/callosum-reserves-normal-computings-kelvin-racks-to-advance-the-economics-of-ai-inference-302971411.html",
+    "report": "Callosum 预订了 Normal Computing 的 Kelvin 推理机柜产能，首批部署计划在 2028 年。Kelvin 在存放权重的位置执行部分计算，试图减少生成每个词元时搬运数据消耗的电能。\n\n厂商所说的十倍以上，来自长上下文仿真。模型为 DeepSeek-V4-Pro，输入 12.8 万个词元，输出 1000 个，采用推测解码。在每位用户每秒超过 250 个词元的区间，厂商将每兆瓦输出吞吐量与公开的 GB300 NVL72 基线比较。这个数字仍待实机验证，短请求场景也需要单独测试。",
+    "report_en": "Callosum has reserved production capacity for Normal Computing’s Kelvin inference racks. Initial deployments are planned for 2028. Kelvin performs some calculations where weights are stored to reduce the energy spent moving data during generation.\n\nThe reported gain of more than tenfold comes from simulation. Normal modeled DeepSeek-V4-Pro with 128,000 input tokens, 1,000 output tokens and speculative decoding. It compared output throughput per megawatt against published InferenceX results for GB300 NVL72 at rates above 250 tokens per second per user. Hardware measurements are still needed, and operators serving short prompts should test their own workload mix.",
+    "added": "2026-12-19"
+  },
+  {
     "id": "server-heat-gas-expansion",
     "cat": "compute",
     "date": "2026-12-16",
@@ -42,7 +118,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "frontier-molten-salt-structure",
-    "top": 2,
     "cat": "compute",
     "date": "2026-12-16",
     "source": "Oak Ridge National Laboratory",
@@ -58,7 +133,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "genopsys-optical-switching",
-    "top": 4,
     "cat": "compute",
     "date": "2026-12-16",
     "source": "GeNopsys",
@@ -74,7 +148,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "robot-lab-particle-size",
-    "top": 3,
     "cat": "ai",
     "date": "2026-12-16",
     "source": "a.s.ist",
@@ -90,6 +163,7 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "quettaflow-immersion-workstations",
+    "top": 5,
     "cat": "compute",
     "date": "2026-12-15",
     "source": "QuettaFlow",
@@ -151,7 +225,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "allex-mobile-reach",
-    "top": 5,
     "cat": "ai",
     "date": "2026-12-14",
     "source": "WIRobotics",
@@ -982,8 +1055,24 @@ window.NT_HUB_ITEMS = [
 
   /* ---------------- 开源工具（oss） ---------------- */
   {
-    "id": "mujoco-tendon-friction",
+    "id": "genesis-batched-motion",
     "top": 1,
+    "cat": "oss",
+    "date": "2026-12-19",
+    "source": "Genesis",
+    "title": "机械臂绕开障碍，路点之间怎么查？",
+    "title_en": "Genesis checks between waypoints",
+    "summary": "Genesis 1.7.0 支持 GPU 批量规划，沿连续轨迹检查碰撞。",
+    "summary_en": "The new GPU planner checks motion between sampled poses.",
+    "url": "https://github.com/Genesis-Embodied-AI/genesis-world/releases/tag/v1.7.0",
+    "report": "机械臂从货架里取物，起点和终点都没碰到隔板，肘部却可能在转弯时扫过货架。只检查几个离散姿态，路点之间的碰撞就容易漏掉。\n\nGenesis 1.7.0 把多条路径放到 GPU 上批量规划，既可以给出目标关节角，也可以指定末端在空间中的目标位姿。规划器支持连续时间碰撞验证，发布演示同时展示了 16 个布满障碍的场景。\n\n复现实验时，可以固定起终点，逐步收窄货架间距，比较两种检查方式各自放行了哪些路径。实机还要给定位误差和控制偏差留出余量。",
+    "report_en": "A robot arm can start and end a pick clear of a shelf while its elbow clips the divider halfway through the turn. Checking only a few poses can miss that contact.\n\nGenesis 1.7.0 adds a GPU motion planner that processes multiple problems together. It accepts joint targets or Cartesian goals and supports continuous-time collision certification. The release shows 16 cluttered tasks running side by side.\n\nTry keeping the start and goal fixed while narrowing the opening. Compare the paths accepted by waypoint checks with those cleared over the full motion. On hardware, allow extra clearance for localization and tracking errors.",
+    "logo": "genesis-ai.png",
+    "added": "2026-12-19",
+    "img": "genesis-batched-motion.jpg"
+  },
+  {
+    "id": "mujoco-tendon-friction",
     "cat": "oss",
     "date": "2026-12-16",
     "source": "Google DeepMind",
@@ -1345,6 +1434,36 @@ window.NT_HUB_ITEMS = [
     img: "google-datacenter-water-usage-redaction.jpg" },
 
   /* ---------------- 论文与模型（hf） ---------------- */
+  {
+    "id": "arc-agi-3d-goals",
+    "cat": "hf",
+    "date": "2026-12-17",
+    "source": "arXiv",
+    "title": "同一个任务，换个说法机器人还会做吗？",
+    "title_en": "Can a robot act on an abstract goal?",
+    "summary": "ARC-AGI-3D 给 48 个任务各写两套指令，保持起点和判定条件一致。",
+    "summary_en": "Paired prompts help separate interpreting the goal from executing it.",
+    "url": "https://arxiv.org/abs/2612.28817",
+    "report": "在相同起点完成同一件事，一次把指令写得具体，另一次只给抽象目标。ARC-AGI-3D 在 12 个仿真场景里设计了 48 个任务，共有 96 个指令版本，每对任务沿用相同的成功判据。\n\n在提供高层导航和交互动作的测试中，表现最好的智能体完成 44 项，成功率 45.8%。20 名人类参与者合计完成了 960 次尝试中的 846 次，成功率 88.1%。这组成绩只对应高层控制。要追查失败原因，可以先看换种说法能否救回任务，再到开放关节和夹爪控制的另一组测试里检查操作误差。",
+    "report_en": "ARC-AGI-3D asks for the same outcome twice, once with a standard instruction and once with a more abstract goal. Across 12 simulated scenes, 48 tasks yield 96 variants. Each pair shares a starting state and the same success criteria.\n\nWith high-level navigation and interaction actions, the strongest agent solved 44 of 96 variants, or 45.8%. Twenty human participants succeeded in 846 of 960 attempts, or 88.1%. Those figures apply to the high-level track only. To diagnose a failure, check whether rephrasing rescues the task before looking at manipulation errors in the separate track that exposes joint and gripper controls.",
+    "logo": "arxiv.svg",
+    "added": "2026-12-19"
+  },
+  {
+    "id": "cook-e-kitchen-cooperation",
+    "cat": "hf",
+    "date": "2026-12-16",
+    "source": "arXiv",
+    "title": "机器人来帮厨，人为何反而更忙？",
+    "title_en": "When a kitchen robot adds work",
+    "summary": "COOK-E 把人等机器人的时间也算进协作成绩。",
+    "summary_en": "COOK-E measures how much time a human loses waiting for a robot.",
+    "url": "https://arxiv.org/abs/2612.27404",
+    "report": "同一个灶台前，机器人多停几秒，人就可能拿不到下一步要用的锅。COOK-E 设计了五项多步骤厨房任务，要求搭档协调操作顺序、共享工具，还要赶上烹饪时限。团队用视觉语言模型和状态引擎构建了能调整行为的模拟搭档。\n\n论文报告，在仿真和实物实验中，受测人机组合的平均表现都低于人独自操作。抓取偏差、计划不周和推理等待会叠加，最后还得由人来补救。复盘协作时，不妨把机器人完成的步骤和人被迫停工的时长放在一起看。",
+    "report_en": "If a robot pauses in front of a shared stove, its partner may have to wait for a pan. COOK-E sets five extended kitchen tasks with timing constraints, shared equipment and steps that must happen in sequence or in parallel. The researchers built an adaptive simulated partner using a vision-language model and a state engine.\n\nIn both simulation and physical experiments, the tested human-robot teams performed worse on average than people working alone. Inaccurate handling, planning errors and inference delays compounded, leaving people to recover. Compare how many steps the robot finished with how long its partner had to stop working.",
+    "logo": "arxiv.svg",
+    "added": "2026-12-19"
+  },
   {
     "id": "touchcompass-contact-feedback",
     "cat": "hf",
@@ -1841,6 +1960,23 @@ window.NT_HUB_ITEMS = [
     report_en: "Alpamayo 2 Edge is a reasoning vision-language-action model NVIDIA released on Hugging Face on 10 November. It currently tops HF's trending robotics models with 81 likes, ships under OpenMDW-1.1, and targets in-vehicle deployment on DRIVE AGX Thor.\n\nThe Cosmos 3 Edge backbone has about 2.45B parameters (1.96B language model, 0.41B SigLIP2 vision encoder) plus a 0.2B diffusion action expert. Inputs are 22 frames from six cameras, a navigation instruction and about 2 s of ego-pose history; outputs are 64 waypoints from 0.1 to 6.4 s with Chain-of-Causation explanations. Training used about 115,000 hours of multi-camera driving video and about 3.7 million reasoning traces. Closed-loop AlpaSim tests on 875 scenarios give 15.15 km per at-fault incident; open-loop minADE_6 at 5 s is 0.52 m; LingoQA scores 75.2.\n\nOur take: a ~2B model aimed at in-vehicle silicon shows physical AI moving to edge inference. The card lists testing only on H100, so on-vehicle latency and power remain to be verified." },
 
   /* ---------------- 硕博留学 ---------------- */
+  {
+    "id": "sheffield-baleen-filtration",
+    "cat": "study",
+    "date": "2026-12-18",
+    "source": "University of Sheffield",
+    "title": "谢菲尔德大学招博后，研究鲸须如何过滤",
+    "title_en": "Sheffield seeks a researcher in baleen flow",
+    "summary": "搭建透明缩比模型，用粒子测速研究流固耦合与自清洁。2027 年 1 月 17 日截止。",
+    "summary_en": "Build a transparent working model and measure flow around flexible filters. Apply by January 17, 2027.",
+    "url": "https://www.jobs.ac.uk/job/DUA403/research-associate-in-experimental-fluid-mechanics",
+    "report": "英国谢菲尔德大学招收实验流体力学研究员。研究人员需要设计、搭建并测试透明的动态缩比模型，模拟须鲸滤食过程。团队将用粒子图像测速和粒子跟踪测速，研究流动与柔性结构的相互作用、孔隙率变化以及滤网如何自清洁。\n\n该岗位为全职固定期限合同，年薪 39,560 至 48,337 英镑，申请截止到 2027 年 1 月 17 日。申请人应已取得或即将取得流体力学、空气动力学或相关方向博士学位，有粒子测速、复杂台架搭建调试和大规模数据分析经验。适合做过非定常流场测量、能独立调试光路与实验装置的研究者。",
+    "report_en": "The University of Sheffield is hiring a Research Associate in Experimental Fluid Mechanics to design, build and test a transparent dynamic scale model of baleen feeding. The team will use particle image and tracking velocimetry to study fluid-structure interactions, changing porosity and how filters clean themselves.\n\nThe full-time, fixed-term position pays £39,560 to £48,337 a year. Applications close on January 17, 2027. Applicants should hold or be close to completing a PhD in fluid mechanics, aerodynamics or a related field. The team wants substantial velocimetry experience, experimental troubleshooting skills and the ability to process large datasets. Researchers who have set up optical measurements for unsteady flows are particularly well placed.",
+    "when": "英国谢菲尔德 · 全职",
+    "when_en": "Sheffield, UK · Full time",
+    "deadline": "2027-01-17",
+    "added": "2026-12-19"
+  },
   {
     "id": "durham-brine-flow-postdoc",
     "cat": "study",
@@ -2478,6 +2614,57 @@ window.NT_HUB_ITEMS = [
     logo: "ctf-for-science.svg" },
 
   /* ---------------- 实习与工作（jobs） ---------------- */
+  {
+    "id": "1x-humanoid-drivetrains",
+    "cat": "jobs",
+    "date": "2026-12-19",
+    "source": "1X",
+    "title": "1X 招机械研究工程师，开发人形机器人关节传动",
+    "title_en": "1X seeks a mechanical researcher for drivetrains",
+    "summary": "从传动构想到样机实测，申请时要说明做过什么、性能受什么限制。",
+    "summary_en": "Propose a drivetrain, build a prototype and explain what limits its performance.",
+    "url": "https://jobs.ashbyhq.com/1x/d809e53f-1687-4fa3-9b43-f5afddd64ff3",
+    "report": "人形机器人公司 1X 在美国加州圣卡洛斯招聘机械研究工程师，现场办公。团队要为关节寻找新的传动方案，在扭矩、速度、重量、反驱能力、效率和噪声之间取舍。工作从原理分析开始，接着做 CAD 设计、加工样机、搭台测试。岗位列出的薪酬为 15.4 万至 20.1 万美元，另有股权。\n\n申请人应有机械工程、机器人或相关专业本科或硕士学历，或具备同等实践经验。要求实际设计或制作并测试过传动机构或执行器，熟悉快速制样和至少一种专业 CAD 工具。\n\n申请题很具体。先描述自己做过的一套机构、实测性能和限制，再提出一个人形机器人的传动设想，说明准备先做什么实验。做过机器人竞赛、能拿出样机视频和测试记录的申请者尤其适合。",
+    "report_en": "Humanoid robotics company 1X is hiring a Mechanical Research Engineer on site in San Carlos, California. The team weighs torque, speed, mass, backdrivability, efficiency and noise in new joint drivetrains. Work spans first principles analysis, CAD, fabrication and testing. The listed range is $154,000 to $201,000 plus equity.\n\nApplicants need a bachelor’s or master’s degree in mechanical engineering, robotics or a related field, or equivalent hands-on experience. They should have designed or built and tested a drivetrain or actuator, used rapid prototyping techniques and mastered a professional CAD package.\n\nThe application asks for a mechanism you built, its performance and its limits. Propose a new humanoid drivetrain and explain the first experiment you would run. Competition teams with prototype videos and test records have useful material to draw on.",
+    "when": "美国圣卡洛斯 · 现场",
+    "when_en": "San Carlos, CA · On site",
+    "logo": "1x.png",
+    "added": "2026-12-19"
+  },
+  {
+    "id": "figure-pcb-ai-tools",
+    "cat": "jobs",
+    "date": "2026-12-16",
+    "source": "Figure",
+    "title": "Figure 招电气工程师，用 AI 辅助电路板设计",
+    "title_en": "Figure hires for AI-assisted board design",
+    "summary": "把选型、布线与电路板实测接起来，要求三年以上行业经验。",
+    "summary_en": "Connect part selection and layout to hardware tests. At least three years in industry required.",
+    "url": "https://job-boards.greenhouse.io/figureai/jobs/4736906006",
+    "report": "人形机器人公司 Figure 在美国加州圣何塞招聘 AI 电气工程师，负责为硬件团队开发设计、审查和测试工具。工作涉及器件选型、原理图、PCB 布局布线和物料清单检查，还要把工具接入 Altium 等现有软件，用电路板上电调试和失效数据检验工具效果。全职基本年薪为 15 万至 22.5 万美元。\n\n岗位要求电气工程、计算机或相关专业本科及以上学历，至少三年行业经验。申请人需要亲手设计、制作和测试过电路板组件，有软件工具开发经验，也用过大模型智能体、工具调用和评测方法。\n\n适合同时做过硬件和自动化开发的人。准备项目时，可以选一次真实的设计疏漏，演示工具如何发现它，再用台架测量说明修改是否有效。",
+    "report_en": "Humanoid robotics company Figure is hiring an AI Electrical Engineer in San Jose, California. The role covers component selection, schematics, PCB placement and routing, and bill of materials checks. The engineer will integrate tools with software such as Altium and use board bring-up and failure data to evaluate them. Annual base pay is $150,000 to $225,000.\n\nApplicants need a degree in electrical engineering, computer science or a related field and at least three years in industry. Figure wants hands-on experience designing, building and testing board assemblies, developing software tools and working with language model agents, tool calls and evaluations.\n\nA strong portfolio could show a real design error, demonstrate how a tool caught it and use bench measurements to verify the fix.",
+    "when": "美国圣何塞 · 全职",
+    "when_en": "San Jose, CA · Full time",
+    "logo": "figure.png",
+    "added": "2026-12-19"
+  },
+  {
+    "id": "figure-robot-performance-intern",
+    "cat": "jobs",
+    "date": "2026-12-16",
+    "source": "Figure",
+    "title": "Figure 暑期实习，追踪机器人软件性能",
+    "title_en": "Figure summer internship in robot testing",
+    "summary": "2027 年暑期至少 10 周，用 CPU 和内存基线找出拖慢机器人的代码改动。",
+    "summary_en": "Track CPU and memory regressions during a summer 2027 placement of at least ten weeks.",
+    "url": "https://job-boards.greenhouse.io/figureai/jobs/4736958006",
+    "report": "人形机器人公司 Figure 在美国加州圣何塞招募 2027 年暑期测试自动化实习生，时薪 40 至 45 美元。重点项目是先测出主开发分支的 CPU 和内存占用，再对照每次代码改动，让开发者在合并前就知道哪一版开始消耗更多资源。实习生也会参与固件测试、机器人校准和实验室软硬件联调。\n\n申请人应为计算机或相关专业本科、研究生在读或近期毕业，至少能实习 10 周，有课外软硬件项目经验。需要熟练使用 C++ 和 Python，了解 Linux 进程与资源管理、通信总线和实验室调试仪器。\n\n做过嵌入式项目的同学，可以带上一份可复现的性能对比，说明如何区分正常的运行波动与某次代码修改带来的额外开销。",
+    "report_en": "Humanoid robotics company Figure is recruiting a summer 2027 Test Automation Intern in San Jose, California, at $40 to $45 an hour. The main project establishes CPU and memory baselines on the main development branch and flags regressions before changes merge. Interns also help test firmware, calibrate robots and integrate hardware with software in the lab.\n\nCurrent or recent undergraduate and graduate students in computer science or a related field should be available for at least ten weeks. Figure expects projects outside coursework, fluency in C++ and Python, and familiarity with Linux processes, communication buses and lab instruments.\n\nA reproducible benchmark from an embedded project could show how you distinguish normal variation between runs from overhead introduced by a code change.",
+    "when": "美国圣何塞 · 2027 年暑期",
+    "when_en": "San Jose, CA · Summer 2027",
+    "logo": "figure.png",
+    "added": "2026-12-19"
+  },
   {
     "id": "tenstorrent-board-thermal-mechanics",
     "cat": "jobs",
