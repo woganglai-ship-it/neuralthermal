@@ -13,8 +13,81 @@
 window.NT_HUB_ITEMS = [
   /* ---------------- 物理 AI 与先进计算（ai / compute） ---------------- */
   {
-    "id": "romomo-joint-duty",
+    "id": "asu-robot-lab-handover",
+    "top": 1,
+    "cat": "ai",
+    "date": "2026-12-18",
+    "source": "Arizona State University",
+    "title": "学生毕业后，谁还能开动实验室的机器人？",
+    "title_en": "Giving six idle lab robots a second life",
+    "summary": "亚利桑那州立大学的学生修复闲置设备，把排障过程留给下一届。",
+    "summary_en": "An Arizona State University team documented the fixes that got its lab robots moving again.",
+    "url": "https://news.asu.edu/20261218-science-and-technology-student-gives-forgotten-lab-robots-second-life",
+    "report": "四台 NAO V6 人形机器人、一辆 Husky A200 无人车和一台双臂移动机器人 Movo，合计价值约 20 万美元。亚利桑那州立大学的一支学生团队重新检修了这批设备。有人要解决电池失效问题，有人则要查清 Movo 内部的两台计算机为何无法稳定通信。\n\n最难交接的往往是调试经验。团队把维修过程、操作说明和外部资料整理成实验室知识库。判断记录是否够用，可以请没参与维修的新同学独立完成一次冷启动，看看哪一步还得找学长帮忙。",
+    "report_en": "Four NAO V6 humanoids, a Husky A200 rover and a dual-arm Movo mobile robot had fallen out of use at Arizona State University. A student team took on the collection, worth about $200,000. Some machines needed battery work. On the Movo, two internal computers struggled to communicate reliably.\n\nTroubleshooting knowledge is easy to lose when students graduate. The team created a lab wiki with repair notes, operating instructions and outside resources. A practical test of that documentation would be to ask a newcomer to start a robot from power-off and note every step that still requires help from a previous operator.",
+    "added": "2026-12-20",
+    "img": "asu-robot-lab-handover.jpg"
+  },
+  {
+    "id": "tufts-march-footholds",
     "top": 2,
+    "cat": "ai",
+    "date": "2026-12-17",
+    "source": "Tufts University",
+    "title": "落脚点稀疏，双足机器人怎么走？",
+    "title_en": "How a humanoid learns to cross gaps",
+    "summary": "塔夫茨大学把步态规划经验交给仿真教师，再让实机根据眼前地形选落脚点。",
+    "summary_en": "A simulated teacher helps a biped plan its steps without a complete map.",
+    "url": "https://engineering.tufts.edu/news-events/news/new-approach-smoother-more-efficient-robot-movement",
+    "report": "箱子之间隔着空隙，脚往旁边偏一点也会踩空。塔夫茨大学团队让双足机器人跨过一组分散摆放的箱子。研究人员在 MARCH 框架里结合了基于模型的步态规划和强化学习，让机器人从已有的行走知识开始练习。\n\n仿真中的教师能看到完整地形，借助不断更新的落脚规划器向前安排几步。实机作为学生，事先拿不到整张地图，要用感知信息完成动作。复现实验时，值得单独改变箱子的横向间距，观察机器人何时调整上一步，为下一步留出空间。",
+    "report_en": "A small sideways error can put a foot in the gap between two crates. Researchers at Tufts University demonstrated a humanoid crossing a series of separated crates. Their MARCH framework combines model-based planning with reinforcement learning so that training starts with some knowledge of walking.\n\nA simulated teacher has full terrain information and a planner that updates the next few steps as the robot moves. The physical student must act on what it can perceive without a complete map in advance. For a revealing follow-up experiment, vary the sideways spacing of the crates and watch when the robot adjusts its preceding step to make the next landing possible.",
+    "added": "2026-12-20",
+    "img": "tufts-march-footholds.jpg"
+  },
+  {
+    "id": "trina-fingertip-slip",
+    "cat": "ai",
+    "date": "2026-12-17",
+    "source": "Upbeat Technology",
+    "title": "机械手怎样察觉物体刚开始打滑？",
+    "title_en": "Detecting slip at a robot fingertip",
+    "summary": "Trina Twins 在指端分析细微振动，给握力控制器提供预警。",
+    "summary_en": "A small sensor processes vibration at the fingertip to warn a grip controller of slip.",
+    "url": "https://www.prnewswire.com/news-releases/upbeat-technology-debuts-trina-twins-at-ces-2027-to-help-humanoid-robots-detect-slip-before-objects-fall-302969989.html",
+    "report": "拿起一个表面光滑的物体，握力太小容易滑落，握得过紧又可能挤坏它。Upbeat Technology 将在 2027 年 1 月的 CES 展示 Trina Twins。这个 20 毫米见方的模组把 MEMS 振动传感器和双核 RISC-V 处理器放在一起，在指端识别物体开始滑动时的微振动。\n\n厂商给出的 20 千赫是传感器可感知的振动频率上限。机械手能否及时收紧，还取决于信号分类、控制器响应和执行器动作各要多久。可以用高速摄影对齐首次滑移和握力变化，直接测出这段延迟。",
+    "report_en": "A robot picking up a smooth object needs enough force to hold it without crushing it. Upbeat Technology plans to demonstrate Trina Twins at CES in January 2027. The 20 mm square module pairs a MEMS vibration sensor with a dual-core RISC-V processor to identify vibrations at the onset of slip directly at the fingertip.\n\nThe company quotes an upper vibration frequency of 20 kHz for the sensor. How quickly the hand tightens also depends on classification, controller response and actuator motion. Synchronizing high-speed video with a grip force trace would show the time between the first visible slip and a change in force.",
+    "added": "2026-12-20"
+  },
+  {
+    "id": "tylsemi-vertical-power",
+    "cat": "compute",
+    "date": "2026-12-17",
+    "source": "TYLsemi",
+    "title": "供电移进封装，芯粒布局要考虑什么？",
+    "title_en": "Power delivery moves inside the package",
+    "summary": "联发科投资 TYLsemi，产品涉及互连、垂直供电和内存扩展。",
+    "summary_en": "MediaTek invests in chiplets for connectivity, vertical power delivery and memory expansion.",
+    "url": "https://www.prnewswire.com/news-releases/mediatek-invests-in-tylsemi-to-support-next-generation-ai-infrastructure-302970887.html",
+    "report": "TYLsemi 宣布获得联发科投资，披露了面向多芯粒系统的三类产品。TYL.IO 采用 UCIe 接口，提供 PCIe 和以太网连接。TYL.Power 在封装内实现垂直供电，TYL.Mem 负责内存扩展与连接。\n\n对热设计团队来说，供电芯粒摆在哪里，会影响它和计算热点之间的距离。比较两个布局时，可以先固定计算负载与冷却边界，把供电损耗标在实际位置，再分别查看计算芯粒峰值温度和相邻芯粒温升。这样才能辨别缩短电流路径带来的收益和局部积热之间的取舍。",
+    "report_en": "TYLsemi announced an investment from MediaTek and described three chiplet families for multi-die systems. TYL.IO uses UCIe for PCIe and Ethernet connectivity. TYL.Power brings vertical power delivery inside the package, while TYL.Mem handles memory expansion and connectivity.\n\nFor thermal designers, the location of a power delivery chiplet determines how close its losses sit to a compute hotspot. To compare layouts, hold the workload and cooling boundary conditions constant, then place power losses at their physical locations. Check both peak compute die temperature and the rise on adjacent chiplets. That comparison helps weigh the electrical benefit of a shorter current path against local heat buildup.",
+    "added": "2026-12-20"
+  },
+  {
+    "id": "act-thermavant-space-cooling",
+    "cat": "compute",
+    "date": "2026-12-16",
+    "source": "Advanced Cooling Technologies",
+    "title": "卫星算力增加，振荡热管能帮上什么忙？",
+    "title_en": "Moving heat away from satellite electronics",
+    "summary": "ACT 收购 Creare 和 ThermAvant，扩展航天热管理业务。",
+    "summary_en": "ACT adds oscillating heat pipes and cryocoolers through two acquisitions.",
+    "url": "https://www.prnewswire.com/news-releases/act-acquires-creare-and-thermavant-302968850.html",
+    "report": "美国热管理企业 ACT 宣布收购 Creare 和 ThermAvant。前者的产品包括低温制冷机和泵，后者专注于振荡热管。按 ACT 的介绍，随着低轨卫星的计算需求增加，振荡热管正被更多地用于转移高性能电子器件产生的热量。\n\n一颗芯片产生的热量要先传到散热面，再向太空辐射出去。评估热管方案时，可以把芯片、热管两端和散热面之间的温差分段记录。如果热管两端温差已经很小，散热面却整体偏热，就值得先复核可用辐射面积和外部热负荷。",
+    "report_en": "Advanced Cooling Technologies announced its acquisition of Creare and ThermAvant. Creare makes cryocoolers and pumps, among other products. ThermAvant specializes in oscillating heat pipes. ACT reports growing use of these pipes to transport heat from high-performance electronics as computing demand rises on low Earth orbit satellites.\n\nHeat from a chip must travel to a radiator before it can leave the spacecraft by radiation. Measure temperature drops along the path from the chip through both ends of the pipe to the radiator. If the pipe shows little temperature difference but the entire radiator runs hot, check available radiating area and external heat loads first.",
+    "added": "2026-12-20"
+  },
+  {
+    "id": "romomo-joint-duty",
     "cat": "ai",
     "date": "2026-12-17",
     "source": "RomoDynamics",
@@ -30,7 +103,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "solix-field-treatment",
-    "top": 4,
     "cat": "ai",
     "date": "2026-12-18",
     "source": "Solinftec",
@@ -46,7 +118,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "superheat-i2c-water",
-    "top": 3,
     "cat": "compute",
     "date": "2026-12-17",
     "source": "Superheat",
@@ -163,7 +234,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "quettaflow-immersion-workstations",
-    "top": 5,
     "cat": "compute",
     "date": "2026-12-15",
     "source": "QuettaFlow",
@@ -179,6 +249,7 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "frontier-plasma-heat-loss",
+    "top": 4,
     "cat": "compute",
     "date": "2026-12-15",
     "source": "Oak Ridge National Laboratory",
@@ -194,6 +265,7 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "asu-virtual-fab-course",
+    "top": 5,
     "cat": "compute",
     "date": "2026-12-15",
     "source": "Lam Research",
@@ -1055,8 +1127,23 @@ window.NT_HUB_ITEMS = [
 
   /* ---------------- 开源工具（oss） ---------------- */
   {
+    "id": "te-222-sparse-attention",
+    "cat": "oss",
+    "date": "2026-12-18",
+    "source": "NVIDIA",
+    "title": "Transformer Engine 2.22 试水稀疏注意力",
+    "title_en": "Transformer Engine tests sparse attention",
+    "summary": "PyTorch 接口新增实验性 DSv4 稀疏注意力，支持三种数据排布。",
+    "summary_en": "Experimental DSv4 support covers three input layouts, including packed sequences.",
+    "url": "https://github.com/NVIDIA/TransformerEngine/releases/tag/v2.22.0",
+    "report": "NVIDIA 发布 Transformer Engine 2.22，在 PyTorch 接口中加入实验性的 DSv4 稀疏注意力支持。新接口包含压缩、索引和注意力计算组件，能处理按序列或批次优先排列的数据，也支持把不同长度的序列紧凑地放在一起。\n\n长序列任务常会遇到同一批样本长短悬殊的情况。评估新版本时，可以固定有效词元总数，分别测试等长和长短混合的输入。除了看每秒处理多少词元，还要记录峰值显存和索引开销，判断收益主要来自减少填充还是注意力计算本身。",
+    "report_en": "NVIDIA released Transformer Engine 2.22 with experimental DSv4 sparse attention in its PyTorch interface. The release includes compression, indexing and attention components. It accepts sequence-first and batch-first layouts as well as a packed format for variable-length sequences.\n\nLong-context workloads often mix very different sequence lengths in one batch. For a useful comparison, keep the number of valid tokens constant and run both uniform and mixed lengths. Track peak memory and indexing time alongside throughput. Comparing padded and packed inputs separately can help determine how much of the gain comes from removing padding and how much comes from the attention computation itself.",
+    "logo": "nvidia.png",
+    "added": "2026-12-20",
+    "img": "te-222-sparse-attention.jpg"
+  },
+  {
     "id": "genesis-batched-motion",
-    "top": 1,
     "cat": "oss",
     "date": "2026-12-19",
     "source": "Genesis",
@@ -1434,6 +1521,39 @@ window.NT_HUB_ITEMS = [
     img: "google-datacenter-water-usage-redaction.jpg" },
 
   /* ---------------- 论文与模型（hf） ---------------- */
+  {
+    "id": "cosmos-latent-action",
+    "top": 3,
+    "cat": "hf",
+    "date": "2026-12-15",
+    "source": "arXiv",
+    "title": "机器人能跳过生成视频，直接做动作吗？",
+    "title_en": "Acting without rendering a future video",
+    "summary": "Cosmos-Latent-Policy 从视频模型的中间表示读取动作线索，在五项实机任务上测试。",
+    "summary_en": "Cosmos-Latent-Policy uses internal video model states to choose actions on real hardware.",
+    "url": "https://arxiv.org/abs/2612.23913",
+    "report": "机器人要把圆环套到柱子上，一种做法是先生成未来几帧画面，再决定怎么移动。Cosmos-Latent-Policy 让动作模块直接读取视频模型内部已经形成的运动线索，在执行时省去生成视频这一步。\n\n研究团队先用网络视频、第一视角视频和机器人录像训练一个轻量接口，再用动作数据训练控制模块。在论文报告的五项实机任务中，该方法平均成功率为 81.0%，表现最好的对照方法为 54.5%。评估新场景时，可以把动作延迟和抓取成功率同时记录，看看省下的时间是否换来更及时的纠偏。",
+    "report_en": "To place a ring on a peg, a robot could generate a video of the next few moments before choosing its move. Cosmos-Latent-Policy lets an action module read motion cues already present inside a video model, skipping video generation during execution.\n\nThe researchers first trained a lightweight interface on web, first-person and robot videos. They then trained an action module with action supervision. Across five physical tasks, the paper reports an average success rate of 81.0%, versus 54.5% for the strongest baseline tested. In a new setting, measure action latency alongside grasp success to see whether faster decisions actually enable timely corrections.",
+    "logo": "arxiv.svg",
+    "added": "2026-12-20",
+    "img": "cosmos-latent-action.jpg"
+  },
+  {
+    "id": "pear-go-task-rewards",
+    "cat": "hf",
+    "date": "2026-12-17",
+    "source": "arXiv",
+    "title": "机器人做完一步，哪些上下文可以丢掉？",
+    "title_en": "What can a robot forget after each step?",
+    "summary": "PEAR-Go 将演示拆成可验证的小任务，完成后清理旧图像和推理记录。",
+    "summary_en": "PEAR-Go breaks demonstrations into checkable steps and trims context as the robot progresses.",
+    "url": "https://arxiv.org/abs/2612.29072",
+    "report": "让机器人连续完成多步操作，如果只在最后打分，差一步成功和完全没进展可能得到相同的反馈。PEAR-Go 把演示拆成可独立检验的小任务，并给每轮推理留出一定额度，成功后只对超出额度的部分扣分。\n\n执行时，系统从上下文中删去已经完成的子任务所用的图像和推理内容。作者报告，在 LIBERO 上，推理词元成本降低 78%，成功率从 73.4% 提升到 76.5%。迁移到装配任务时，值得专门测试后续步骤还需要回看早期零件位置的情况。",
+    "report_en": "With only a final score, a robot that misses the last step may receive the same feedback as one that made no progress. PEAR-Go splits demonstrations into short tasks that can be checked individually. Each turn gets a reasoning allowance, with successful attempts penalized only for thinking beyond it.\n\nDuring execution, the system discards images and reasoning from completed subtasks. On LIBERO, the authors report a 78% reduction in inference token costs while success rose from 73.4% to 76.5%. Before transferring this approach to assembly, test sequences where a later operation depends on remembering the earlier location of a part.",
+    "logo": "arxiv.svg",
+    "added": "2026-12-20",
+    "img": "pear-go-task-rewards.jpg"
+  },
   {
     "id": "arc-agi-3d-goals",
     "cat": "hf",
@@ -1960,6 +2080,23 @@ window.NT_HUB_ITEMS = [
     report_en: "Alpamayo 2 Edge is a reasoning vision-language-action model NVIDIA released on Hugging Face on 10 November. It currently tops HF's trending robotics models with 81 likes, ships under OpenMDW-1.1, and targets in-vehicle deployment on DRIVE AGX Thor.\n\nThe Cosmos 3 Edge backbone has about 2.45B parameters (1.96B language model, 0.41B SigLIP2 vision encoder) plus a 0.2B diffusion action expert. Inputs are 22 frames from six cameras, a navigation instruction and about 2 s of ego-pose history; outputs are 64 waypoints from 0.1 to 6.4 s with Chain-of-Causation explanations. Training used about 115,000 hours of multi-camera driving video and about 3.7 million reasoning traces. Closed-loop AlpaSim tests on 875 scenarios give 15.15 km per at-fault incident; open-loop minADE_6 at 5 s is 0.52 m; LingoQA scores 75.2.\n\nOur take: a ~2B model aimed at in-vehicle silicon shows physical AI moving to edge inference. The card lists testing only on H100, so on-vehicle latency and power remain to be verified." },
 
   /* ---------------- 硕博留学 ---------------- */
+  {
+    "id": "leicester-evaporative-cooling",
+    "cat": "study",
+    "date": "2026-12-14",
+    "source": "University of Leicester",
+    "title": "莱斯特大学招博后，研究农产品节能冷却",
+    "title_en": "Leicester seeks a cooling researcher",
+    "summary": "结合台架实验、现场测试和计算建模，比较蒸发冷却方案。2027 年 1 月 7 日截止。",
+    "summary_en": "Combine lab tests, field trials and modeling for agricultural cooling. Apply by January 7, 2027.",
+    "url": "https://www.jobs.ac.uk/job/DTY656/research-associate-sustainable-cooling-technologies",
+    "report": "英国莱斯特大学工程学院招聘研究员，面向农产品与食品供应链，研究蒸发冷却、间接蒸发冷却及混合系统。工作包括实验室测试、现场调查和计算建模，比较不同方案的热性能、能效、经济性及环境影响。\n\n全职每周 37.5 小时，也考虑岗位分担。年薪 40,704 至 41,885 英镑，合同至 2027 年 12 月 31 日，申请截止到 2027 年 1 月 7 日。申请人应已获工程、能源系统、热科学等相关博士学位，或在到岗时接近完成。适合有制冷或传热传质研究经验、能用实验数据检验模型的申请者。",
+    "report_en": "The University of Leicester is recruiting a Research Associate to study evaporative, indirect evaporative and hybrid cooling for agriculture and food supply chains. The work combines laboratory tests, field investigations and computational modeling to assess thermal performance, energy efficiency, cost and environmental impact.\n\nThe position is 37.5 hours a week with job sharing considered. Annual pay is £40,704 to £41,885, prorated for part-time work. The contract runs through December 31, 2027. Apply by January 7, 2027. Candidates should hold or be nearing completion of a relevant PhD by the start date. Experience in refrigeration or heat and mass transfer, especially validating models against experiments, would be useful.",
+    "when": "英国莱斯特 · 固定期限",
+    "when_en": "Leicester, UK · Fixed term",
+    "deadline": "2027-01-07",
+    "added": "2026-12-20"
+  },
   {
     "id": "sheffield-baleen-filtration",
     "cat": "study",
@@ -2614,6 +2751,56 @@ window.NT_HUB_ITEMS = [
     logo: "ctf-for-science.svg" },
 
   /* ---------------- 实习与工作（jobs） ---------------- */
+  {
+    "id": "1x-neo-hand-load-tests",
+    "cat": "jobs",
+    "date": "2026-12-18",
+    "source": "1X",
+    "title": "1X 招测试工程师，验证机器人手部承载能力",
+    "title_en": "1X seeks a test engineer for NEO hands",
+    "summary": "从夹具设计到载荷测量，需要两年以上毕业后全职工程经验。",
+    "summary_en": "Design load fixtures and measure hand strength. Two years of full-time engineering work after graduation required.",
+    "url": "https://jobs.ashbyhq.com/1x/1932c050-c00f-434a-85a4-3076ec613ac4",
+    "report": "人形机器人公司 1X 在美国加州圣卡洛斯招聘现场测试工程师，为 NEO 机器人的手部设计承载结构与测试装置。工程师需要确定力如何通过零件和夹具传递，选择材料、布置传感器、采集数据，再判断变形或失效究竟来自手部结构还是测试装置。列出的薪酬范围为 15 万至 16.6 万美元。\n\n申请人需有机械、机电、机器人等相关本科学历或同等全职实践经验，并有毕业后至少两年全职工程经历。实习、学生团队和研究生科研不计入这两年。还要熟练使用三维 CAD，亲自设计制作过可控加载夹具，有力、应变或位移等测量经验。\n\n适合做过精密机构或夹爪试验的人。面试时可以带一张载荷路径图，说明如何排除夹具变形对测试结果的影响。",
+    "report_en": "Humanoid robotics company 1X is hiring an on-site Test Engineer in San Carlos, California, to design load-bearing structures and fixtures for NEO hands. The engineer will trace loads through components, select materials, instrument the rig and determine whether a failure came from the hand or the fixture. Listed compensation is $150,000 to $166,000.\n\nApplicants need a relevant engineering degree or equivalent hands-on experience and at least two years of full-time engineering work after graduation. Internships, student teams and graduate research do not count toward that minimum. Candidates must know 3D CAD and have personally designed, built and instrumented controlled-load fixtures.\n\nFor applicants with gripper or precision mechanism experience, a load path sketch can illustrate how they separated fixture deflection from deformation in the part.",
+    "when": "美国圣卡洛斯 · 现场",
+    "when_en": "San Carlos, CA · On site",
+    "logo": "1x.png",
+    "added": "2026-12-20"
+  },
+  {
+    "id": "figure-middleware-summer",
+    "cat": "jobs",
+    "date": "2026-12-16",
+    "source": "Figure",
+    "title": "Figure 暑期实习，负责机器人软件的启动与监控",
+    "title_en": "Figure summer internship in robot middleware",
+    "summary": "为真实机器人开发 Linux 系统服务与 C++ 操作工具，时薪 40 至 45 美元。",
+    "summary_en": "Develop Linux services and C++ tools for physical robots at $40 to $45 per hour.",
+    "url": "https://job-boards.greenhouse.io/figureai/jobs/4736967006",
+    "report": "人形机器人公司 Figure 在美国加州圣何塞招收 2027 年暑期中间件实习生。机器人开机时，软件模块需要按计划启动，运行中还要持续监控。实习生将参与设计和开发负责这些工作的系统服务，用 C++ 编写命令行或终端界面工具，补齐端到端测试并在实机上部署。时薪 40 至 45 美元。\n\n面向计算机科学、计算机工程及相关专业高年级学生或近期毕业生。招聘页同时写有一年内毕业的要求，实习时长一栏还留有示例文字，具体安排需向招聘方确认。要求熟练掌握现代 C++，熟悉 Python，深入理解 Linux。\n\n嵌入式或对时序敏感的系统开发经验是加分项。适合用一个实测案例说明模块异常退出时，如何定位故障并验证恢复流程。",
+    "report_en": "Humanoid robotics company Figure is recruiting a summer 2027 Middleware Intern in San Jose, California. The intern will help develop a service that starts, supervises and monitors robot software modules, build C++ command-line or terminal tools, write end-to-end tests and deploy the result on hardware. Pay is $40 to $45 an hour.\n\nThe listing mentions rising seniors and recent graduates in computing or related fields. It also specifies graduation within a year and leaves sample text in the duration field. Confirm timing with the recruiter. Modern C++, familiarity with Python and deep Linux knowledge are required.\n\nEmbedded or timing-sensitive projects are a plus. A good example would show how you diagnosed an unexpected process exit and verified recovery.",
+    "when": "美国圣何塞 · 2027 年暑期",
+    "when_en": "San Jose, CA · Summer 2027",
+    "logo": "figure.png",
+    "added": "2026-12-20"
+  },
+  {
+    "id": "tenstorrent-cpu-property-checks",
+    "cat": "jobs",
+    "date": "2026-12-16",
+    "source": "Tenstorrent",
+    "title": "Tenstorrent 招 RISC-V 处理器形式验证工程师",
+    "title_en": "Tenstorrent seeks CPU verification engineers",
+    "summary": "在奥斯汀或圣克拉拉混合办公，检查数据中心处理器规格与硬件实现。",
+    "summary_en": "Check specifications and RTL for a data center CPU in Austin or Santa Clara.",
+    "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5289249007",
+    "report": "AI 芯片公司 Tenstorrent 招聘数据中心 RISC-V 处理器形式验证工程师，可在美国奥斯汀或圣克拉拉混合办公。工作包括为处理器模块制定验证计划，编写断言、覆盖属性和连接检查，分析失败用例，并与设计团队一起定位规格或寄存器传输级代码中的逻辑问题。\n\n职位标题为 Staff，公司说明会根据面试确定职级，未列硬性学历和工作年限。要求具备数字逻辑与形式验证经验，熟悉 Verilog 或 SystemVerilog、SVA、脚本自动化及属性检查工具。招聘页给出的 10 万至 50 万美元是全公司工程师基本和浮动薪酬的合计范围，具体待遇按个人情况确定。\n\n适合做过处理器微架构验证的人。录用还需符合美方出口管制技术的访问条件，申请前应核对岗位说明。",
+    "report_en": "AI chip company Tenstorrent is hiring for formal verification of a data center RISC-V CPU, with hybrid work in Austin or Santa Clara. The engineer will plan block verification, write assertions, check coverage and connectivity, and investigate failures with designers to find logic errors in specifications or RTL.\n\nThe title says Staff, but leveling depends on interviews. No fixed degree or years of experience are listed. Candidates should know digital logic, formal methods, Verilog or SystemVerilog, SVA, scripting and property checking tools. The stated $100,000 to $500,000 range covers base and variable compensation across all company engineers. Individual offers vary.\n\nCPU microarchitecture verification experience is relevant. The posting also makes eligibility to access US export-controlled technology a condition of employment.",
+    "when": "美国奥斯汀或圣克拉拉 · 混合办公",
+    "when_en": "Austin or Santa Clara, US · Hybrid",
+    "added": "2026-12-20"
+  },
   {
     "id": "1x-humanoid-drivetrains",
     "cat": "jobs",
