@@ -13,8 +13,71 @@
 window.NT_HUB_ITEMS = [
   /* ---------------- 物理 AI 与先进计算（ai / compute） ---------------- */
   {
-    "id": "asu-robot-lab-handover",
+    "id": "sk-hbm-serving-efficiency",
     "top": 1,
+    "cat": "compute",
+    "date": "2026-12-17",
+    "source": "SK hynix",
+    "title": "同是 16 层 HBM，为什么要按负载选型？",
+    "title_en": "Choosing HBM for the workload",
+    "summary": "SK 海力士把器件模型接到推理仿真上，比较低延迟和高并发服务的能效。",
+    "summary_en": "SK hynix links device models to inference simulations to compare energy per token.",
+    "url": "https://news.skhynix.com/en/hbm-stco-in-iedm-2026/",
+    "report": "同一台推理服务器，给少数用户快速回复和同时处理大量请求，对内存的要求有何不同？SK 海力士与高校团队在 IEDM 介绍了一套仿真平台，从器件与电路特性出发，推算 16 层堆叠高带宽内存的系统表现。\n\n小批量、低延迟服务中，优化后的 AOS 3D DRAM 方案每焦耳处理的词元数较基线最多提升 22%。高并发时，更大容量能减少缓存来回搬运，AOS 3D FeRAM 的峰值达到基线的 2.3 倍。两组结果对应不同仿真工况，选型前先看实际请求的并发分布。",
+    "report_en": "Answering a few requests quickly and serving many users at once put different demands on memory. At IEDM, SK hynix and university researchers described a simulation platform that connects device and circuit characteristics to the performance of a 16-layer high-bandwidth memory stack in an inference server.\n\nFor small batches with tight latency requirements, an optimized AOS 3D DRAM design delivered up to 22% more tokens per joule than the baseline. With many concurrent users, extra capacity reduced cache transfers and AOS 3D FeRAM reached 2.3 times baseline efficiency. The two figures describe different simulated workloads. Check the distribution of concurrent requests before selecting a design.",
+    "added": "2026-12-21",
+    "img": "sk-hbm-serving-efficiency.jpg"
+  },
+  {
+    "id": "daicel-copper-insert-shock",
+    "top": 4,
+    "cat": "compute",
+    "date": "2026-12-16",
+    "source": "Daicel",
+    "title": "铜嵌件包得更薄，怎样经受冷热冲击？",
+    "title_en": "How thin can a molded wall go?",
+    "summary": "大赛璐公布液晶聚合物测试，分别比较薄壁充模能力与耐热冲击寿命。",
+    "summary_en": "Daicel reports separate tests for thin-wall flow and thermal shock around copper inserts.",
+    "url": "https://www.prnewswire.com/news-releases/daicel-corporation-hpps-sbu-develops-new-laperos-r-lcp-with-excellent-heat-shock-resistance-and-improved-productivity-for-insert-molded-components-302968709.html",
+    "report": "电机和功率模块里的金属嵌件要包上一层树脂。壁厚减小后，树脂能否填满狭长空间、反复冷热交替后零件是否开裂，都关系到成品可靠性。大赛璐为这类部件开发了新的 LAPEROS 液晶聚合物。\n\n据厂商测试，在厚度为 0.3 毫米的流动试验中，新材料的流动长度超过聚苯硫醚的三倍。另一项使用铜嵌件的试验显示，新材料耐热冲击寿命更长，但未给出寿命倍数。评估实际零件时，要分别验证充模和热循环表现，不能把三倍流长当成三倍寿命。",
+    "report_en": "Metal inserts in motors and power modules are often enclosed in resin. As walls get thinner, two questions matter. Can the resin reach the end of a narrow cavity, and will the part withstand repeated temperature changes? Daicel developed a new LAPEROS liquid crystal polymer for these applications.\n\nIn a 0.3 mm flow test, Daicel reports a flow length more than three times that of polyphenylene sulfide. A separate test with copper inserts found longer thermal shock life without specifying a multiplier. Check filling and thermal cycling separately on the actual component. The flow result cannot establish a lifetime ratio.",
+    "added": "2026-12-21",
+    "img": "daicel-copper-insert-shock.jpg"
+  },
+  {
+    "id": "kia-easy-swap-logistics",
+    "top": 2,
+    "cat": "ai",
+    "date": "2026-12-20",
+    "source": "Kia",
+    "title": "起亚把可换车身与物流机器人带到 CES",
+    "title_en": "Kia brings swappable bodies to CES",
+    "summary": "起亚计划展示全尺寸换装站，并介绍人形机器人 Atlas 的物流应用方向。",
+    "summary_en": "A full-size swap station and plans for Atlas in logistics are on the CES agenda.",
+    "url": "https://www.prnewswire.com/news-releases/kia-to-unveil-vision-for-future-mobility-at-ces-2027-302972204.html",
+    "report": "同一个车辆底盘，换上不同的上部车身，就能在载客和运货之间切换。起亚宣布将在拉斯维加斯 CES 2027 展示全尺寸 Easy Swap 换装站，并介绍人形机器人 Atlas 在物流环节的部署方向。公众展期为 1 月 6 日至 9 日。\n\n从演示走向物流现场，值得观察的是换装之后的交接。车身变了，舱门位置、地板高度和机器人抓取货物的可达范围也可能变化。比较方案时，可以从车辆进站一直计时到第一件货物完成装卸，把重新定位和等待的时间也算进去。",
+    "report_en": "Kia plans to show how a single vehicle platform could switch between passengers and freight by replacing the upper body. Its CES 2027 exhibit in Las Vegas will feature a full-size Easy Swap station. Kia will also discuss plans for the Atlas humanoid in logistics. The public exhibition runs January 6–9.\n\nThe handoff after a swap deserves attention. A different body may change the door position, floor height and how far a robot can reach inside. A useful comparison would time the entire process from arrival at the station until the first item is loaded or unloaded, including any waiting and realignment.",
+    "added": "2026-12-21",
+    "img": "kia-easy-swap-logistics.jpg"
+  },
+  {
+    "id": "asu-factory-ai-scheduling",
+    "top": 3,
+    "cat": "ai",
+    "date": "2026-12-18",
+    "source": "Arizona State University",
+    "title": "产线质检，推理再快也要等图像传完",
+    "title_en": "When factory inspection has to wait",
+    "summary": "FACTORY-AI 研究如何让传感、无线传输与计算共同满足产线节拍。",
+    "summary_en": "FACTORY-AI studies how to coordinate sensing, wireless traffic and computing on a production line.",
+    "url": "https://news.asu.edu/20261218-science-and-technology-keeping-future-factories-sync",
+    "report": "相机拍到缺陷时，零件还在检测工位。等图像传到服务器、模型给出判断，零件可能已经进入下一道工序。亚利桑那州立大学与克莱姆森大学的 FACTORY-AI 项目计划根据任务的紧迫程度，一起调配传感、无线通信和计算资源。\n\n亚利桑那州立大学的 PROTON 测试平台有 2000 台可编程无线设备，可用来模拟多台机器争用网络的情况。这个项目仍在研究阶段。评估效果时，可以从拍摄开始计时，统计在零件离开前返回判断的比例，看网络拥堵时还有多少结果赶得上。",
+    "report_en": "A camera captures a defect while the part is still at the inspection station. By the time the image reaches a server and a model returns a decision, the part may have moved on. Arizona State University and Clemson University plan to coordinate sensing, wireless communication and computing according to task urgency in their FACTORY-AI project.\n\nASU’s PROTON testbed has 2,000 programmable wireless devices to emulate competing traffic. The project is still under development. A useful metric would be the fraction of decisions returned before the part leaves the station, measured from image capture and compared across congestion levels.",
+    "added": "2026-12-21",
+    "img": "asu-factory-ai-scheduling.jpg"
+  },
+  {
+    "id": "asu-robot-lab-handover",
     "cat": "ai",
     "date": "2026-12-18",
     "source": "Arizona State University",
@@ -30,7 +93,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "tufts-march-footholds",
-    "top": 2,
     "cat": "ai",
     "date": "2026-12-17",
     "source": "Tufts University",
@@ -249,7 +311,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "frontier-plasma-heat-loss",
-    "top": 4,
     "cat": "compute",
     "date": "2026-12-15",
     "source": "Oak Ridge National Laboratory",
@@ -265,7 +326,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "asu-virtual-fab-course",
-    "top": 5,
     "cat": "compute",
     "date": "2026-12-15",
     "source": "Lam Research",
@@ -1127,6 +1187,22 @@ window.NT_HUB_ITEMS = [
 
   /* ---------------- 开源工具（oss） ---------------- */
   {
+    "id": "pytorch-216-torchscript",
+    "cat": "oss",
+    "date": "2026-12-17",
+    "source": "PyTorch",
+    "title": "升级 PyTorch 2.16，先检查旧模型怎么加载",
+    "title_en": "PyTorch 2.16 removes TorchScript APIs",
+    "summary": "旧版 TorchScript 接口会报错，部署前要同时核对模型导出和服务加载流程。",
+    "summary_en": "Legacy TorchScript calls now fail. Check both export scripts and serving code.",
+    "url": "https://github.com/pytorch/pytorch/releases/tag/v2.16.0",
+    "report": "根据 PyTorch 2.16.0 发布说明，已经弃用的 TorchScript 前端接口被移除。调用 torch.jit.script、trace、load 或 save 等相关接口会报错，使用 torch.load 读取 TorchScript 归档也受影响。\n\n训练脚本能跑完，部署环节仍可能卡在旧模型文件上。升级前可以从线上服务的加载入口往回查，确认模型由哪个版本和脚本导出。发布说明列出了 torch.export、torch.compile 和 ExecuTorch 等选择。迁移后用相同输入比较输出误差，再测试实际部署环境里的冷启动时间。",
+    "report_en": "PyTorch 2.16.0 removes deprecated TorchScript front-end APIs. Calls to functions such as torch.jit.script, trace, load and save in the JIT interface now raise errors. Loading a TorchScript archive through torch.load is also affected.\n\nA training run may finish successfully while a deployment still fails on an old model file. Before upgrading, trace the serving application’s loader back to the export script and framework version that created the archive. The release notes point to torch.export, torch.compile and ExecuTorch for different use cases. After migration, compare outputs on identical inputs and measure cold start time in the target environment.",
+    "logo": "github.png",
+    "added": "2026-12-21",
+    "img": "pytorch-216-torchscript.jpg"
+  },
+  {
     "id": "te-222-sparse-attention",
     "cat": "oss",
     "date": "2026-12-18",
@@ -1522,8 +1598,40 @@ window.NT_HUB_ITEMS = [
 
   /* ---------------- 论文与模型（hf） ---------------- */
   {
+    "id": "flint-physical-puzzles",
+    "top": 5,
+    "cat": "hf",
+    "date": "2026-12-17",
+    "source": "arXiv",
+    "title": "没有任务说明，智能体能自己找出目标吗？",
+    "title_en": "Can an agent infer the goal from a room?",
+    "summary": "Flint 用 283 道三维物理谜题，考察智能体如何看懂陌生环境并动手解题。",
+    "summary_en": "Flint tests how agents explore and solve 283 physical puzzles from a first-person view.",
+    "url": "https://arxiv.org/abs/2612.29393",
+    "report": "走进陌生房间，眼前有杠杆、重物和可以移动的装置，却没人说明要做什么。Flint 把这种情境做成 283 道三维物理谜题。智能体只看第一视角画面，需要从布局判断目标，再操作场景中的机关。\n\n作者报告，Gemini 4 Neon 在这套测试中的解题率为 98.1%，人类测试者平均为 92.9%。这组成绩衡量的是特定虚拟环境中的解题能力。用它筛选机器人控制方案时，值得把猜错目标和执行失败分开统计，实物接触与摩擦造成的偏差还得另测。",
+    "report_en": "Imagine entering a room with levers, weights and movable mechanisms but no instructions. Flint presents 283 physical puzzles in immersive three-dimensional environments. An agent sees only a first-person view, infers the objective from the layout and then operates the mechanisms to solve the puzzle.\n\nThe authors report a 98.1% solve rate for Gemini 4 Neon and an average of 92.9% for human testers. These scores measure problem solving in a specific virtual setting. When screening approaches for robotics, separate failures to identify the goal from failures to execute a plan. Contact and friction on real objects still need their own tests.",
+    "logo": "arxiv.svg",
+    "added": "2026-12-21",
+    "img": "flint-physical-puzzles.jpg"
+  },
+  {
+    "id": "roboforcing-action-video",
+    "cat": "hf",
+    "date": "2026-12-17",
+    "source": "arXiv",
+    "title": "人的手和机械夹爪，怎样共用动作数据？",
+    "title_en": "A common motion signal for hands and grippers",
+    "summary": "RoboForcing 将手和夹爪的关键点投到图像平面，用二维轨迹引导视频预测。",
+    "summary_en": "RoboForcing projects keypoints into the camera view to guide video prediction.",
+    "url": "https://arxiv.org/abs/2612.28590",
+    "report": "人手和机械夹爪的关节不同，相机位置也不固定。RoboForcing 利用每一帧的相机位姿，把手和夹爪的关键点投到图像平面，用二维轨迹描述动作。这样，同一个视频预测模型就能从人和机器人的操作录像中学习。\n\n团队使用了 7227 小时视频。在 99 个留出的测试案例上，蒸馏后的四步生成器比四十步教师模型的峰值信噪比中位提升 0.45 分贝。这个指标比较的是预测画面。若用模型评估抓取，还应检查夹爪到达物体的时刻和接触位置是否对得上。",
+    "report_en": "Human hands and robot grippers have different joints, and cameras move between demonstrations. RoboForcing uses the camera pose at each frame to project hand and gripper keypoints onto the image plane. The resulting two-dimensional trajectories give a video prediction model a common action signal across human and robot recordings.\n\nThe team trained on 7,227 hours of video. Over 99 held-out cases, its distilled four-step generator improved peak signal-to-noise ratio by a median 0.45 dB over the forty-step teacher. That metric compares images. For grasp evaluation, also check whether the predicted time and location of contact agree with the observed motion.",
+    "logo": "arxiv.svg",
+    "added": "2026-12-21",
+    "img": "roboforcing-action-video.jpg"
+  },
+  {
     "id": "cosmos-latent-action",
-    "top": 3,
     "cat": "hf",
     "date": "2026-12-15",
     "source": "arXiv",
@@ -2081,6 +2189,23 @@ window.NT_HUB_ITEMS = [
 
   /* ---------------- 硕博留学 ---------------- */
   {
+    "id": "aarhus-multiphase-models",
+    "cat": "study",
+    "date": "2026-12-18",
+    "source": "Aarhus University",
+    "title": "奥胡斯大学招多相流 CFD 与数据建模博后",
+    "title_en": "Aarhus postdoc in multiphase CFD",
+    "summary": "丹麦两年期全职岗位，研究物理模型与数据驱动方法的结合，2027 年 1 月 31 日截止。",
+    "summary_en": "A two-year position in Denmark combining physical modeling with data-driven methods. Apply by January 31, 2027.",
+    "url": "https://www.jobs.ac.uk/job/DUA456/postdoc-in-multiphase-cfd-and-physics-integrated-data-driven-modelling-for-co-to-protein-bioreactors",
+    "report": "丹麦奥胡斯大学机械与生产工程系招聘多相流计算流体力学博士后，研究对象为二氧化碳制蛋白项目的中试设备。课题涉及物理仿真、降阶模型与数字孪生，关注预测精度与计算耗时之间的取舍。\n\n全职合同为期两年，计划于 2027 年 4 月 1 日或之后尽早到岗。申请人须取得机械工程、化学工程、应用物理、计算工程或相关博士学位，有流体力学、数值模拟和科学编程经验，能用英语开展研究交流。公告没有列出具体薪资金额，申请截止到 2027 年 1 月 31 日。",
+    "report_en": "The Department of Mechanical and Production Engineering at Aarhus University in Denmark is recruiting a postdoctoral researcher in multiphase computational fluid dynamics. The research concerns a pilot facility for a carbon dioxide to protein project. It spans physics-based simulation, reduced-order models and digital twins, with an emphasis on the trade-off between predictive accuracy and computing time.\n\nThe full-time appointment lasts two years, starting April 1, 2027 or as soon as possible thereafter. Candidates need a relevant PhD, experience in fluid mechanics, numerical modeling and scientific programming, and strong English communication skills. The advertisement gives no specific salary figure. Applications close January 31, 2027.",
+    "when": "丹麦奥胡斯 · 两年",
+    "when_en": "Aarhus, Denmark · Two years",
+    "deadline": "2027-01-31",
+    "added": "2026-12-21"
+  },
+  {
     "id": "leicester-evaporative-cooling",
     "cat": "study",
     "date": "2026-12-14",
@@ -2343,6 +2468,24 @@ window.NT_HUB_ITEMS = [
     logo: "cwru.svg" },
 
   /* ---------------- 会议与竞赛 ---------------- */
+  {
+    "id": "xian-amna-chip-systems",
+    "cat": "contest",
+    "date": "2026-12-18",
+    "source": "西安邮电大学",
+    "title": "西安 AMNA 会议将讨论芯片封装与系统集成",
+    "title_en": "AMNA in Xi’an covers chip packaging",
+    "summary": "2027 年 1 月 15 至 17 日举行，全文投稿已截止，参会注册截止到 1 月 7 日。",
+    "summary_en": "The meeting runs January 15–17, 2027. Paper submissions have closed. Register by January 7.",
+    "url": "https://dianxin.xupt.edu.cn/info/1159/6173.htm",
+    "report": "西安邮电大学主办的第六届算法、微芯片与网络应用国际会议将于 2027 年 1 月 15 至 17 日在西安举行。微芯片方向涉及芯片封装与系统集成、硅光子异质集成、高速收发接口和电路仿真。暂定 1 月 16 日上午为主讲报告，下午为口头报告。\n\n会议官网列出的全文提交日期为 2026 年 12 月 18 日，已经过去。参会注册截止到 2027 年 1 月 7 日，校方通知列出的仅参会费用为每人 1200 元。做封装和互连的读者可以关注后续会议手册，确认报告时间和具体议题。",
+    "report_en": "Xi’an University of Posts and Telecommunications will host the sixth International Conference on Algorithms, Microchips and Network Applications in Xi’an on January 15–17, 2027. Topics include chip packaging and system integration, heterogeneous silicon photonics, high-speed transceivers and circuit simulation. The provisional program places invited talks on the morning of January 16 and oral presentations that afternoon.\n\nThe conference site lists December 18, 2026 as the full paper deadline, which has passed. Registration closes on January 7, 2027. The university lists an attendance-only fee of RMB 1,200 per person. Check the final program for individual talks on packaging and interconnects.",
+    "source_en": "Xi’an University of Posts and Telecommunications",
+    "when": "2027 年 1 月 15–17 日 · 西安",
+    "when_en": "January 15–17, 2027 · Xi’an",
+    "deadline": "2027-01-07",
+    "added": "2026-12-21"
+  },
   {
     "id": "ccf-agent-decisions",
     "cat": "contest",
@@ -2751,6 +2894,57 @@ window.NT_HUB_ITEMS = [
     logo: "ctf-for-science.svg" },
 
   /* ---------------- 实习与工作（jobs） ---------------- */
+  {
+    "id": "1x-sensor-production",
+    "cat": "jobs",
+    "date": "2026-12-20",
+    "source": "1X",
+    "title": "1X 招高级传感器工程师，负责触觉传感器量产",
+    "title_en": "1X hires for tactile sensor production",
+    "summary": "把 NEO 手部传感器从实验台带到产线，要求五年以上硬件经验。",
+    "summary_en": "Take NEO hand sensors from the bench to production. Five years of hardware experience required.",
+    "url": "https://jobs.ashbyhq.com/1x/cb95cb1a-ad9a-4446-bb32-c35d7acc1896",
+    "report": "人形机器人公司 1X 在美国加州圣卡洛斯招聘高级传感器工程师，现场办公。团队负责 NEO 手部触觉传感器。工程师需要定义性能测试方法，制定产线的测试项目和合格限值，并分析循环寿命、环境和磨损试验中的失效原因。年薪为 18.9 万至 24.7 万美元，另有股权。\n\n岗位要求电气、机械、机电一体化或相关专业本科学历，至少五年硬件工程经验，参与过至少一款产品从原型到量产的全过程。还要能在台架上调试传感器和读出电路，熟悉测量系统重复性与再现性分析、过程能力和实验设计。\n\n适合有传感器量产经验的申请人。可以准备一次产线误判的案例，讲清楚怎样区分工件差异和测量系统本身的波动。",
+    "report_en": "Humanoid robot company 1X is hiring a Senior Sensor Engineer on site in San Carlos, California. The team develops tactile sensors for NEO hands. The engineer will define characterization methods and production test limits and investigate failures in cycle life, environmental and wear testing. The listed salary is $189,000 to $247,000 plus equity.\n\nApplicants need a relevant engineering degree, at least five years in hardware and experience taking a product from prototype to volume production. The role requires debugging sensors and readout electronics on a bench, gauge repeatability and reproducibility studies, process capability analysis and experimental design.\n\nA useful interview example would explain how you separated variation in the measurement system from differences between parts after a production test rejected good units.",
+    "when": "美国圣卡洛斯 · 现场",
+    "when_en": "San Carlos, CA · On site",
+    "logo": "1x.png",
+    "added": "2026-12-21"
+  },
+  {
+    "id": "1x-world-model-data",
+    "cat": "jobs",
+    "date": "2026-12-20",
+    "source": "1X",
+    "title": "1X 世界模型实验室招数据平台工程师",
+    "title_en": "1X seeks a world model data engineer",
+    "summary": "负责从机器人日志上传到分布式训练的数据处理，要求五年以上多模态平台经验。",
+    "summary_en": "Build the data path from robot logs to distributed training. Five years of experience required.",
+    "url": "https://jobs.ashbyhq.com/1x/dde9aabc-bfed-4e12-b339-376458dca50e",
+    "report": "人形机器人公司 1X 的世界模型实验室在美国加州圣卡洛斯招聘软件工程师，现场办公。团队要把 NEO 的运行日志和大规模视频整理成训练数据。工作包括上传、存储、切分、自动标注、筛选和版本管理，还要开发流式数据加载器，让多台机器上的训练进程及时拿到样本。基本年薪为 20 万至 27.5 万美元，另有股权。\n\n岗位要求至少五年大规模多模态机器学习数据平台经验，能设计高性能分布式数据加载器，熟悉分布式处理、工作流调度和生产环境下的 Python 开发。招聘页未列出硬性学历门槛。\n\n适合做过大规模视频训练的人。准备项目时，可以用一段训练记录解释 GPU 为什么等待数据，以及怎样验证改动确实缩短了等待时间。",
+    "report_en": "The World Model Lab at humanoid robotics company 1X is hiring an on-site software engineer in San Carlos, California. The team turns NEO logs and large video collections into training data. Responsibilities span uploads, storage, chunking, automated annotation, filtering, dataset versioning and streaming loaders for distributed training. Base pay is $200,000 to $275,000 plus equity.\n\nThe role requires at least five years building large multimodal machine learning data platforms, experience designing distributed loaders, familiarity with data processing and workflow orchestration, and production Python skills. The posting gives no fixed degree requirement.\n\nCandidates with video training experience could use a training trace to explain why GPUs waited for data and how they verified that a change shortened the wait.",
+    "when": "美国圣卡洛斯 · 现场",
+    "when_en": "San Carlos, CA · On site",
+    "logo": "1x.png",
+    "added": "2026-12-21"
+  },
+  {
+    "id": "figure-build-infrastructure",
+    "cat": "jobs",
+    "date": "2026-12-16",
+    "source": "Figure",
+    "title": "Figure 暑期实习，给机器人团队做构建工具",
+    "title_en": "Figure summer internship in build systems",
+    "summary": "2027 年暑期在圣何塞总部工作至少 10 周，时薪 40 至 45 美元。",
+    "summary_en": "Spend at least ten weeks at Figure headquarters in summer 2027. Pay is $40 to $45 an hour.",
+    "url": "https://job-boards.greenhouse.io/figureai/jobs/4736955006",
+    "report": "人形机器人公司 Figure 在美国加州圣何塞招募 2027 年暑期开发效率实习生。工作是为固件、嵌入式、中间件和机器学习团队改进软件构建与部署流程，参与开发环境设计，并为构建平台编写前端和后端工具。需要在总部工作至少 10 周，时薪为 40 至 45 美元。\n\n岗位面向计算机科学、计算机工程等相关专业的高年级学生或近期毕业生，招聘页另列出一年内毕业的条件。要求熟悉 Linux 网络、存储、进程和容器，至少熟练掌握 Go、Rust、C++ 或 Python 中的一种。\n\n做过分布式系统、构建缓存或 Bazel 项目会有优势。可以用同一份代码对比首次构建和增量构建时间，解释哪些重复工作被省掉了。",
+    "report_en": "Humanoid robotics company Figure is recruiting a Developer Productivity Intern in San Jose, California, for summer 2027. The intern will improve build and deployment infrastructure, design development environments and write front-end and back-end tools for firmware, embedded, middleware and machine learning teams. The internship requires at least ten weeks at headquarters and pays $40 to $45 an hour.\n\nThe posting mentions rising seniors and recent graduates in computing fields and specifies graduation within a year. Candidates should know Linux networking, storage, processes and containers and be proficient in Go, Rust, C++ or Python.\n\nDistributed systems, build caching and Bazel projects are useful. Compare clean and incremental build times on the same codebase and explain which repeated work you eliminated.",
+    "when": "美国圣何塞 · 2027 年暑期",
+    "when_en": "San Jose, CA · Summer 2027",
+    "logo": "figure.png",
+    "added": "2026-12-21"
+  },
   {
     "id": "1x-neo-hand-load-tests",
     "cat": "jobs",
