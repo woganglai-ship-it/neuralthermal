@@ -13,8 +13,69 @@
 window.NT_HUB_ITEMS = [
   /* ---------------- 物理 AI 与先进计算（ai / compute） ---------------- */
   {
-    "id": "sk-hbm-serving-efficiency",
+    "id": "longsys-lpdimm-power",
     "top": 1,
+    "cat": "compute",
+    "date": "2026-12-21",
+    "source": "Longsys",
+    "title": "可插拔低功耗内存，省下的电怎么算？",
+    "title_en": "How much power does a pluggable LPDDR save?",
+    "summary": "江波龙公布 LPDIMM 对比测试，理解约 60% 的降幅要先看模组配置。",
+    "summary_en": "Longsys reports a roughly 60% power reduction in a specific memory comparison.",
+    "url": "https://www.prnewswire.com/news-releases/just-one-dram-chip-is-enough-longsys-launches-its-first-lpdimm-bringing-low-power-high-bandwidth-memory-to-edge-ai-devices-302972860.html",
+    "report": "江波龙推出可插拔的 LPDDR5/5X 内存模组 LPDIMM，单条容量为 8 至 32 GB。它沿用 SODIMM 的机械接口，但主板引脚映射和 BIOS 需要适配，旧电脑有同形插槽也未必能换装。\n\n在同一处理器平台、双通道 32 GB 配置下，厂商对比了 6400 MT/s 的 LPDIMM 和 5600 MT/s 的 DDR5 SODIMM，前者运行功耗约低 60%。这个数字针对内存。要估算边缘推理设备能缩小多少散热器，还得在相同任务吞吐量下测整机功耗和模组热点温度。",
+    "report_en": "Longsys introduced LPDIMM, a pluggable LPDDR5/5X module with capacities from 8 to 32 GB. It uses a SODIMM-compatible mechanical interface but needs motherboard pin mapping and BIOS support. A matching socket alone does not ensure compatibility.\n\nOn the same processor platform with 32 GB in two channels, Longsys compared a 6,400 MT/s LPDIMM against a 5,600 MT/s DDR5 SODIMM. The company reports roughly 60% lower operating power for the memory. To estimate whether an edge inference system can use a smaller heat sink, measure whole-system power and the hottest point on the module at equal task throughput.",
+    "added": "2026-12-22",
+    "img": "longsys-lpdimm-power.jpg"
+  },
+  {
+    "id": "sunon-exascale-b300",
+    "cat": "compute",
+    "date": "2026-12-21",
+    "source": "Exascale Labs",
+    "title": "96 块 B300 GPU，如何用来验证散热方案？",
+    "title_en": "Cooling tests planned for a 96-GPU cluster",
+    "summary": "SUNON 与 Exascale 计划评估风冷和液冷，设备已到场，测试结果尚未公布。",
+    "summary_en": "SUNON and Exascale plan cooling evaluations. The hardware has arrived and testing is pending.",
+    "url": "https://rss.globenewswire.com/news-release/2026/12/21/3425145/0/en/exascale-and-sunon-establish-partner-owned-model-with-8-2-million-nvidia-b300-cluster-contract.html",
+    "report": "Exascale 披露，SUNON 购入的 12 台 NVIDIA HGX B300 服务器共配备 96 块 GPU。硬件由 SUNON 持有，Exascale 负责部署和运营。公告发布时，设备已抵达美国一座数据中心，仍需安装和测试。\n\n双方计划结合 AI 工作负载评估散热系统，候选技术包括风冷和液冷。要让对比有参考价值，可以先固定任务和环境条件，再同步记录最热 GPU 的温度、完成任务所需时间及冷却设备耗电。即使峰值温度相同，两套系统完成同样工作消耗的电量也可能不同。",
+    "report_en": "Exascale says SUNON purchased 12 NVIDIA HGX B300 servers with 96 GPUs in total. SUNON owns the equipment and Exascale will deploy and operate it. At the time of the announcement, the equipment had arrived at a US data center and still needed installation and testing.\n\nThe partners plan to evaluate cooling under AI workloads and may include both air and liquid cooling. A useful comparison would hold the job and ambient conditions constant while recording the hottest GPU temperature, job duration and energy used by cooling equipment. Even at identical peak temperatures, two systems can consume different amounts of electricity to finish the same work.",
+    "added": "2026-12-22"
+  },
+  {
+    "id": "changsha-z01-results",
+    "top": 2,
+    "cat": "ai",
+    "date": "2026-12-21",
+    "source": "Zoomlion",
+    "title": "同款机器人上场，长沙邀请赛谁赢了？",
+    "title_en": "Who won with identical humanoids?",
+    "summary": "湖南大学和湖南师范大学分获工业、家庭服务项目冠军，巴西队伍包揽两项足球冠军。",
+    "summary_en": "Teams from Hunan won industry and home service events. Brazilian teams won both soccer formats.",
+    "url": "https://www.prnewswire.com/news-releases/all-12-teams-use-zoomlions-z01-humanoid-robots-and-robotops-at-robocup-asia-pacific-changsha-invitational-2026-302972724.html",
+    "report": "12 月 20 日结束的 RoboCup 亚太长沙邀请赛上，12 支队伍使用同款 Z01 人形机器人和 RobotOps 平台。巴西队伍赢下三人制和五人制足球赛。湖南大学拿下工业项目冠军，湖南师范大学赢得家庭服务项目。\n\n工业项目要求机器人绕过障碍、识别工件、口头报告类别，再完成分拣。足球场上的难题则包括身体碰撞和连续摔倒后重新站起。硬件相同，比较控制策略就有了共同起点。复盘时，除了看总分，还可以分开看识别出错次数和跌倒后的恢复时间。",
+    "report_en": "All 12 teams at the RoboCup Asia-Pacific Changsha Invitational used Z01 humanoids and the RobotOps platform. The event ended on December 20. Brazilian teams won both three-a-side and five-a-side soccer. Hunan University won the industrial event and Hunan Normal University took the home service title.\n\nIndustrial robots had to avoid obstacles, identify parts, announce their categories and sort them. Soccer tested physical contact and repeated recovery after falls. Common hardware gives teams a useful starting point for comparing control strategies. Alongside overall scores, a replay analysis could track recognition errors and the time it took to stand up again.",
+    "added": "2026-12-22",
+    "img": "changsha-z01-results.jpg"
+  },
+  {
+    "id": "ffr-education-robots",
+    "top": 4,
+    "cat": "ai",
+    "date": "2026-12-21",
+    "source": "FF EAI Robotics",
+    "title": "机器人进职校，怎样判断学生学会了？",
+    "title_en": "What can students learn with two robots?",
+    "summary": "FFR 向加州一处职业教育中心交付两款机器人，并预告 CES 教育演示。",
+    "summary_en": "FFR reports a delivery to a California career education center and previews its CES plans.",
+    "url": "https://www.prnewswire.com/news-releases/ff-eai-robotics-ffr-to-attend-at-ces-2027-with-major-launches-including-education-brain-physical-ai-protoken-shared-cloud-and-robot-world-3-0--302972462.html",
+    "report": "FF EAI Robotics 宣布向美国加州一个公立学区的职业教育中心交付 Aegis EDU 和 Navi 机器人。公司还计划在 2027 年 1 月 4 日的 CES 媒体日介绍教育产品，1 月 6 至 9 日在展会现场演示并举办研讨活动。\n\n教育机器人能否帮助学生理解控制系统，可以用一次迁移任务来检验。比如让学生先完成定点取物，再改变物体位置和光照。观察学生能否从日志中区分识别偏差、定位误差和动作失败，比反复播放同一段成功演示更能说明学到了什么。",
+    "report_en": "FF EAI Robotics says it delivered Aegis EDU and Navi robots to a career education center in a California public school district. The company plans to present education products on CES media day on January 4, 2027, followed by demonstrations and seminars from January 6 to 9.\n\nOne way to evaluate a teaching robot is to change a task after students get it working. Start with a pick from a fixed location, then move the object and change the lighting. Ask students to use logs to distinguish recognition errors from localization or motion failures. Their diagnosis reveals what they can transfer to a new setup.",
+    "added": "2026-12-22",
+    "img": "ffr-education-robots.jpg"
+  },
+  {
+    "id": "sk-hbm-serving-efficiency",
     "cat": "compute",
     "date": "2026-12-17",
     "source": "SK hynix",
@@ -30,7 +91,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "daicel-copper-insert-shock",
-    "top": 4,
     "cat": "compute",
     "date": "2026-12-16",
     "source": "Daicel",
@@ -46,7 +106,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "kia-easy-swap-logistics",
-    "top": 2,
     "cat": "ai",
     "date": "2026-12-20",
     "source": "Kia",
@@ -62,7 +121,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "asu-factory-ai-scheduling",
-    "top": 3,
     "cat": "ai",
     "date": "2026-12-18",
     "source": "Arizona State University",
@@ -180,6 +238,7 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "superheat-i2c-water",
+    "top": 5,
     "cat": "compute",
     "date": "2026-12-17",
     "source": "Superheat",
@@ -1187,6 +1246,22 @@ window.NT_HUB_ITEMS = [
 
   /* ---------------- 开源工具（oss） ---------------- */
   {
+    "id": "supervision-slice-keypoints",
+    "cat": "oss",
+    "date": "2026-12-18",
+    "source": "Roboflow",
+    "title": "把大图切开检测，关键点为何错位？",
+    "title_en": "Fixing keypoints in tiled image detection",
+    "summary": "Supervision 0.34.1 修正切片坐标、检测框顺序和精度评估的边界问题。",
+    "summary_en": "Supervision fixes tile coordinates, detection ordering and evaluation at the IoU threshold.",
+    "url": "https://github.com/roboflow/supervision/releases/tag/0.34.1",
+    "report": "检测大幅图像中的小零件时，常先分块推理，再把结果拼回原图。若角点还在切片坐标系里，检测框可能位置正确，角点却偏到画面另一侧。Supervision 0.34.1 修复了切片推理中的关键点和扁平格式旋转框坐标转换问题。\n\n这个版本也让平滑后的检测结果保持输入顺序，并把交并比恰好等于阈值的预测计为匹配。升级后，可以拿一张零件跨越分块边界的旧图重新推理，核对坐标与标签。如果评估分数变化，还要检查有多少样本刚好落在阈值上。",
+    "report_en": "Small parts in large images are often detected by processing tiles and mapping results back to the original image. A box can appear in the correct place while its keypoints remain in local tile coordinates. Supervision 0.34.1 corrects the mapping of keypoints and flattened oriented boxes in sliced inference.\n\nThe release also preserves input order after smoothing and counts a prediction as a match when its intersection over union exactly equals the evaluation threshold. Rerun an image with a part crossing a tile boundary and check coordinates and labels. If scores change, count predictions that land exactly on the threshold.",
+    "logo": "github.png",
+    "added": "2026-12-22",
+    "img": "supervision-slice-keypoints.jpg"
+  },
+  {
     "id": "pytorch-216-torchscript",
     "cat": "oss",
     "date": "2026-12-17",
@@ -1598,8 +1673,40 @@ window.NT_HUB_ITEMS = [
 
   /* ---------------- 论文与模型（hf） ---------------- */
   {
+    "id": "primepcb-physical-checks",
+    "top": 3,
+    "cat": "hf",
+    "date": "2026-12-18",
+    "source": "arXiv",
+    "title": "AI 画的电路板，布完线就能装进机壳吗？",
+    "title_en": "Will an AI-designed board fit the case?",
+    "summary": "PrimePCB 同时检查制造、电气、装配与布局质量，16 个系统的试验总通过率为 17.2%。",
+    "summary_en": "PrimePCB tests manufacturing, electrical behavior, fit and layout. Across 16 systems, 17.2% of trials passed.",
+    "url": "https://arxiv.org/abs/2612.31262",
+    "report": "把真实开源电路板上的元件打乱、移除走线，再让智能体从头布局布线。PrimePCB 要求设计同时通过制造规则、电气仿真、三维装配和布局质量四项检查。研究团队测试了 16 个系统，全部试验的总体通过率为 17.2%。\n\n即使只看通过二维制造规则检查的设计，仍有 44.1% 出现严重的物理规则问题。例如，走线可能切断高频信号的回流路径，元件也可能占据连接器所需的空间。评估自动布线工具时，保留机壳和连接器模型，才能查出平面图里容易漏掉的干涉。",
+    "report_en": "PrimePCB takes real open hardware boards, scrambles component positions and removes routes. Agents start placement and routing from scratch. Each design has to pass manufacturing checks, electrical simulation, three-dimensional enclosure fit and layout quality review. Across 16 systems, 17.2% of trials passed all four checks.\n\nEven among submissions that cleared two-dimensional manufacturing rules, 44.1% had serious physical violations. Routes could interrupt high-frequency return paths, or components could occupy space needed by connectors. Keeping the enclosure and connector models in a routing benchmark helps expose interference that can be difficult to spot on a flat drawing.",
+    "logo": "arxiv.svg",
+    "added": "2026-12-22",
+    "img": "primepcb-physical-checks.jpg"
+  },
+  {
+    "id": "delta3r-streaming-geometry",
+    "cat": "hf",
+    "date": "2026-12-18",
+    "source": "arXiv",
+    "title": "视频越拍越长，三维重建要记住多少帧？",
+    "title_en": "How much history does 3D mapping need?",
+    "summary": "Delta3R 用固定大小的状态保存长期几何线索，配合滑动窗口追踪局部变化。",
+    "summary_en": "Delta3R combines fixed-size memory with a sliding window for local matches.",
+    "url": "https://arxiv.org/abs/2612.31363",
+    "report": "相机沿街道前进，画面里的物体不断变化。在线三维重建既要跟住相邻帧之间的细节，也要保留更早看到的空间关系。Delta3R 把每帧的视觉信息一起写入固定大小的记忆状态，再用滑动窗口寻找近邻画面的对应点。\n\n作者报告，相比逐个词元更新的 KDA 实现，新方法将相关模块的峰值显存降低约 40%。这项测量只覆盖该模块。判断能否部署到移动机器人上，还要让完整系统跑一段长视频，同时记录每帧耗时、总显存和累计轨迹误差。",
+    "report_en": "As a camera moves down a street, online 3D reconstruction has to track local detail while retaining spatial evidence from earlier views. Delta3R updates a fixed-size memory with all visual tokens from each frame together. A sliding window helps match points between nearby views.\n\nThe authors report approximately 40% lower peak memory for the relevant module compared with a token-wise KDA implementation. The measurement covers that module alone. To assess deployment on a mobile robot, run the complete system on a long video and record frame time, total memory use and trajectory drift together.",
+    "logo": "arxiv.svg",
+    "added": "2026-12-22",
+    "img": "delta3r-streaming-geometry.jpg"
+  },
+  {
     "id": "flint-physical-puzzles",
-    "top": 5,
     "cat": "hf",
     "date": "2026-12-17",
     "source": "arXiv",
@@ -2189,6 +2296,23 @@ window.NT_HUB_ITEMS = [
 
   /* ---------------- 硕博留学 ---------------- */
   {
+    "id": "warwick-machine-insulation",
+    "cat": "study",
+    "date": "2026-12-21",
+    "source": "University of Warwick",
+    "title": "华威大学招电机绝缘研究员或项目工程师",
+    "title_en": "Warwick seeks a motor insulation researcher",
+    "summary": "面向航空电推进，结合高压试验和预测建模，2027 年 1 月 11 日截止。",
+    "summary_en": "Study insulation in electric aircraft propulsion through high-voltage tests and predictive modeling. Apply by January 11, 2027.",
+    "url": "https://www.jobs.ac.uk/job/DUA924/research-fellow-or-project-engineer",
+    "report": "英国华威大学 WMG 在考文垂招聘研究员或项目工程师，研究航空电推进系统中的电机绝缘。岗位涉及高压实验设计、绝缘老化与失效分析，以及测试方法和预测模型开发。适合熟悉局部放电、介电击穿并做过电机绝缘试验的申请人。\n\n这是全职固定期限岗位，公告年薪为 37,369 至 46,970 英镑。申请研究员时，接近提交博士论文或尚未正式获授学位的人选会先按研究助理级别受聘，提交学位证明后再晋级。申请需附简历与求职信，截止日期为 2027 年 1 月 11 日，校方可能提前关闭申请。",
+    "report_en": "WMG at the University of Warwick is hiring a Research Fellow or Project Engineer in Coventry to study insulation in electric machines for aerospace propulsion. The work combines high-voltage experiments, failure analysis, test development and predictive modeling. Experience with partial discharge, dielectric breakdown and motor insulation testing is relevant.\n\nThe full-time fixed-term post lists annual pay of £37,369 to £46,970. Candidates for the fellowship who are near thesis submission or awaiting their PhD award would start at Research Assistant level until they provide evidence of the degree. Submit a CV and cover letter by January 11, 2027. The university may close applications early.",
+    "when": "英国考文垂 · 全职",
+    "when_en": "Coventry, UK · Full time",
+    "deadline": "2027-01-11",
+    "added": "2026-12-22"
+  },
+  {
     "id": "aarhus-multiphase-models",
     "cat": "study",
     "date": "2026-12-18",
@@ -2468,6 +2592,24 @@ window.NT_HUB_ITEMS = [
     logo: "cwru.svg" },
 
   /* ---------------- 会议与竞赛 ---------------- */
+  {
+    "id": "ccf-hefei-agent-intervention",
+    "cat": "contest",
+    "date": "2026-12-20",
+    "source": "中国计算机学会",
+    "title": "合肥技术论坛将讨论智能体何时需要人工干预",
+    "title_en": "Hefei forum on when to intervene in AI actions",
+    "summary": "12 月 26 日上午，CCF YOCSEF 合肥讨论智能体的安全边界与异常行为干预。",
+    "summary_en": "CCF YOCSEF Hefei will discuss how to measure agent safety and intervene when behavior changes.",
+    "url": "https://yocsef.ccf.org.cn/YOCSEF/Upcoming_Events/2026-12-20/959204.shtml",
+    "report": "12 月 26 日上午 9 点至 12 点 10 分，CCF YOCSEF 合肥将在合肥市望江西路 666 号科大讯飞 A5 楼一楼报告厅举办技术论坛。议题包括如何衡量智能体的安全边界、如何分配系统治理责任，以及何时主动干预异常动作。\n\n做机器人控制的读者可以带着一个问题参会。假如自动搬运任务执行到一半，现场环境发生变化，谁能决定暂停，又由谁确认可以恢复？主办方在通知里附有在线讨论群二维码，标注为 12 月 26 日前有效，未单列现场报名截止时间。",
+    "report_en": "CCF YOCSEF Hefei will hold a technical forum on December 26 from 9:00 a.m. to 12:10 p.m. in the ground-floor auditorium of iFlytek Building A5, 666 Wangjiang West Road, Hefei. Topics include measuring agent safety, assigning responsibility across a system and deciding when to intervene in abnormal behavior.\n\nFor robotics engineers, consider a material handling task interrupted by a change on the factory floor. Who can pause the task, and who determines when it can resume? The organizer marks the discussion group QR code as valid before December 26. The notice lists no separate deadline for in-person registration.",
+    "source_en": "China Computer Federation",
+    "when": "12 月 26 日 · 合肥",
+    "when_en": "December 26 · Hefei",
+    "deadline": "2026-12-26",
+    "added": "2026-12-22"
+  },
   {
     "id": "xian-amna-chip-systems",
     "cat": "contest",
@@ -2894,6 +3036,57 @@ window.NT_HUB_ITEMS = [
     logo: "ctf-for-science.svg" },
 
   /* ---------------- 实习与工作（jobs） ---------------- */
+  {
+    "id": "figure-motor-battery-firmware",
+    "cat": "jobs",
+    "date": "2026-12-21",
+    "source": "Figure",
+    "title": "Figure 招固件工程师，负责电机与电池管理",
+    "title_en": "Figure seeks a firmware engineer",
+    "summary": "为人形机器人开发底层软件，要求至少五年工程经验，基本年薪 16 万至 25 万美元。",
+    "summary_en": "Develop low-level software for humanoids. Five years of engineering experience required.",
+    "url": "https://job-boards.greenhouse.io/figureai/jobs/4737891006",
+    "report": "人形机器人公司 Figure 在美国加州圣何塞招全职固件工程师。工作涉及电机控制器、电池管理系统和传感硬件，主要用 C 或 C++ 开发固件，用 Python 编写自动化测试和硬件校准工具，还要参与实验室联调，并让不同硬件平台尽量复用同一套代码。基本年薪为 16 万至 25 万美元。\n\n申请人需要计算机科学或相关专业本科或硕士学历，至少五年工程经验，熟练使用 C、C++、Python 和 Linux，做过裸机与实时操作系统开发。还要熟悉通信总线和示波器、逻辑分析仪等调试设备。\n\n适合参与过电机控制或电池管理系统开发的人。准备面试时，可以用一次实际的联调故障，说明如何把软件日志和总线波形对齐，找到异常发生的时刻。",
+    "report_en": "Humanoid robotics company Figure is hiring a full-time Firmware Engineer in San Jose, California. The work covers motor controllers, battery management and sensing hardware. Engineers write firmware in C or C++, build Python tools for automated testing and calibration, integrate hardware in the lab and reuse code across platforms. Annual base pay is $160,000 to $250,000.\n\nApplicants need a bachelor’s or master’s degree in computer science or a related field and at least five years of engineering experience. Figure expects C, C++, Python, Linux, bare-metal and RTOS development, communication buses and lab instrumentation.\n\nMotor control or battery management experience is helpful. A good interview example could show how software logs and bus traces revealed the timing of a fault.",
+    "when": "美国圣何塞 · 全职",
+    "when_en": "San Jose, CA · Full time",
+    "logo": "figure.png",
+    "added": "2026-12-22"
+  },
+  {
+    "id": "1x-senior-joint-research",
+    "cat": "jobs",
+    "date": "2026-12-19",
+    "source": "1X",
+    "title": "1X 招高级机械研究工程师，探索新型关节传动",
+    "title_en": "1X senior role in humanoid joint research",
+    "summary": "需有原创传动方案落地为可运行样机的经历，年薪 18.9 万至 24.7 万美元，另有股权。",
+    "summary_en": "Bring an original drivetrain from concept to working hardware. Salary ranges from $189,000 to $247,000 plus equity.",
+    "url": "https://jobs.ashbyhq.com/1x/84fd59f8-1de0-479f-a65c-58ddd5ee21da",
+    "report": "人形机器人公司 1X 在美国加州圣卡洛斯另设高级机械研究工程师岗位，现场办公。研究人员要提出不同的关节传动方案，比较扭矩、速度、重量、效率和反驱能力，从原理计算和仿真一路做到样机加工、台架试验与失效分析。年薪为 18.9 万至 24.7 万美元，另有股权。\n\n这一高级岗位要求机械工程、机器人或相关专业硕士、博士学位，或同等工作经验。申请人应有新型传动机构或执行器从构想到可运行硬件的经历，熟悉齿轮、轴承、公差、润滑和材料选择，能快速制样并熟练使用至少一种专业 CAD 软件。\n\n准备作品时，可以挑一个曾经放弃的设计，展示是哪次测试改变了判断，以及下一版结构如何回应测试结果。",
+    "report_en": "Humanoid robot company 1X has a separate senior mechanical research opening on site in San Carlos, California. The researcher will propose joint drivetrain concepts, compare torque, speed, mass, efficiency and backdrivability, then take designs through simulation, fabrication, bench testing and failure analysis. Salary ranges from $189,000 to $247,000 plus equity.\n\nThe senior role calls for a master’s or doctoral degree in mechanical engineering, robotics or a related field, or equivalent experience. Candidates must have turned original drivetrain or actuator concepts into working hardware. Gears, bearings, tolerances, lubrication, materials, rapid prototyping and professional CAD are relevant.\n\nA useful portfolio example could show a rejected design, the test that changed your assessment and how the next prototype addressed the result.",
+    "when": "美国圣卡洛斯 · 现场",
+    "when_en": "San Carlos, CA · On site",
+    "logo": "1x.png",
+    "added": "2026-12-22"
+  },
+  {
+    "id": "1x-neo-battery-certification",
+    "cat": "jobs",
+    "date": "2026-12-18",
+    "source": "1X",
+    "title": "1X 招机器人电池与材料合规高级工程师",
+    "title_en": "1X senior role in robot battery compliance",
+    "summary": "从电芯选型跟到第三方认证，要求至少五年锂电池相关合规、安全或认证经验。",
+    "summary_en": "Follow NEO from cell selection through certification. Five years of relevant experience required.",
+    "url": "https://jobs.ashbyhq.com/1x/cecfbda7-3180-49eb-8df0-d08348714e3a",
+    "report": "人形机器人公司 1X 在美国加州圣卡洛斯招聘电池与材料合规高级工程师，现场办公。从 NEO 的电芯选型开始，工程师需要把适用标准转化为设计要求，组织预认证和正式测试，与第三方实验室一起解决发现的问题。岗位年薪为 17.1 万至 20 万美元，另有股权。\n\n申请人须有材料、化工、电气、机械等相关专业本科学历或同等实践经验，至少五年含锂离子电池产品的合规、安全或认证工作经历。团队要求候选人亲自跟过至少一款产品从确定要求到取得第三方证书的完整流程。\n\n做过消费电子或机器人电池认证的申请人，可以选一次测试未通过的经历，说明如何确定改动范围、组织复测并整理交给认证机构的证据。",
+    "report_en": "Humanoid robotics company 1X is hiring a Senior Battery and Materials Compliance Engineer on site in San Carlos, California. Starting with cell selection for NEO, the engineer turns applicable standards into design requirements, organizes preliminary and formal testing and resolves findings with outside laboratories. The salary is $171,000 to $200,000 plus equity.\n\nCandidates need a relevant engineering degree or equivalent practical experience and at least five years in compliance, safety or certification for products containing lithium-ion batteries. Applicants must have taken at least one product from defining requirements through receipt of a third-party certificate.\n\nA strong application could trace a failed test through design changes, retesting and the evidence supplied to the certification body.",
+    "when": "美国圣卡洛斯 · 现场",
+    "when_en": "San Carlos, CA · On site",
+    "logo": "1x.png",
+    "added": "2026-12-22"
+  },
   {
     "id": "1x-sensor-production",
     "cat": "jobs",
