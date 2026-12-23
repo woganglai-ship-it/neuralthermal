@@ -13,8 +13,69 @@
 window.NT_HUB_ITEMS = [
   /* ---------------- 物理 AI 与先进计算（ai / compute） ---------------- */
   {
+    "id": "ts2-rack-power",
+    "top": 2,
+    "cat": "compute",
+    "date": "2026-12-22",
+    "source": "TS2 Space",
+    "title": "十柜 GPU 用电一兆瓦，冷却还要多少？",
+    "title_en": "Ten GPU racks take 1 MW before cooling",
+    "summary": "按每柜 100 千瓦估算，十柜就用完了 1 兆瓦，机房还得为冷却留出电力。",
+    "summary_en": "At 100 kW per rack, ten racks alone draw 1 MW. Cooling needs its own power budget.",
+    "url": "https://www.prnewswire.com/news-releases/ts2-space-expands-from-satellite-networks-to-ai-infrastructure-302973629.html",
+    "report": "机房摆得下十柜 GPU，配电能带得动吗？TS2 Space 在新设的 AI 与 GPU 业务中举了一个例子。按每柜 100 千瓦计算，十柜设备就需要 1 兆瓦。冷却系统还要用电，实际增量取决于机房配置。\n\n采购前可以把供电、冷却改造和设备交期画在同一张时间表上。如果服务器先到三个月，就把这段时间的租算力成本也列出来。验收时再中断一次跨机训练，从检查点恢复，看共享存储和网络能否让整组 GPU 及时重新开工。",
+    "report_en": "Ten GPU racks might fit on the floor even when the electrical system cannot support them. TS2 Space illustrates the issue in its new AI and GPU business. At an assumed 100 kW each, ten racks draw a megawatt. The cooling system draws additional power that depends on the facility design.\n\nPut the power upgrade, cooling work and hardware delivery on one timeline before ordering. If the servers would arrive three months early, price rented compute for that interval. At acceptance, interrupt a training run across several machines and restart from a checkpoint. Time how long the shared storage and network take to get the GPUs back to work.",
+    "added": "2026-12-23",
+    "img": "ts2-rack-power.jpg"
+  },
+  {
+    "id": "sivers-inp-laser-packaging",
+    "cat": "compute",
+    "date": "2026-12-22",
+    "source": "Sivers Semiconductors",
+    "title": "光模块用激光器，裸片和带底座怎么比？",
+    "title_en": "Bare die or submount for an optical link?",
+    "summary": "Sivers 披露 580 万美元订单，100 毫瓦磷化铟激光器有两种交付形式。",
+    "summary_en": "A $5.8 million order highlights two ways to integrate a 100 mW InP laser.",
+    "url": "https://www.prnewswire.com/news-releases/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics-302973413.html",
+    "report": "Sivers 公布 WT Microelectronics 一笔 580 万美元的磷化铟激光器首单，目标应用包括 AI 数据中心的 800G 和 1.6T 可插拔光模块。这款连续波激光器可交付裸片，也可先把芯片装到底座上。\n\n规格中的 100 毫瓦指光输出。要估算散热负荷，还得知道工作点的电输入。选型时可固定目标光功率和壳温，分别测驱动电流、电压和结温。这样才看得出加一层底座后，装配工艺和热传导路径各有什么变化。",
+    "report_en": "Sivers announced an initial $5.8 million order from WT Microelectronics for indium phosphide lasers aimed at 800G and 1.6T pluggable optical transceivers in AI data centers. Customers can buy the continuous-wave laser as a bare die or with the chip already mounted on a submount.\n\nThe 100 mW specification describes optical output. Estimating the heat load also requires electrical input at the operating point. Hold optical power and case temperature constant, then record drive current, voltage and junction temperature for each package. This gives the team a way to evaluate the effect of the submount on the thermal path alongside the change in assembly work.",
+    "added": "2026-12-23"
+  },
+  {
+    "id": "dexa-cyclo-gan-loss",
+    "cat": "ai",
+    "date": "2026-12-22",
+    "source": "英诺赛科",
+    "title": "机器人关节换用氮化镓，哪部分损耗减半？",
+    "title_en": "Which losses did GaN halve in a robot joint?",
+    "summary": "厂商称功率变换损耗下降 50%，整套关节模组尺寸缩小约 15% 至 20%。",
+    "summary_en": "The partners report 50% lower conversion losses and a 15–20% reduction in overall module size.",
+    "url": "https://www.prnewswire.com/news-releases/innoscience-and-uniontec-intelligent-target-the-138-billion-humanoid-robotics-market-with-gan-technology-302973462.html",
+    "report": "英诺赛科与 Uniontec Intelligent 把氮化镓功率器件用在 Dexa Cyclo 摆线关节模组。双方公布的三个比例对应不同部件。功率变换损耗降低 50%，主功率级占用面积缩小 75%，整个模组尺寸缩小约 15% 至 20%。\n\n关节能持续输出多大扭矩，还受绕组发热、减速器损耗和壳体散热影响。可以让两套关节按同一负载曲线反复屈伸，同时记录驱动板和绕组温度，看先碰到温度上限的部件有没有变化。",
+    "report_en": "Innoscience and Uniontec Intelligent integrated gallium nitride devices into the Dexa Cyclo cycloidal joint. The partners report three figures with different boundaries. Power conversion losses fell 50%, the main power stage footprint shrank 75%, and the complete module became about 15% to 20% smaller.\n\nSustained torque also depends on winding heat, gearbox losses and how the housing dissipates heat. Run both joint designs through repeated flexion under the same load profile. Monitor the drive board and motor windings together to see which component reaches its temperature limit first and whether the new power stage changes that outcome.",
+    "source_en": "Innoscience",
+    "added": "2026-12-23",
+    "img": "dexa-cyclo-gan-loss.jpg"
+  },
+  {
+    "id": "seg-solar-inline-inspection",
+    "top": 3,
+    "cat": "ai",
+    "date": "2026-12-21",
+    "source": "SEG Solar",
+    "title": "光伏组件有裂纹，哪道工序能最早发现？",
+    "title_en": "Where could a solar line catch cracks first?",
+    "summary": "SEG Solar 计划在得州建 4 GW 工厂，把 AI 检测和电致发光测试布置到多个工位。",
+    "summary_en": "SEG Solar plans AI inspection and electroluminescence checks across four production lines in Texas.",
+    "url": "https://www.prnewswire.com/news-releases/seg-solar-to-build-ai-powered-fully-automated-4-gw-module-factory-in-texas-302972632.html",
+    "report": "SEG Solar 公布得州 Tomball 3 号工厂计划，设计产能 4 吉瓦，预计 2027 年底交付。四条自动化产线将从电池片分选一直延伸到包装，串焊、层压、装框等工位将设置 AI 质检和电致发光测试。\n\n多处拍照的价值在于比较同一块组件的前后变化。假如层压后才看见裂纹，可以沿条码调出串焊后的图像，检查此前有没有微弱信号。验证系统时值得统计每批缺陷最早在哪一站被识别，以及多少良品被误拦。",
+    "report_en": "SEG Solar announced plans for a 4 GW module factory at its Tomball campus in Texas, with delivery scheduled for late 2027. Four automated lines will span cell sorting through packaging. The company plans AI inspection and electroluminescence testing at stages including stringing, lamination and framing.\n\nImages from successive stations let engineers compare the same module over time. If a crack appears after lamination, retrieve the image after stringing by barcode and check for a faint earlier signal. To evaluate the inspection system, record where each defect first became detectable and how many good modules the line rejected in each batch.",
+    "added": "2026-12-23",
+    "img": "seg-solar-inline-inspection.jpg"
+  },
+  {
     "id": "longsys-lpdimm-power",
-    "top": 1,
     "cat": "compute",
     "date": "2026-12-21",
     "source": "Longsys",
@@ -44,7 +105,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "changsha-z01-results",
-    "top": 2,
     "cat": "ai",
     "date": "2026-12-21",
     "source": "Zoomlion",
@@ -60,7 +120,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "ffr-education-robots",
-    "top": 4,
     "cat": "ai",
     "date": "2026-12-21",
     "source": "FF EAI Robotics",
@@ -223,6 +282,7 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "solix-field-treatment",
+    "top": 5,
     "cat": "ai",
     "date": "2026-12-18",
     "source": "Solinftec",
@@ -238,7 +298,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "superheat-i2c-water",
-    "top": 5,
     "cat": "compute",
     "date": "2026-12-17",
     "source": "Superheat",
@@ -1246,6 +1305,22 @@ window.NT_HUB_ITEMS = [
 
   /* ---------------- 开源工具（oss） ---------------- */
   {
+    "id": "jax-runtime-execution-options",
+    "cat": "oss",
+    "date": "2026-12-21",
+    "source": "JAX",
+    "title": "JAX 0.12.2 允许逐次调整执行选项",
+    "title_en": "JAX 0.12.2 adds per-call execution options",
+    "summary": "新接口可给已编译函数传入运行时选项，嵌套设置遇到同名项时以内层为准。",
+    "summary_en": "Compiled functions can receive custom runtime options. Inner settings take precedence in nested contexts.",
+    "url": "https://github.com/jax-ml/jax/releases/tag/jax-v0.12.2",
+    "report": "用 JAX 反复调用同一个求解器，有时只想改一次运行时设置。0.12.2 新增 jax.execution_options，可以为即时编译和提前编译的函数逐次传递自定义执行选项，无须为这些选项重新追踪或编译。嵌套使用时各层配置会合并，重名项以内层为准。\n\n可以固定输入形状、数据类型和求解步数，只切换运行环境支持的执行选项。先查编译日志，再把首次运行和后续调用分开计时，以免把编译开销计入稳态耗时。",
+    "report_en": "Repeated calls to a JAX solver may need different runtime settings. Version 0.12.2 introduces jax.execution_options to pass custom options to individual invocations of functions compiled just in time or ahead of time. Changing these options avoids retracing and recompilation. Nested contexts merge their settings, with the inner value winning when a key appears twice.\n\nFor a controlled test, keep the input shape, data type and solver step count fixed. Change only an execution option supported by the runtime. Inspect the compilation log and time the first call separately from later calls to keep compilation costs out of steady-state measurements.",
+    "logo": "github.png",
+    "added": "2026-12-23",
+    "img": "jax-runtime-execution-options.jpg"
+  },
+  {
     "id": "supervision-slice-keypoints",
     "cat": "oss",
     "date": "2026-12-18",
@@ -1295,6 +1370,7 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "genesis-batched-motion",
+    "top": 4,
     "cat": "oss",
     "date": "2026-12-19",
     "source": "Genesis",
@@ -1673,8 +1749,40 @@ window.NT_HUB_ITEMS = [
 
   /* ---------------- 论文与模型（hf） ---------------- */
   {
+    "id": "cosit-simulation-record",
+    "top": 1,
+    "cat": "hf",
+    "date": "2026-12-21",
+    "source": "CoSiT · arXiv",
+    "title": "机械臂先在仿真里试，真机能省几步？",
+    "title_en": "Can simulated trials save real robot moves?",
+    "summary": "四项真机任务中，使用仿真试验记录后，动作段总数下降 62%，实际执行用时减少 39.7%。",
+    "summary_en": "Across four real tasks, the same policy used 62% fewer action segments and 39.7% less active execution time with a simulation record.",
+    "url": "https://arxiv.org/abs/2612.34071",
+    "report": "CoSiT 先根据相机画面重建操作台，用物理引擎模拟夹爪碰到物体后会发生什么，再把简化画面渲染成接近实拍的视频。团队用 3944 组成对的真实与仿真操作记录训练和评估渲染器。\n\n在四项真机任务上，研究者保持策略不变，只改变它能否查阅仿真试验记录。使用记录后，动作段总数少了 62%，实际执行用时减少 39.7%。若工位频繁换型，还要把重建和试算时间加回来，才能估计整条线节省的时间。",
+    "report_en": "CoSiT reconstructs a workspace from a camera view, simulates how objects respond to the gripper and renders the simplified motion as realistic video. The team used 3,944 paired real and simulated episodes to train and evaluate the renderer.\n\nOn four physical tasks, the researchers kept the policy fixed and varied its access to a record of simulated trials. With the record, total action segments fell 62% and active execution time dropped 39.7%. A production line that changes setups often should also count the time spent rebuilding each scene and running simulations before estimating how much time it could save overall.",
+    "logo": "arxiv.svg",
+    "added": "2026-12-23",
+    "img": "cosit-simulation-record.jpg"
+  },
+  {
+    "id": "asyncrua-motion-blending",
+    "cat": "hf",
+    "date": "2026-12-21",
+    "source": "arXiv",
+    "title": "机械臂等模型回答时，能先走下一步吗？",
+    "title_en": "AsyncRUA plans the next move in motion",
+    "summary": "AsyncRUA 把预测、修正与动作衔接结合起来，在三套 LIBERO 基准上测试。",
+    "summary_en": "AsyncRUA combines prediction, correction and motion blending across three LIBERO benchmarks.",
+    "url": "https://arxiv.org/abs/2612.35234",
+    "report": "机械臂走到一个中间点后，往往要等视觉语言模型看完新画面才继续走。即使模型瞬间给出答案，控制器也可能要求机械臂在每个点停稳。AsyncRUA 让模型在当前动作执行时先拟好下一步，等新观测到达再修正，方向相近时提前切换目标。\n\n作者在 LIBERO、LIBERO-Plus 和 LIBERO-PRO 中观察到动作更快、更平滑，成功率相近。真机验证时可单独测试急转弯和接触前的减速，检查修正命令到来时还剩多少制动距离。",
+    "report_en": "A robot arm often pauses at a waypoint while a vision-language model reads the next image. Even an instant response can leave a pause if the controller requires a full stop at each target. AsyncRUA drafts the next command during motion, corrects it when new observations arrive and switches targets early for nearly aligned movements.\n\nThe authors report faster, smoother execution with comparable success rates on LIBERO, LIBERO-Plus and LIBERO-PRO. Before transferring the method to hardware, test sharp turns and deceleration before contact separately. Measure how much braking distance remains when a corrected command arrives.",
+    "logo": "arxiv.svg",
+    "added": "2026-12-23",
+    "img": "asyncrua-motion-blending.jpg"
+  },
+  {
     "id": "primepcb-physical-checks",
-    "top": 3,
     "cat": "hf",
     "date": "2026-12-18",
     "source": "arXiv",
@@ -2296,6 +2404,25 @@ window.NT_HUB_ITEMS = [
 
   /* ---------------- 硕博留学 ---------------- */
   {
+    "id": "imperial-solar-process-heat",
+    "cat": "study",
+    "date": "2026-12-17",
+    "source": "帝国理工学院",
+    "title": "帝国理工招研究人员，研究太阳能与余热利用",
+    "title_en": "Imperial seeks solar process heat researchers",
+    "summary": "伦敦全职合同岗，要求多物理场建模和实验经验，2027 年 1 月 13 日截止。",
+    "summary_en": "The London role combines multiphysics models with lab tests. Applications close January 13, 2027.",
+    "url": "https://www.jobs.ac.uk/job/DTZ877/research-assistant-or-research-associate",
+    "report": "帝国理工学院化工系清洁能源过程实验室招聘研究助理或研究员，参与欧洲地平线计划资助的太阳能制化学品项目。团队要把分光光伏光热集热器、二氧化碳电解槽和分离单元连起来，研究如何利用余热把捕集的二氧化碳转化为一氧化碳。\n\n申请人须具备热能、化工等相关方向博士学位或同等经验，掌握 COMSOL 或同类工具，并有实验台或中试系统搭建、调试或测试经历。伦敦全职定期合同，未列具体薪资。2027 年 1 月 13 日截止，申请材料可展示如何用实验数据核对热平衡。",
+    "report_en": "Imperial College London’s Clean Energy Processes Laboratory is recruiting a research assistant or associate for a Horizon Europe project. The team will integrate a spectral-splitting photovoltaic and thermal collector, a carbon dioxide electrolyser and a separation unit to study heat recovery in the conversion of captured carbon dioxide to carbon monoxide.\n\nApplicants need a doctorate or equivalent experience in thermal, chemical or related engineering, skills in COMSOL or a comparable platform and hands-on experience building, commissioning or testing laboratory or pilot equipment. The full-time London contract is fixed term. The listing gives no salary figure. Applications close January 13, 2027. A heat balance checked against experimental data would make a useful work sample.",
+    "source_en": "Imperial College London",
+    "logo": "imperial.png",
+    "deadline": "2027-01-13",
+    "when": "英国 · 伦敦",
+    "when_en": "London, UK",
+    "added": "2026-12-23"
+  },
+  {
     "id": "warwick-machine-insulation",
     "cat": "study",
     "date": "2026-12-21",
@@ -2592,6 +2719,24 @@ window.NT_HUB_ITEMS = [
     logo: "cwru.svg" },
 
   /* ---------------- 会议与竞赛 ---------------- */
+  {
+    "id": "icaiagent-suzhou-call",
+    "cat": "contest",
+    "date": "2026-12-18",
+    "source": "深圳理工大学",
+    "title": "苏州智能体会议征稿，含具身智能和数字孪生",
+    "title_en": "Suzhou call for embodied AI and digital twins",
+    "summary": "ICAIAgent 2027 首轮截稿为 1 月 15 日，会议定于 4 月 23 日至 25 日举行。",
+    "summary_en": "The first submission round ends January 15. ICAIAgent 2027 runs April 23–25 in Suzhou.",
+    "url": "https://csce.suat-sz.edu.cn/info/1035/1531.htm",
+    "report": "深圳理工大学发布第二届人工智能与智能体国际会议通知。会议由苏州大学未来科学与工程学院和苏州市计算机学会主办，定于 2027 年 4 月 23 日至 25 日在苏州举办。首轮截稿为 2027 年 1 月 15 日。\n\n征稿方向包括任务规划与执行、多机器人系统、虚拟工厂、视觉语言动作模型和世界模型。做机器人仿真的团队可以围绕同一项操作，展示仿真中的动作选择、真机上的偏差和失败后的修正，方便读者判断方法能否迁移到新工位。",
+    "report_en": "Shenzhen University of Advanced Technology posted the call for the second International Conference on Artificial Intelligence and Agents. The School of Future Science and Engineering at Soochow University and the Suzhou Computer Society will host it in Suzhou on April 23–25, 2027. The first submission deadline is January 15, 2027.\n\nTopics include task planning and execution, multi-robot systems, virtual factories, vision-language-action models and world models. A robotics simulation paper could follow one operation from the action chosen in simulation through deviations on hardware and recovery after failure. That comparison helps readers judge how the method might transfer to another workstation.",
+    "source_en": "Shenzhen University of Advanced Technology",
+    "when": "2027 年 4 月 23–25 日 · 苏州",
+    "when_en": "April 23–25, 2027 · Suzhou",
+    "deadline": "2027-01-15",
+    "added": "2026-12-23"
+  },
   {
     "id": "ccf-hefei-agent-intervention",
     "cat": "contest",
@@ -3036,6 +3181,56 @@ window.NT_HUB_ITEMS = [
     logo: "ctf-for-science.svg" },
 
   /* ---------------- 实习与工作（jobs） ---------------- */
+  {
+    "id": "physicsx-domain-product",
+    "cat": "jobs",
+    "date": "2026-12-22",
+    "source": "PhysicsX",
+    "title": "PhysicsX 伦敦招工程 AI 产品经理",
+    "title_en": "PhysicsX seeks a domain PM in London",
+    "summary": "从多家客户的仿真任务里提炼共性，亲手用 Python 做出原型。",
+    "summary_en": "Find recurring needs across engineering customers and build a working Python prototype.",
+    "url": "https://job-boards.eu.greenhouse.io/physicsx/jobs/5079181101",
+    "report": "为工业企业开发物理 AI 仿真平台的 PhysicsX 在伦敦招聘领域产品经理。工作从客户现场开始，跟工程师弄清每次设计决策用了哪些数据，再判断航空、汽车、能源等行业提出的需求有多少可以共用。交给平台团队时，要有可运行的原型和客户验证结果。\n\n岗位看重数据或 AI 平台建设、企业客户调研和跨团队决策经验，要求日常使用智能体并能用 Python 独立做原型。招聘页没有列明学历门槛、固定年限或薪资范围。\n\n适合做过仿真平台或工程数据产品的人。面试可准备两个客户案例，解释哪些步骤值得共用、哪些约束必须留在单个项目里，以及用什么结果验证这个选择。",
+    "report_en": "PhysicsX develops physics AI simulation software for industry. Its London domain product manager will work alongside customer engineers, trace the data behind design decisions and identify requests shared across aerospace, automotive and energy. The platform team expects a working prototype and evidence from customer use.\n\nThe role calls for experience building data or AI platforms, working with enterprise customers and guiding decisions across teams. Candidates should use agents daily and prototype independently in Python. The posting specifies no degree threshold, fixed experience minimum or salary band.\n\nEngineers who have built simulation or engineering data products could prepare two customer examples. Show which steps the customers could share, which constraints remained specific to each project and how the team tested that decision.",
+    "logo": "physicsx.png",
+    "when": "英国 · 伦敦",
+    "when_en": "London, UK",
+    "added": "2026-12-23"
+  },
+  {
+    "id": "tenstorrent-model-bringup",
+    "cat": "jobs",
+    "date": "2026-12-17",
+    "source": "Tenstorrent",
+    "title": "Tenstorrent 招模型部署产品工程师",
+    "title_en": "Tenstorrent hires for AI model deployment",
+    "summary": "奥斯汀、圣克拉拉或多伦多，负责让开发者在新硬件上跑通模型。",
+    "summary_en": "Help developers run models on new hardware in Austin, Santa Clara or Toronto.",
+    "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5328900007",
+    "report": "AI 芯片公司 Tenstorrent 招聘产品工程师，地点可选奥斯汀、圣克拉拉或多伦多。团队负责开发者开箱后的第一次模型部署，从网页、命令行工具到推理服务都要打通。遇到模型精度下降或速度回退时，还得沿软件栈查到运行时。\n\n岗位要求能用 Python 和 TypeScript、React 开发实际产品，有 PyTorch 等框架使用经验，熟悉批处理、键值缓存和量化。接受计算机、工程等相关学位或同等实践经验，未限定年限。录用需符合公司所列的美国出口管制技术访问条件。\n\n公司给出全体工程师基本和浮动报酬合计目标区间为 10 万至 50 万美元，单岗报价随地点和资历变化。作品可展示一次模型移植前后的精度和延迟对照。",
+    "report_en": "AI chip developer Tenstorrent is hiring a product engineer in Austin, Santa Clara or Toronto. The team handles a developer’s first model deployment across web tools, command lines and inference servers. Engineers trace accuracy and performance regressions down to the runtime.\n\nApplicants need production Python and TypeScript/React experience, practical work with frameworks such as PyTorch and familiarity with batching, KV caching and quantization. A relevant degree or equivalent experience qualifies. No minimum tenure is stated. The employer requires eligibility to access US export-controlled technology.\n\nThe company quotes a broad target of $100,000 to $500,000 in base and variable compensation across all engineers. Individual offers vary with location and experience. A useful sample would compare accuracy and latency before and after a model port.",
+    "when": "美国或加拿大",
+    "when_en": "United States or Canada",
+    "added": "2026-12-23"
+  },
+  {
+    "id": "1x-neo-durability-test",
+    "cat": "jobs",
+    "date": "2026-12-14",
+    "source": "1X",
+    "title": "1X 招测试工程师，验证人形机器人耐久性",
+    "title_en": "1X seeks a humanoid durability test engineer",
+    "summary": "加州圣卡洛斯，要求至少两年相关经验，年薪 12.6 万至 15.5 万美元，另有股权。",
+    "summary_en": "San Carlos, California. Two years of experience required. Annual salary of $126,000–155,000 plus equity.",
+    "url": "https://jobs.ashbyhq.com/1x/fe350cca-d648-4c64-a054-be804bcd1729",
+    "report": "家用人形机器人公司 1X 在加州圣卡洛斯招测试工程师。测试对象从 NEO 的执行器、绳索一直到整机工作循环。工程师要自行设计夹具、布置传感器、搭建采集系统，并完成温度、振动和电气安全测试。\n\n要求机械、电气、机电等相关专业本科或同等实践经验，至少两年复杂机电硬件测试、验证或可靠性工作经历，能用代码自动执行测试或分析数据。招聘页列出年薪 12.6 万至 15.5 万美元，另有股权。\n\n适合做过长周期台架验证的人。可以带一条异常温升曲线，讲清楚如何通过更换测点、重复加载和交叉验证，分辨传感器松动、夹具偏差和执行器真实过热。",
+    "report_en": "Home robotics company 1X is hiring a test engineer in San Carlos, California. The work ranges from NEO actuators and ropes to full robot duty cycles. Engineers build fixtures, select sensors, set up data acquisition and run thermal, vibration and electrical safety tests.\n\nApplicants need a relevant engineering bachelor’s degree or equivalent practical experience and at least two years testing or validating complex electromechanical hardware or working on its reliability. Coding for automation or analysis is required. The listing offers $126,000 to $155,000 annually plus equity.\n\nLong-duration bench testing experience would suit this role. Bring an unusual temperature trace and explain how repeated loading and independent measurements separated a loose sensor or fixture problem from genuine actuator overheating.",
+    "logo": "1x.png",
+    "when": "美国 · 圣卡洛斯",
+    "when_en": "San Carlos, CA",
+    "added": "2026-12-23"
+  },
   {
     "id": "figure-motor-battery-firmware",
     "cat": "jobs",
