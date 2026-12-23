@@ -13,6 +13,196 @@
 window.NT_HUB_ITEMS = [
   /* ---------------- 物理 AI 与先进计算（ai / compute） ---------------- */
   {
+    "id": "chip-cooling-funding-2026",
+    "cat": "compute",
+    "date": "2026-12-23",
+    "added": "2026-12-23",
+    "source": "芯片散热融资专题",
+    "source_en": "Chip cooling funding",
+    "title": "2026 年芯片散热融资盘点｜9 家企业的钱投向哪里？",
+    "title_en": "Chip cooling in 2026 · Nine companies and their funding",
+    "summary": "9 家企业披露的融资合计约 28 亿元。中国大陆 4 家合计 3 亿多元，海外 5 家约 24.4 亿元。从封装级液冷研发到冷板量产，逐家看资金用途。",
+    "summary_en": "Nine companies disclosed about RMB 2.8 billion in funding. See how four in mainland China and five overseas plan to use it, from package-level cooling to cold plate production.",
+    "url": "https://www.xinhuanet.com/fortune/20261223/26fb9370c43e45f7b513c09a608d2966/c.html",
+    "report": "截至 2026 年 12 月 23 日，这 9 家芯片散热企业今年披露的股权融资合计约 28 亿元。样本覆盖芯片、冷板和服务器液冷企业，金额按企业整轮融资计算，不能代表全球行业总额或单项技术的研发支出。\n\n两笔大额融资占了海外样本的近四分之三。Frore Systems 同时投入液冷和固态主动散热，ZutaCore 专攻无水两相直冷。国内的冷泉能控和芯寒智能也在做两相液冷，两家都把部分资金用于扩产。",
+    "report_en": "As of 23 December 2026, the nine companies in this review had disclosed roughly RMB 2.8 billion in equity funding this year. The sample spans chips, cold plates and server cooling. It counts entire funding rounds, so the figure measures neither worldwide investment nor spending on any single technology.\n\nTwo rounds accounted for nearly three quarters of the overseas sample. Frore Systems is scaling both liquid cooling and solid-state air cooling. ZutaCore focuses on waterless two-phase cooling directly at the chip. In mainland China, Lengtrol and Xinhan Zhineng are also developing two-phase systems, and both earmarked part of their funding for production capacity.",
+    "funding": [
+      {
+        "title": "中国大陆 · 4 家 · 3 亿多元",
+        "title_en": "Mainland China · 4 companies · RMB 300m+",
+        "deals": [
+          {
+            "name": "杭州海纳智冷",
+            "name_en": "Haina Zhileng · Hangzhou",
+            "amount": "约 1 亿元",
+            "amount_en": "~RMB 100m",
+            "note": "9 月披露前两轮合计约 1 亿元，研发方向包括微通道液冷和芯片嵌入式冷却。12 月联想创投参与天使++轮，金额未披露，未计入合计。",
+            "note_en": "The first two rounds were reported together in September. The team develops microchannel and embedded chip cooling. A December investment by Lenovo Capital was undisclosed and is excluded.",
+            "sources": [
+              {
+                "label": "前两轮",
+                "label_en": "First two rounds",
+                "url": "https://news.pedaily.cn/202609/568387.shtml"
+              },
+              {
+                "label": "技术路线",
+                "label_en": "Technology",
+                "url": "https://www.chinaventure.com.cn/news/80-20261211-394430.html"
+              },
+              {
+                "label": "天使++轮",
+                "label_en": "Angel++",
+                "url": "https://vc.pedaily.cn/invest/469473.html"
+              }
+            ]
+          },
+          {
+            "name": "浙江芯寒智能",
+            "name_en": "Xinhan Zhineng · Zhejiang",
+            "amount": "亿元级",
+            "amount_en": "~RMB 100m",
+            "note": "6 月披露 Pre-A 轮，东方嘉富领投。资金用于两相冷板和浸没式液冷研发、扩产及海外拓展。两家媒体分别报道“近亿元”和“超亿元”，按同一轮计一次。",
+            "note_en": "The June pre-Series A supports two-phase cold plates, immersion cooling, production and overseas expansion. Reports place the round just below or above RMB 100 million. It is counted once.",
+            "sources": [
+              {
+                "label": "投资界",
+                "label_en": "PE Daily",
+                "url": "https://m.pedaily.cn/news/564733"
+              },
+              {
+                "label": "新浪科技",
+                "label_en": "Sina Tech",
+                "url": "https://finance.sina.com.cn/tech/roll/2026-06-02/doc-inhzynrr7873914.shtml"
+              }
+            ]
+          },
+          {
+            "name": "深圳锐盟半导体",
+            "name_en": "Ruimeng Semiconductor · Shenzhen",
+            "amount": "近 1 亿元",
+            "amount_en": "Nearly RMB 100m",
+            "note": "松禾资本领投 A 轮。面向手机等终端，锐盟用压电风扇推动气流，用微泵驱动冷却液，并与飞荣达合作推进量产。",
+            "note_en": "Songhe Capital led the Series A. The company is working with Feirongda to bring piezoelectric fans and liquid cooling micropumps to compact devices such as phones.",
+            "sources": [
+              {
+                "label": "融资报道",
+                "label_en": "Funding report",
+                "url": "https://finance.sina.com.cn/wm/2026-04-16/doc-inhurihw4384419.shtml"
+              }
+            ]
+          },
+          {
+            "name": "深圳冷泉能控",
+            "name_en": "Lengtrol · Shenzhen",
+            "amount": "数千万元",
+            "amount_en": "Tens of millions of RMB",
+            "note": "10 月 17 日公布天使轮，震安科技领投。公司计划开发常压无水两相液冷、封装级液冷和智能温控，并自建核心部件与系统集成产线。",
+            "note_en": "On 17 October, Lengtrol announced an angel round led by Zhenan Technology. Proceeds will support waterless two-phase cooling at atmospheric pressure, package-level cooling, controls and production lines.",
+            "sources": [
+              {
+                "label": "公司公告",
+                "label_en": "Company release",
+                "url": "https://lengtrol.com/news/20261017"
+              },
+              {
+                "label": "投资界",
+                "label_en": "PE Daily",
+                "url": "https://news.pedaily.cn/202610/570427.shtml"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "海外 · 5 家 · 约 24.4 亿元",
+        "title_en": "Overseas · 5 companies · ~RMB 2.44bn",
+        "deals": [
+          {
+            "name": "Frore Systems",
+            "amount": "1.43 亿美元",
+            "amount_en": "US$143m",
+            "note": "3 月 16 日公布 D 轮。资金将用于扩大 LiquidJet 液冷产品和 AirJet 固态主动散热模块在数据中心与边缘设备中的部署。",
+            "note_en": "The Series D announced on 16 March will help scale deployment of LiquidJet liquid cooling and AirJet solid-state cooling in data centers and edge devices.",
+            "sources": [
+              {
+                "label": "公司公告",
+                "label_en": "Company release",
+                "url": "https://www.froresystems.com/cn/media-room/frore-systems-becomes-1-64b-unicorn-as-the-thermal-stack-emerges-as-foundational-infrastructure-for-the-ai-era"
+              }
+            ]
+          },
+          {
+            "name": "ZutaCore",
+            "amount": "1.25 亿美元",
+            "amount_en": "US$125m",
+            "note": "6 月公布 C 轮 1 亿美元，12 月追加 2,500 万美元。三菱化学、NTT Finance 等加入本轮，支持将无水两相冷却直接用于芯片。",
+            "note_en": "The June US$100m Series C grew by US$25m in December. Mitsubishi Chemical and NTT Finance were among the new investors backing waterless two-phase direct-to-chip cooling.",
+            "sources": [
+              {
+                "label": "公司公告",
+                "label_en": "Company release",
+                "url": "https://blog.zutacore.com/press-releases/global-industrial-leaders-back-two-phase-mitsubishi-chemical-ntt-finance-taikisha-and-others-join-zutacores-125m-series-c"
+              },
+              {
+                "label": "追加投资",
+                "label_en": "Round extension",
+                "url": "https://www.calcalistech.com/ctechnews/article/jp22lvd4l"
+              }
+            ]
+          },
+          {
+            "name": "Accelsius",
+            "amount": "6,500 万美元",
+            "amount_en": "US$65m",
+            "note": "1 月公布 B 轮，江森自控领投，罗格朗参投。公司计划扩建奥斯汀工厂，加快两相直冷系统的生产与交付。",
+            "note_en": "Johnson Controls led the Series B announced in January, with Legrand also investing. Accelsius plans to expand its Austin facility and roll out more two-phase direct-to-chip systems.",
+            "sources": [
+              {
+                "label": "公司公告",
+                "label_en": "Company release",
+                "url": "https://accelsius.com/series-b-announcement/"
+              }
+            ]
+          },
+          {
+            "name": "Iceotope",
+            "amount": "2,600 万美元",
+            "amount_en": "US$26m",
+            "note": "5 月 14 日公布 B 轮，由 Two Seas Capital 与 Barclays Climate Ventures 领投。资金将用于精密液冷产品开发、专利布局和合作伙伴集成。",
+            "note_en": "Two Seas Capital and Barclays Climate Ventures led the Series B announced on 14 May. Funding supports product engineering, patents and integration with partners in precision liquid cooling.",
+            "sources": [
+              {
+                "label": "公司公告",
+                "label_en": "Company release",
+                "url": "https://www.iceotope.com/company/news/iceotope-raises-26m"
+              }
+            ]
+          },
+          {
+            "name": "MegaCool Technologies",
+            "amount": "500 万欧元",
+            "amount_en": "€5m",
+            "note": "据 Nordic9 2 月报道，Vsquared Ventures 参与了这家比利时公司的种子前轮。团队用数字孪生辅助冷板设计与打样，面向芯片直冷。",
+            "note_en": "Nordic9 reported the Belgian company’s pre-seed round with Vsquared Ventures in February. Its engineers use digital twins to design and prototype direct-to-chip cold plates.",
+            "sources": [
+              {
+                "label": "Nordic9",
+                "url": "https://nordic9.com/news/megacool-technologies-in-belgium-raised-5m-with-vsquared-ventures-in-germany"
+              },
+              {
+                "label": "产品技术",
+                "label_en": "Technology",
+                "url": "https://www.megacool-technologies.com/"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "method": "按公开披露日统计，合并同一轮追加投资。国内三家企业各按约 1 亿元估算，另有一笔数千万元。海外合计 3.59 亿美元及 500 万欧元，按 12 月 23 日人民币中间价折算，每美元 6.7081 元，每欧元 7.1768 元。未披露金额、并购和单独公布的建厂预算均未计入。",
+    "method_en": "We use disclosure dates and count each round once, including extensions. Three mainland entries are each rounded to RMB 100m, plus one in the tens of millions. The overseas total of US$359m and €5m uses the 23 December rates of RMB 6.7081 per dollar and 7.1768 per euro. Undisclosed amounts, acquisitions and separate capital spending plans are excluded."
+  },
+  {
     "id": "ts2-rack-power",
     "top": 2,
     "cat": "compute",

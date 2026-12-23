@@ -2,6 +2,8 @@
 
 先用 Node 加载仓库自带的 hub/public/hub/items.js 查看已有 ID、URL、日期和 Top 5，查重。联网检索各栏目，优先过去 72 小时，必要时扩展至当月。亲自打开一手原文，核对数字和首发日期，区分发布、收录、更新、截止。检查近期岗位，优先国内机会和国内会议。禁止凑数、推测日期、重复报道或公开内推信息。确认当月已有岗位关闭时才给出 closedJobs，超时、限流或无法打开不算关闭。目标 6–12 条，核实不足可少收。
 
+每天单独检索中国大陆和海外芯片散热融资，两个区域都查，执行 hub/UPDATE_RULES.md 的“芯片散热融资跟踪”。先核实公司或投资方的一手公告，再按公司、轮次及公告日与往期和年度专题查重。新消息优先纳入 compute，用 when 和 when_en 标注“芯片散热融资”和“Chip cooling funding”。详写融资金额、轮次、投资机构、技术路径和资金用途，明确新增与累计的差别。每日条数上限不变，无新消息不发占位稿。核验小结分别说明国内、海外结果，检索故障与无新增分开说明。
+
 只把以下文件写入 draft/。临时文件放在 /tmp。
 - issue.json 必须是纯 JSON 对象，有 items、top、closedJobs 三个数组。items 最多 12 条，每条只写字符串字段 id、cat、date、source、title、title_en、summary、summary_en、url、report、report_en，可选 source_en、deadline、when、when_en、logo、imageUrl。id 为小写英文短横线别名。url 和 imageUrl 用公开 HTTPS 直链。logo 仅限 logos/ 已有文件名。不要写 added、img、top、kind 或 code。中文和英文均用纯文本，解读用空行分成 2–3 段，字数遵守规则，标题力求短。when 与 when_en 成对。closedJobs 只放确认已关闭的既有岗位 ID。
 - 有配图时同时提供 imageUrl 和 draft/<id>.source 文件，保存图源原始二进制，JPEG/PNG/WebP 各不超过 15 MiB。逐张查看、记录原图宽度，不要放大。不要包含邮箱、通用宣传横幅和无关图片。发布器会自动压缩。首选官方高清图，尽量找足 5 张。

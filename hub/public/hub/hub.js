@@ -198,6 +198,20 @@
     show(0); play();
   }
 
+  function fundingDetails(x) {
+    const groups = x.funding.map(group => `
+      <section class="hub-funding">
+        <h2>${esc(pick(group, 'title'))}</h2>
+        ${group.deals.map(deal => `
+          <section>
+            <h3>${esc(pick(deal, 'name'))}<span>${esc(pick(deal, 'amount'))}</span></h3>
+            <p>${esc(pick(deal, 'note'))}</p>
+            <div>${deal.sources.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(pick(s, 'label'))} ↗</a>`).join('')}</div>
+          </section>`).join('')}
+      </section>`).join('');
+    return groups + `<p class="hub-method">${esc(pick(x, 'method'))}</p>`;
+  }
+
   // Article page: the NT brief for one item, the original link last.
   function article(el) {
     const id = new URLSearchParams(location.search).get('id');
@@ -212,6 +226,8 @@
     if (x.deadline) when.push(`<span class="hub-due${x.deadline < today ? ' past' : ''}">${x.deadline < today ? T.closed : T.due} ${day(x.deadline)}</span>`);
     if (x.when) when.push(`<span>${esc(pick(x, 'when'))}</span>`);
     const body = (pick(x, 'report') || pick(x, 'summary')).split(/\n\n+/).map(p => `<p>${esc(p)}</p>`).join('');
+    const original = x.funding ? (lang === 'zh' ? '查看折算汇率' : 'Exchange rates') : (T.orig[x.cat] || T.orig.ai);
+    const attribution = x.funding ? (lang === 'zh' ? '新华网' : 'Xinhua') : pick(x, 'source');
     let host = '';
     try { host = new URL(x.url).hostname.replace(/^www\./, ''); } catch (e) {}
     el.insertAdjacentHTML('beforeend', `
@@ -221,9 +237,10 @@
       ${x.img ? `<figure class="hub-fig"><img src="/hub/img/${esc(x.img)}" alt=""><figcaption>${T.credit}: ${esc(pick(x, 'source'))}</figcaption></figure>` : ''}
       <h2 class="hub-brief">${T.brief}</h2>
       <div class="hub-report">${body}</div>
+      ${x.funding ? fundingDetails(x) : ''}
       ${x.cat === 'study' ? contactCard() : x.cat === 'jobs' ? (x.kind === 'ref' ? cvCard(x) : contactCard(T.diagH, T.diag, T.diagScan)) : ''}
       ${shareBar()}
-      ${x.url ? `<div class="hub-orig"><a class="btn primary" href="${esc(x.url)}" target="_blank" rel="noopener">${(T.orig[x.cat] || T.orig.ai)} ↗</a><span>${T.origFrom} ${esc(pick(x, 'source'))}${host ? ' · ' + esc(host) : ''}</span></div>` : ''}`);
+      ${x.url ? `<div class="hub-orig"><a class="btn primary" href="${esc(x.url)}" target="_blank" rel="noopener">${original} ↗</a><span>${T.origFrom} ${esc(attribution)}${host ? ' · ' + esc(host) : ''}</span></div>` : ''}`);
     share(el, x);
   }
 
