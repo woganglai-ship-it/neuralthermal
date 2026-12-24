@@ -13,6 +13,89 @@
 window.NT_HUB_ITEMS = [
   /* ---------------- 物理 AI 与先进计算（ai / compute） ---------------- */
   {
+    "id": "giec-data-center-heat",
+    "cat": "compute",
+    "date": "2026-12-23",
+    "source": "中国科学院广州能源研究所",
+    "title": "机房余热全年都有，供暖只用几个月怎么办？",
+    "title_en": "How can data centers store surplus heat?",
+    "summary": "广州能源所等梳理了六种能源路径，讨论地质储热和热泵储电怎样配合机房制冷。",
+    "summary_en": "A review covers six energy sources and how geological heat storage and pumped thermal electricity storage could work with cooling systems.",
+    "url": "https://giec.cas.cn/kxyj2016/kyjz2016/202612/t20261223_8328418.html",
+    "report": "数据中心每小时都要排热，附近建筑却未必随时需要供暖。中科院广州能源所与帝国理工学院、浙江大学的团队在综述中，把制冷、余热利用和长时储能放在同一张供需图里，梳理了太阳能、风能、水能、生物质能、地热能和核能六条路径。\n\n研究讨论了地质储热和热集成式热泵储电。评估具体项目时，可以先把机房逐小时的回水温度、可回收热量和用户需热量叠在一起。供需错开多久、温度还差多少，决定了接下来该重点估算储热容量还是热泵耗电。",
+    "report_en": "Data centers reject heat around the clock, while nearby buildings may only need it for part of the year. A review by researchers in Guangzhou, at Imperial College London and at Zhejiang University considers cooling, heat reuse and long-duration storage together. It covers solar, wind, hydropower, biomass, geothermal and nuclear energy.\n\nThe authors examine geological thermal energy storage and thermally integrated pumped thermal electricity storage. For a specific site, plot hourly return water temperature, recoverable heat and local heat demand together. The duration of the mismatch and the temperature lift needed will tell engineers whether to focus first on storage capacity or heat pump electricity use.",
+    "source_en": "Guangzhou Institute of Energy Conversion, CAS",
+    "added": "2026-12-24",
+    "img": "giec-data-center-heat.jpg"
+  },
+  {
+    "id": "freedom-b300-server-power",
+    "top": 2,
+    "cat": "compute",
+    "date": "2026-12-23",
+    "source": "Freedom Holding",
+    "title": "432 台 B300 服务器，供电该留多少？",
+    "title_en": "How much power for 432 B300 servers?",
+    "summary": "Freedom 估算首批服务器需 6.5 兆瓦，约 4 亿美元的设备订单仍在筹备中。",
+    "summary_en": "Freedom estimates 6.5 MW for its first servers in Kazakhstan. The roughly $400 million equipment order is still planned.",
+    "url": "https://www.prnewswire.com/news-releases/freedom-holding-corp-details-planned-400-million-nvidia-equipment-order-and-ai-infrastructure-in-kazakhstan-302974563.html",
+    "report": "Freedom Holding 在哈萨克斯坦的首期方案包括 432 台配备英伟达 B300 加速器的服务器，合计用电需求约 6.5 兆瓦。公司在 12 月 23 日的进展公告中表示，首笔约 4 亿美元的设备订单仍在筹备，交付取决于美国出口审批。\n\n按服务器台数均摊，每台约 15 千瓦。这个数字可以用来初估机柜密度，不能直接当作单颗芯片的发热量。要确定冷却系统规模，还需拿到各柜的实际配置、同时满载比例和液冷回路能带走的热量。",
+    "report_en": "Freedom Holding plans 432 servers equipped with NVIDIA B300 accelerators for the first phase of its Kazakhstan project. Combined power demand is estimated at 6.5 MW. In its December 23 update, the company described a planned first equipment order worth about $400 million. Delivery depends on US export approval.\n\nDividing the estimate by the server count gives roughly 15 kW per server. This helps with preliminary rack planning but says little about the heat output of an individual chip. Sizing the cooling system requires the actual rack configuration, the share of servers running at full load simultaneously and the fraction of heat that a liquid loop can capture.",
+    "added": "2026-12-24",
+    "img": "freedom-b300-server-power.jpg"
+  },
+  {
+    "id": "kara-diamond-seed",
+    "top": 5,
+    "cat": "compute",
+    "date": "2026-12-14",
+    "source": "Initialized Capital",
+    "title": "Kara 获 820 万美元种子融资，做金刚石散热片",
+    "title_en": "Kara raises $8.2M for diamond heat spreaders",
+    "summary": "12 月 14 日披露。旧金山团队从高纯金刚石生长和芯片集成入手，把热量从局部热点扩散出去。",
+    "summary_en": "Disclosed December 14. The San Francisco team is developing high-purity diamond and integrating heat spreaders into chip packages.",
+    "url": "https://initialized.com/article/kara-the-founders-building-the-backbone-of-superintelligence",
+    "report": "美国旧金山的 Kara 于 2026 年 12 月 14 日披露 820 万美元种子轮融资，由 Initialized Capital 领投。公司官网还列出 Y Combinator 的支持。投资方公布的是本轮金额，未单列各方出资额。\n\nKara 从芯片热点入手。团队生长高纯工程金刚石，将其制成均热片、器件底座或集成式导热界面，让集中在小面积内的热量向周围扩散，再由后续冷却系统带走。\n\n投资方介绍的近期工作包括降低高纯金刚石的制造成本、提高批次一致性，并解决材料与先进芯片结构的集成问题。公告未披露各项预算和量产日期。用金刚石制造半导体器件属于团队的长期计划。",
+    "report_en": "San Francisco–based Kara announced $8.2 million in seed funding on December 14, 2026. Initialized Capital led the round. Kara also lists Y Combinator as a backer. The figure covers this seed round. Individual contributions were not disclosed.\n\nKara is starting with localized hot spots on chips. The team grows high-purity engineered diamond for heat spreaders, submounts and integrated thermal interfaces. These spread concentrated heat over a larger area before the cooling system carries it away.\n\nThe investor describes near-term priorities that include lowering the cost of growing high-purity diamond, improving manufacturing consistency and integrating the material into advanced chip architectures. The announcement gives no budget breakdown or volume production date. Making semiconductor devices out of diamond remains a longer-term goal for the company.",
+    "when": "芯片散热融资",
+    "when_en": "Chip cooling funding",
+    "added": "2026-12-24",
+    "img": "kara-diamond-seed.jpg"
+  },
+  {
+    "id": "ffr-pilot-assembly",
+    "top": 3,
+    "cat": "ai",
+    "date": "2026-12-23",
+    "source": "FF Robotics",
+    "title": "机器人试装线启用，离年产一万台还有多远？",
+    "title_en": "FF Robotics starts pilot assembly in California",
+    "summary": "FFR 在圣贝纳迪诺启用新场地，先做样机验证、试装和测试，年产一万台是分期扩建目标。",
+    "summary_en": "The San Bernardino site starts with prototypes, assembly and testing. The target of 10,000 robots a year depends on phased expansion.",
+    "url": "https://www.prnewswire.com/news-releases/ff-robotics-ffr-begins-operations-at-new-robotics-manufacturing-facility-advancing-phase-two-of-its-built-in-usa-acceleration-program-302974120.html",
+    "report": "FF Robotics 宣布加州圣贝纳迪诺新场地投入运营。公司已采购设备，签订了临时协议，长期租约仍在洽谈。新场地有约 11770 平方英尺室内空间，用于多款机器人样机验证、小批试装与质量测试，涉及安防、巡检等应用。\n\n公司提出分阶段扩建至年产一万台。要判断试装能否顺利转向批量生产，可以跟踪不同机型共用工位的换线时间、每台测试耗时和一次通过率。返工会再次占用测试工位，直接影响每天能交付的数量。",
+    "report_en": "FF Robotics has opened its San Bernardino facility in California. Equipment procurement is complete and an interim agreement is in place while a long-term lease is negotiated. About 11,770 square feet of indoor space will support prototype validation, pilot assembly and quality testing for multiple models, including security and inspection robots.\n\nThe company targets capacity for 10,000 robots a year through phased expansion. To assess progress, track changeover times at shared stations, test time per unit and first-pass yield. Robots that require rework return to the same test stations, reducing the number of units that can leave the facility each day.",
+    "added": "2026-12-24",
+    "img": "ffr-pilot-assembly.jpg"
+  },
+  {
+    "id": "robosense-airy-coverage",
+    "top": 4,
+    "cat": "ai",
+    "date": "2026-12-23",
+    "source": "速腾聚创",
+    "title": "货架伸出一截，移动机器人看得见吗？",
+    "title_en": "Can a mobile robot see an overhanging load?",
+    "summary": "速腾聚创发布 Safety Airy，将 96 线三维防护、导航和避障结合在一个传感器里。",
+    "summary_en": "RoboSense combines 96-beam 3D safeguarding, navigation and obstacle avoidance in the Safety Airy sensor.",
+    "url": "https://www.prnewswire.com/news-releases/robosense-launches-safety-airy-the-worlds-first-3d-safety-lidar-certified-by-tuv-rheinland-302974308.html",
+    "report": "移动机器人经过仓库货架时，地面空着，货物却可能从上方伸进通道。只在固定高度扫描，容易漏掉这个高度之外的障碍。速腾聚创在 12 月 23 日的公告中介绍了前一天发布的 Safety Airy，其水平视场为 270 度，垂直视场为 90 度。\n\n这款传感器将三维防护和导航集成在一起。评估安装位置时，可以把实车外形和传感器视场叠在一张剖面图上，分别标出低矮托盘、悬空货物和车体自身遮挡的位置，找出仍需验证的盲区。",
+    "report_en": "A warehouse aisle can be clear at floor level while a load projects from a shelf above it. A scanner watching a single plane can miss obstacles outside that height. In a December 23 announcement, RoboSense described Safety Airy, launched the previous day, with a 270-degree horizontal and 90-degree vertical field of view.\n\nThe sensor combines 3D safeguarding and navigation. To compare mounting positions, draw the field of view over a cross section of the vehicle. Mark low pallets, suspended loads and areas obscured by the vehicle itself. The resulting map identifies potential blind spots that still need physical testing.",
+    "source_en": "RoboSense",
+    "added": "2026-12-24",
+    "img": "robosense-airy-coverage.jpg"
+  },
+  {
     "id": "chip-cooling-funding-2026",
     "cat": "compute",
     "date": "2026-12-23",
@@ -204,7 +287,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "ts2-rack-power",
-    "top": 2,
     "cat": "compute",
     "date": "2026-12-22",
     "source": "TS2 Space",
@@ -250,7 +332,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "seg-solar-inline-inspection",
-    "top": 3,
     "cat": "ai",
     "date": "2026-12-21",
     "source": "SEG Solar",
@@ -472,7 +553,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "solix-field-treatment",
-    "top": 5,
     "cat": "ai",
     "date": "2026-12-18",
     "source": "Solinftec",
@@ -1495,6 +1575,22 @@ window.NT_HUB_ITEMS = [
 
   /* ---------------- 开源工具（oss） ---------------- */
   {
+    "id": "sglang-variable-beam-replay",
+    "cat": "oss",
+    "date": "2026-12-22",
+    "source": "SGLang",
+    "title": "束宽变了，SGLang 还能复用计算图吗？",
+    "title_en": "SGLang replays graphs across beam widths",
+    "summary": "1.0.1 版支持混合束宽的解码图回放。在 H100 的一项单并发测试中，平均解码延迟下降 53.5%。",
+    "summary_en": "Version 1.0.1 can replay decoding graphs with mixed beam widths. A single-request H100 test cut mean beam decoding latency by 53.5%.",
+    "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.1",
+    "report": "束搜索会同时保留多条候选序列，不同请求想保留的条数可能不同。SGLang 1.0.1 支持为混合束宽回放解码计算图。发布说明列出一组测试，在 H100 上运行 Qwen3-0.6B，并发为 1 时，启用可变束宽计算图后，束解码平均延迟降低了 53.5%。\n\n这个数字只覆盖特定配置下的解码环节。复测时可以固定模型、输入长度和生成长度，分别回放固定束宽与混合束宽的请求，再提高并发，观察单步耗时和整批请求完成时间是否同步下降。",
+    "report_en": "Beam search keeps several candidate sequences alive, and requests can differ in how many they retain. SGLang 1.0.1 supports replaying decoding graphs for a mix of beam widths. The release notes report a 53.5% reduction in mean beam decoding latency for Qwen3-0.6B on an H100 at a concurrency of one with variable-width graphs.\n\nThe figure covers one decoding configuration. For a local comparison, hold the model and input and output lengths constant. Replay requests with uniform and mixed beam widths, then increase concurrency. Measure the time per decoding step alongside the time to finish the entire batch to see whether both improve.",
+    "logo": "github.png",
+    "added": "2026-12-24",
+    "img": "sglang-variable-beam-replay.jpg"
+  },
+  {
     "id": "jax-runtime-execution-options",
     "cat": "oss",
     "date": "2026-12-21",
@@ -1560,7 +1656,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "genesis-batched-motion",
-    "top": 4,
     "cat": "oss",
     "date": "2026-12-19",
     "source": "Genesis",
@@ -1939,8 +2034,24 @@ window.NT_HUB_ITEMS = [
 
   /* ---------------- 论文与模型（hf） ---------------- */
   {
-    "id": "cosit-simulation-record",
+    "id": "simon-humanoid-motion",
     "top": 1,
+    "cat": "hf",
+    "date": "2026-12-21",
+    "source": "SIMON · arXiv",
+    "title": "人形机器人动作没做对，能改几行程序再试吗？",
+    "title_en": "SIMON rewrites humanoid motions after a miss",
+    "summary": "智能体编写 50 赫兹全身动作程序，把计划轨迹与实际执行逐步对照，再修改动作。",
+    "summary_en": "An agent writes 50 Hz whole-body motion programs and compares intended trajectories with execution before revising the code.",
+    "url": "https://arxiv.org/abs/2612.35514",
+    "report": "SIMON 把人形机器人的全身动作写成每秒更新 50 次的程序。跟踪器执行动作，系统对照参考姿态与物理执行结果，找出脚底接触、重心转移等环节的偏差，再把验证过的修正经验留给下一次任务。这个过程保持模型权重不变。\n\n作者报告，在 1856 个仿真场景中，每组运行一次会话的解决率为 98.4%。另一项从仿真迁移到真机的实验成功了 53 次，共做了 60 次。看演示时，值得把仿真里的反复修正和真机首次执行分开统计。",
+    "report_en": "SIMON represents whole-body humanoid motion as a program updated 50 times a second. A tracker executes the motion. The system compares the reference pose with physical execution, identifies discrepancies such as contact or weight transfer errors and passes verified corrections to subsequent tasks. Model weights stay fixed throughout the process.\n\nThe authors report a 98.4% solve rate over 1,856 simulated scenes with one session per group. A separate simulation-to-hardware experiment succeeded in 53 of 60 real trials. When assessing a demonstration, count the revisions made in simulation separately from the performance of the first execution on hardware.",
+    "logo": "arxiv.svg",
+    "added": "2026-12-24",
+    "img": "simon-humanoid-motion.jpg"
+  },
+  {
+    "id": "cosit-simulation-record",
     "cat": "hf",
     "date": "2026-12-21",
     "source": "CoSiT · arXiv",
@@ -2594,6 +2705,25 @@ window.NT_HUB_ITEMS = [
 
   /* ---------------- 硕博留学 ---------------- */
   {
+    "id": "birmingham-printed-cooling",
+    "cat": "study",
+    "date": "2026-12-23",
+    "source": "伯明翰大学",
+    "title": "伯明翰热流体博士，限英国公民申请",
+    "title_en": "Birmingham cooling PhD for UK nationals",
+    "summary": "研究金属打印流道的尺寸偏差和换热表现。四年资助，每年免税津贴 2.5 万英镑。",
+    "summary_en": "Four years of support with a £25,000 annual tax-free stipend to study how printed channel geometry affects heat transfer.",
+    "url": "https://www.jobs.ac.uk/job/DUB790/phd-studentship-design-and-qualification-of-additively-manufactured-thermal-fluid-components",
+    "report": "伯明翰大学与英国制造技术中心共同资助四年制博士项目，研究金属增材制造的冷却和换热部件。学生将用计算流体力学设计渐变晶格等结构，再用 X 射线断层扫描检查打印后的真实流道，通过实验比较压降、流量分布和温度均匀性。\n\n项目仅接受英国公民，覆盖本地生全日制学费，每年免税津贴 2.5 万英镑。申请人需具备或即将取得机械、航空、制造等相关学位，掌握传热与流体力学。英国时间 2027 年 2 月 26 日 17:00 截止，另有场地准入等审查。",
+    "report_en": "The University of Birmingham and the Manufacturing Technology Centre jointly fund a four-year PhD on metal additive manufacturing for cooling and heat exchange. The student will design structures such as graded lattices using CFD, inspect printed flow passages with X-ray computed tomography and measure pressure loss, flow distribution and temperature uniformity.\n\nOnly UK nationals are eligible. Funding covers full-time home tuition fees and a tax-free annual stipend of £25,000. Applicants should hold or expect a relevant degree in mechanical, aerospace, manufacturing or related engineering and understand heat transfer and fluid mechanics. Applications close at 17:00 UK time on February 26, 2027. Separate site access and security checks apply.",
+    "source_en": "University of Birmingham",
+    "logo": "birmingham.svg",
+    "deadline": "2027-02-26",
+    "when": "英国 · 2027 年 10 月拟入学",
+    "when_en": "UK · Proposed start October 2027",
+    "added": "2026-12-24"
+  },
+  {
     "id": "imperial-solar-process-heat",
     "cat": "study",
     "date": "2026-12-17",
@@ -2909,6 +3039,24 @@ window.NT_HUB_ITEMS = [
     logo: "cwru.svg" },
 
   /* ---------------- 会议与竞赛 ---------------- */
+  {
+    "id": "cug-copt-in-memory",
+    "cat": "contest",
+    "date": "2026-12-22",
+    "source": "中国地质大学（武汉）",
+    "title": "武汉学术报告：用 CoPt-SOT 器件做存内计算",
+    "title_en": "Wuhan seminar on CoPt-SOT in-memory computing",
+    "summary": "12 月 28 日 14:30，信息楼 105。学院公告列出存内计算应用报告，未说明校外入场方式。",
+    "summary_en": "December 28 at 14:30, Information Building 105. The notice gives no instructions for off-campus visitors.",
+    "url": "https://au.cug.edu.cn/info/1057/15884.htm",
+    "report": "中国地质大学（武汉）人工智能与自动化学院于 12 月 22 日发布研究生学术报告安排。第 24 期定于 12 月 28 日 14:30 在信息楼 105 举行，博士研究生杨柳将介绍基于 CoPt-SOT 器件的存内计算应用研究。\n\n对做芯片功耗和热设计的人，值得听的是能耗比较包含哪些环节。可以关注数据写入、外围读出和阵列计算各占多少，以及连续运算时温度是否影响读出结果。公告仅列出报告题目和时间地点，校外听众出发前请先向学院确认入场方式。",
+    "report_en": "The School of Artificial Intelligence and Automation at China University of Geosciences in Wuhan posted its graduate seminar schedule on December 22. Session 24 takes place in Room 105 of the Information Building at 14:30 on December 28. Doctoral student Yang Liu will present research on in-memory computing using CoPt-SOT devices.\n\nFor chip power and thermal engineers, an interesting question is where the energy accounting begins and ends. How much goes to data writes, peripheral readout and array computation? Does temperature affect readout during sustained operation? The notice lists the topic, time and venue. Visitors from outside the university should check access with the school before travelling.",
+    "source_en": "China University of Geosciences (Wuhan)",
+    "when": "12 月 28 日 14:30 · 武汉",
+    "when_en": "December 28, 14:30 · Wuhan",
+    "deadline": "2026-12-28",
+    "added": "2026-12-24"
+  },
   {
     "id": "icaiagent-suzhou-call",
     "cat": "contest",
@@ -3371,6 +3519,54 @@ window.NT_HUB_ITEMS = [
     logo: "ctf-for-science.svg" },
 
   /* ---------------- 实习与工作（jobs） ---------------- */
+  {
+    "id": "nuro-unusual-scenes",
+    "cat": "jobs",
+    "date": "2026-12-22",
+    "source": "Nuro",
+    "title": "Nuro 招高级机器学习工程师，处理罕见路况",
+    "title_en": "Nuro hires an ML engineer for rare road events",
+    "summary": "加州山景城，基本年薪 193,930 至 291,150 美元。负责施工、封路等少见场景下的感知与规划。",
+    "summary_en": "Mountain View, California. Base pay is $193,930–291,150 a year for work on perception and planning in unusual road conditions.",
+    "url": "https://nuro.ai/careersitem?gh_jid=8357717",
+    "report": "自动驾驶公司 Nuro 在加州山景城招聘高级机器学习工程师，研究施工区、临时封路、紧急车辆和传感器性能下降等少见情况。工作从挖掘行车数据、筛选样本开始，延伸到训练感知模型、改进规划和部署验证。\n\n岗位要求计算机、人工智能、数学等相关硕士或博士学位，至少三年大规模数据和深度网络经验，博士阶段的研究也计入。需掌握 Python 或 C++，并有主动学习、模型可解释性、模仿学习等方向之一的实践。基本年薪 193930 至 291150 美元，另有奖金和股权机会。\n\n项目介绍可以选一次误判，说明如何找到更多相似片段，并检验改进是否影响正常道路上的表现。",
+    "report_en": "Autonomous driving company Nuro is hiring a senior machine learning engineer in Mountain View, California. The team tackles construction zones, temporary closures, emergency vehicles and sensor degradation. Work spans mining driving data, selecting examples, training perception models, improving planning and deploying changes.\n\nApplicants need a relevant master’s or doctoral degree and three or more years working with deep networks and large datasets. Doctoral research counts. The role requires Python or C++ and experience in an area such as active learning, interpretability or imitation learning. Annual base pay is $193,930 to $291,150, with bonus and equity eligibility.\n\nA useful project example would trace one misclassification through the search for similar clips and show how the fix affected ordinary driving.",
+    "when": "美国 · 山景城",
+    "when_en": "Mountain View, CA",
+    "added": "2026-12-24"
+  },
+  {
+    "id": "nuro-scenario-reconstruction",
+    "cat": "jobs",
+    "date": "2026-12-21",
+    "source": "Nuro",
+    "title": "Nuro 暑期实习：从行车视频重建险情",
+    "title_en": "Nuro internship in 4D scene reconstruction",
+    "summary": "2027 年暑期，山景城。将险情视频转成闭环仿真，基本月薪 11,500 至 14,000 美元。",
+    "summary_en": "Summer 2027 in Mountain View. Turn near-miss footage into closed-loop simulation for $11,500–14,000 per month in base pay.",
+    "url": "https://nuro.ai/careersitem?gh_jid=8470431",
+    "report": "Nuro 在加州山景城招 2027 年暑期场景重建实习生。团队把行车记录仪拍下的事故、险情和带时间信息的轨迹数据转成可控的传感器仿真，用来测试自动驾驶系统如果换个时机减速，周围场景会怎样变化。\n\n实习涉及相机定位、深度估计、动态物体跟踪、三维高斯泼溅和视频世界模型。申请人须在读博士或已完成论文型硕士，专业包括计算机、机器人、航空航天、电气和系统工程等。要求熟练使用 Python、PyTorch，并有三维视觉或场景建模等实践。基本月薪 11500 至 14000 美元。\n\n作品可以将重建轨迹与原始视频对齐，再展示改变车辆控制输入后，如何检验画面和物体运动是否一致。",
+    "report_en": "Nuro is hiring a summer 2027 scenario reconstruction intern in Mountain View, California. The team turns dashcam footage of crashes and near misses and time-stamped trajectories into controllable sensor simulations. These let engineers test how a scene evolves if an autonomous vehicle brakes at a different moment.\n\nThe work involves camera localization, depth estimation, tracking, 3D Gaussian splatting and video world models. Applicants must be pursuing a PhD or have completed a thesis-based master’s in a relevant discipline such as computer science, robotics or engineering. Python, PyTorch and practical 3D vision or related modeling experience are required. Monthly base pay is $11,500 to $14,000.\n\nA portfolio example could align reconstructed tracks with the original footage and check consistency after changing vehicle control inputs.",
+    "when": "美国 · 山景城",
+    "when_en": "Mountain View, CA",
+    "added": "2026-12-24"
+  },
+  {
+    "id": "lightmatter-photonics-test",
+    "cat": "jobs",
+    "date": "2026-12-12",
+    "source": "Lightmatter",
+    "title": "Lightmatter 招光子芯片测试工程师",
+    "title_en": "Lightmatter seeks a photonics test engineer",
+    "summary": "负责激光器晶圆和封装测试，工作地点为加州山景城，基本年薪 18.7 万至 22 万美元。",
+    "summary_en": "The Mountain View role covers wafer and package tests for lasers. Annual base pay is $187,000–220,000.",
+    "url": "https://boards.greenhouse.io/lightmatter/jobs/5506046008?gh_jid=5506046008",
+    "report": "开发数据中心光互连的 Lightmatter 在加州山景城招聘资深光子测试工程师。岗位负责激光器从首批芯片到量产的晶圆级与封装级测试，需与外包封测团队统一测试方法，和可靠性团队一起对比应力试验前后的数据。\n\n招聘页列出的要求为光子学、物理、电气工程等相关硕士学位及至少六年光子测试经验，另将相关博士且具备三年以上经验列为优先条件。需要硅光晶圆量产测试经验，熟悉光谱仪、误码仪等设备，并能编程实现自动测试。基本年薪 18.7 万至 22 万美元，另有股权激励。\n\n可准备一个晶圆与封装测试结果不一致的案例，说明如何排除测量系统误差并定位缺陷。",
+    "report_en": "Lightmatter develops optical interconnects for data centers. Its staff photonics test engineer in Mountain View, California will develop laser tests from first silicon through volume production. The role involves coordinating wafer and package tests with outsourced assembly and test partners and comparing data before and after reliability stress tests.\n\nThe listing requires a relevant master’s degree and six or more years of photonics testing experience. It separately lists a relevant PhD with at least three years of experience as preferred. Candidates need production silicon photonics wafer testing, optical instrumentation and automation skills. Annual base pay is $187,000 to $220,000 plus equity incentives.\n\nA useful example would explain how a mismatch between wafer and package results was traced to a defect after ruling out measurement error.",
+    "when": "美国 · 山景城",
+    "when_en": "Mountain View, CA",
+    "added": "2026-12-24"
+  },
   {
     "id": "physicsx-domain-product",
     "cat": "jobs",
