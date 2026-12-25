@@ -13,6 +13,73 @@
 window.NT_HUB_ITEMS = [
   /* ---------------- 物理 AI 与先进计算（ai / compute） ---------------- */
   {
+    "id": "worldrua-scene-memory",
+    "top": 3,
+    "cat": "ai",
+    "date": "2026-12-23",
+    "source": "WorldRUA · arXiv",
+    "title": "双臂机器人动手前，先在场景模型里试一遍",
+    "title_en": "WorldRUA rehearses each move before acting",
+    "summary": "模型拿不准接触位置时，机器人会换个角度看。真实双臂实验中，12 次尝试独立完成 8 次。",
+    "summary_en": "A dual-arm robot completed 8 of 12 real trials unaided, up from 5 for the comparison system.",
+    "url": "https://arxiv.org/abs/2612.38306",
+    "report": "机械臂准备抓起桌上的工具，需要把整间屋子都建模吗？WorldRUA 只在下一步可能接触的位置精细建模，其余区域保留粗略轮廓。机器人先预演动作，遇到看不清的地方就移动相机补拍。同一场景换任务时，已有信息还能复用。\n\n在 RoboTwin 2.0 仿真测试中，采用相同智能体模型的对照组成功率为 85.0%，新方法达到 90.6%。换到真实双臂机器人，三项任务共 12 次尝试，独立完成次数从 5 次增至 8 次。样本仍小，下一步值得看物体被挪动后，系统能否及时更新记忆。",
+    "report_en": "Does a robot need a detailed model of a whole room to pick up a tool? WorldRUA models likely contact points precisely and keeps the rest of the scene coarse. It rehearses each move and shifts the camera to resolve uncertainty. It can reuse that scene model for later tasks.\n\nIn RoboTwin 2.0 simulations, success reached 90.6%, compared with 85.0% for the strongest baseline using the same agent model. On a real dual-arm robot, unaided completions rose from 5 to 8 in 12 trials across three tasks. Given the small sample, a useful next test is whether the system notices when someone moves a previously mapped object.",
+    "logo": "arxiv.svg",
+    "added": "2026-12-25",
+    "img": "worldrua-scene-memory.jpg"
+  },
+  {
+    "id": "lightmanip-plan-grip",
+    "cat": "ai",
+    "date": "2026-12-24",
+    "source": "Light Origins",
+    "title": "LightManip-0 先选抓法，再调握力",
+    "title_en": "LightManip-0 separates plans from grip control",
+    "summary": "Light Origins 开放操作模型 API 公测，展示双臂协作、物品重排和工具使用。",
+    "summary_en": "Light Origins opened an API beta for tasks including two-arm coordination, rearranging objects and using tools.",
+    "url": "https://www.prnewswire.com/news-releases/light-origins-unveils-lightmanip-0-a-general-purpose-foundation-model-for-zero-shot-manipulation-across-robots-environments-and-tasks-302974753.html",
+    "report": "同一个杯子可以握杯身，也可以勾杯柄。Light Origins 于 12 月 24 日开放 LightManip-0 的 API 公测。模型接收指令和实时画面，先用语言选定操作策略，再由底层控制器处理物品移位、变形时的抓握调整。\n\n公司展示了双臂协作、物品重排和使用工具，并称模型在新平台、新环境和新任务组合上无需额外微调。公告没有给出各类任务的成功率。试用时可以固定指令，分别更换夹爪和物体材质，记录错误出在选错抓法还是执行中打滑。",
+    "report_en": "A robot can grasp a cup by its body or hook the handle. Light Origins opened the LightManip-0 API beta on December 24. Given an instruction and live images, the model selects a strategy in words. A low-level controller then adjusts the grip as an object moves or deforms.\n\nThe company demonstrated two-arm coordination, object rearrangement and tool use. It reports transfer to unfamiliar robots, environments and task combinations without additional fine-tuning. The announcement gives no success rates by task. A useful trial would keep the instruction fixed, vary the gripper and material separately, and distinguish a poor grasp choice from a slip during execution.",
+    "added": "2026-12-25",
+    "img": "lightmanip-plan-grip.jpg"
+  },
+  {
+    "id": "bare-die-liquid-metal-test",
+    "top": 2,
+    "cat": "compute",
+    "date": "2026-12-17",
+    "source": "中科院工程热物理所",
+    "title": "裸片散热实验，换掉硅脂后温度降了多少？",
+    "title_en": "A liquid metal interface on a bare die test rig",
+    "summary": "在 800 W/cm² 热流密度下连续测试 800 分钟，热源比使用商用硅脂时低约 10 ℃。",
+    "summary_en": "At 800 W/cm², the heat source stayed about 10 °C cooler than with commercial grease over an 800-minute test.",
+    "url": "https://iet.cas.cn/news/kyjz/202612/t20261217_8326277.html",
+    "report": "中科院工程热物理所用环氧树脂包裹镓铟液滴，抑制液态金属对铝基底的腐蚀，再用棒状石墨烯和球形金刚石搭起导热通路。填料体积分数为 75% 时，材料在 80 ℃、20 psi 下测得的面积热阻为 0.054 cm²·K/W。\n\n在模拟裸片台架上，热流密度从 300 到 800 W/cm²，热源相对商用硅脂最高降温约 13 ℃。固定在 800 W/cm² 连续测试 800 分钟，温差保持在约 10 ℃。做选型时还要核对装配压力和热循环后的表现。",
+    "report_en": "Researchers at the Institute of Engineering Thermophysics wrapped gallium-indium droplets in epoxy to limit corrosion of aluminum. Graphene rods and diamond spheres formed paths for heat. At a filler volume fraction of 75%, the team measured an area-normalized thermal resistance of 0.054 cm²·K/W at 80 °C and 20 psi.\n\nOn a simulated bare die, the heat source ran up to about 13 °C cooler than with commercial grease over a range of 300 to 800 W/cm². The advantage held near 10 °C for 800 minutes at 800 W/cm². Engineers selecting a material still need to check assembly pressure and performance after thermal cycling.",
+    "source_en": "Institute of Engineering Thermophysics, CAS",
+    "added": "2026-12-25",
+    "img": "bare-die-liquid-metal-test.jpg"
+  },
+  {
+    "id": "karman-co2-series-b",
+    "top": 4,
+    "cat": "compute",
+    "date": "2026-12-11",
+    "source": "Karman Industries",
+    "title": "Karman 获 3.2 亿美元，扩产数据中心制冷机组",
+    "title_en": "Karman raises $320M for data center cooling",
+    "summary": "B 轮由 Interlagos 和 Riot Ventures 共同领投。首批 10 MW 超临界二氧化碳机组计划于 2027 年夏交付。",
+    "summary_en": "Interlagos and Riot Ventures co-led the Series B. Karman expects its first 10 MW cooling units to ship in summer 2027.",
+    "url": "https://www.globenewswire.com/news-release/2026/12/11/3419919/0/en/karman-industries-raises-320-million-to-build-modern-thermal-and-power-infrastructure-for-ai.html",
+    "report": "美国洛杉矶的 Karman Industries 于 12 月 11 日宣布完成 3.2 亿美元 B 轮融资，投后估值 16 亿美元。Interlagos 与 Riot Ventures 共同领投，参投方包括 Activate Capital、B Capital Group、Google、Jane Street、微软和 Vertiv 等。\n\n这笔资金投向数据中心设施侧的制冷设备。单台机组采用 10 MW 超临界二氧化碳闭式循环，在工厂完成组装，到现场替代传统冷水机组。公司称机组运行时无需耗水。评估整座机房的用水量还需核对其他环节。\n\n资金将用于加州托伦斯一厂扩产、洛杉矶工程与制造团队扩招，并为计划于 2028 年建设的二厂做准备。一厂年产能目标为 2 GW，首批设备预计于 2027 年夏季交付。",
+    "report_en": "Los Angeles-based Karman Industries announced a $320 million Series B on December 11 at a post-money valuation of $1.6 billion. Interlagos and Riot Ventures co-led the round. Participants included Activate Capital, B Capital Group, Google, Jane Street, Microsoft and Vertiv.\n\nThe investment targets cooling at the facility level. Each 10 MW unit uses supercritical carbon dioxide in a closed loop. Karman assembles the equipment at the factory to replace conventional chillers on site. The company reports zero water consumption during operation of the unit. A facility-wide water estimate would also need to account for other systems.\n\nThe funding will expand production in Torrance, California, support engineering and manufacturing hires in Los Angeles and prepare for a second factory planned for 2028. The first plant targets 2 GW of annual capacity. Karman expects initial deliveries in summer 2027.",
+    "when": "数据中心散热融资",
+    "when_en": "Data center cooling funding",
+    "added": "2026-12-25",
+    "img": "karman-co2-series-b.jpg"
+  },
+  {
     "id": "giec-data-center-heat",
     "cat": "compute",
     "date": "2026-12-23",
@@ -30,7 +97,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "freedom-b300-server-power",
-    "top": 2,
     "cat": "compute",
     "date": "2026-12-23",
     "source": "Freedom Holding",
@@ -46,7 +112,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "kara-diamond-seed",
-    "top": 5,
     "cat": "compute",
     "date": "2026-12-14",
     "source": "Initialized Capital",
@@ -64,7 +129,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "ffr-pilot-assembly",
-    "top": 3,
     "cat": "ai",
     "date": "2026-12-23",
     "source": "FF Robotics",
@@ -80,7 +144,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "robosense-airy-coverage",
-    "top": 4,
     "cat": "ai",
     "date": "2026-12-23",
     "source": "速腾聚创",
@@ -451,6 +514,7 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "asu-factory-ai-scheduling",
+    "top": 5,
     "cat": "ai",
     "date": "2026-12-18",
     "source": "Arizona State University",
@@ -1575,6 +1639,22 @@ window.NT_HUB_ITEMS = [
 
   /* ---------------- 开源工具（oss） ---------------- */
   {
+    "id": "nemo-speech-word-timing",
+    "cat": "oss",
+    "date": "2026-12-17",
+    "source": "NVIDIA · GitHub",
+    "title": "NeMo Speech 3.1 给转写文本逐词对时",
+    "title_en": "NeMo Speech 3.1 adds word alignment",
+    "summary": "支持最长一小时录音的离线转写，提供 16 份微调教程。",
+    "summary_en": "The release includes 16 fine-tuning tutorials and tools for transcribing recordings up to an hour long.",
+    "url": "https://github.com/NVIDIA-NeMo/Speech/releases/tag/v3.1.0",
+    "report": "想从一小时的实验录音里找到某次报警，逐词标出时间比翻整篇文字更方便。NVIDIA 的 NeMo Speech 3.1.0 增加了词级时间戳对齐工具。配套的 Nemotron 3.5 Transcribe 支持 40 种语言的离线转写，可以提供专用词表，也能要求区分说话人。\n\n新版提供 16 份微调教程，部署组件指定 vLLM 0.33.0。准备处理工程访谈时，可以先选一段包含设备型号、单位和多人插话的录音，分别核对术语拼写和跳转到原声的时间偏差。",
+    "report_en": "Word timestamps make it easier to find a particular alarm in an hour of lab audio. NVIDIA added word alignment tools in NeMo Speech 3.1.0. Its Nemotron 3.5 Transcribe model supports offline transcription in 40 languages for recordings up to one hour. Users can supply specialized vocabulary and request speaker labels.\n\nThe release includes 16 fine-tuning tutorials and pins the SpeechLM serving package to vLLM 0.33.0. For engineering interviews, try a short sample containing equipment names, units and overlapping voices. Check the spelling of technical terms separately from the timing error when jumping back to the original audio.",
+    "logo": "github.png",
+    "added": "2026-12-25",
+    "img": "nemo-speech-word-timing.jpg"
+  },
+  {
     "id": "sglang-variable-beam-replay",
     "cat": "oss",
     "date": "2026-12-22",
@@ -2034,8 +2114,40 @@ window.NT_HUB_ITEMS = [
 
   /* ---------------- 论文与模型（hf） ---------------- */
   {
-    "id": "simon-humanoid-motion",
+    "id": "mora-world-robot-practice",
     "top": 1,
+    "cat": "hf",
+    "date": "2026-12-24",
+    "source": "MoRA-World · arXiv",
+    "title": "机器人看一次示范，能在仿真里练多少遍？",
+    "title_en": "MoRA-World turns one demo into many trials",
+    "summary": "5 项任务中，加入模拟练习后，真机平均成功率从 18% 提高到 66%。",
+    "summary_en": "Mean real-world success rose from 18% to 66% across five tasks.",
+    "url": "https://arxiv.org/abs/2612.40964",
+    "report": "机器人抓错了东西，谁来把桌子摆回原样？MoRA-World 让机器人先在虚拟场景里反复练习。研究团队用超过 5000 小时的操作视频预训练模型，素材来自七种机器人平台和人手。模型根据三维轨迹同步生成头部和手腕视角。\n\n只需一次示范，程序就能为不同摆放方式规划动作，失败后重新规划。仿真验证过的轨迹配上生成的画面，再用于训练。三项桌面任务和两项移动任务中，真机平均成功率从基线的 18% 提高到 66%。复现时值得单独检查物体滑落后，机器人能否重新抓稳。",
+    "report_en": "Who resets the table every time a robot drops an object? MoRA-World lets a robot practice in a virtual scene. The researchers pretrained their simulator on over 5,000 hours of video from seven robot platforms and human hands. It generates synchronized head and wrist views guided by 3D motion.\n\nFrom one demonstration, a program plans actions for new object layouts and replans after failures. The team paired trajectories verified in simulation with generated views for training. Across three tabletop and two mobile tasks, mean success on real robots rose from the baseline of 18% to 66%. A useful follow-up test would isolate how often the robot recovers after an object slips.",
+    "logo": "arxiv.svg",
+    "added": "2026-12-25",
+    "img": "mora-world-robot-practice.jpg"
+  },
+  {
+    "id": "oneflow-rolling-actions",
+    "cat": "hf",
+    "date": "2026-12-22",
+    "source": "OneFlow · arXiv",
+    "title": "OneFlow 让机器人提前准备下一段动作",
+    "title_en": "OneFlow prepares robot actions in parallel",
+    "summary": "多段动作并行去噪，GR00T N1.7 的动作生成延迟降至 9.77 毫秒。",
+    "summary_en": "Parallel denoising cut action generation latency to 9.77 ms on GR00T N1.7.",
+    "url": "https://arxiv.org/abs/2612.37079",
+    "report": "机器人执行当前动作时，能否顺手算好下一步？OneFlow 把连续几段动作排成队列，每段处在不同的去噪阶段。每次重新规划，模型只做一次前向计算，同时推进多段动作。排在最前面的一段完成去噪，后面的动作还能根据最新画面修正。\n\n论文在三个仿真平台上比较了多类策略。配合专用执行引擎，OneFlow+ 在 GR00T N1.7 和 Fast-WAM 上生成动作分别耗时 9.77 和 16.62 毫秒。部署时还要把相机采集、通信和执行器响应计入控制周期。",
+    "report_en": "Can a robot prepare its next move while executing the current one? OneFlow places successive action chunks at different stages of denoising. Each replanning step advances the entire queue with a single forward pass. The first chunk becomes ready for execution while newer observations can still change the later chunks.\n\nThe researchers compared several policy families across three simulation platforms. With a specialized execution engine, OneFlow+ generated actions in 9.77 milliseconds for GR00T N1.7 and 16.62 milliseconds for Fast-WAM. To estimate the full control cycle on a working robot, engineers also need to measure camera acquisition, communication and actuator response times.",
+    "logo": "arxiv.svg",
+    "added": "2026-12-25",
+    "img": "oneflow-rolling-actions.jpg"
+  },
+  {
+    "id": "simon-humanoid-motion",
     "cat": "hf",
     "date": "2026-12-21",
     "source": "SIMON · arXiv",
@@ -2705,6 +2817,23 @@ window.NT_HUB_ITEMS = [
 
   /* ---------------- 硕博留学 ---------------- */
   {
+    "id": "birmingham-dyson-vibration-boiling",
+    "cat": "study",
+    "date": "2026-12-23",
+    "source": "伯明翰大学 · Dyson",
+    "title": "伯明翰大学与戴森博士课题，振动如何影响沸腾？",
+    "title_en": "Dyson PhD on boiling and vibration",
+    "summary": "四年资助面向符合英国本土学费资格的申请人，含至少三个月戴森研究实习。",
+    "summary_en": "Four years of funding target UK Home fee applicants. The project includes at least three months at Dyson.",
+    "url": "https://www.jobs.ac.uk/job/DUB784/phd-studentship-university-of-birmingham-dyson-phd-studentship-surface-vibration-effects-on-boiling-heat-transfer",
+    "report": "加热表面振动时，气泡会更早脱离吗？液体能多快重新覆盖发热区域？伯明翰大学和戴森合作的博士项目将改变振动频率、幅值和模式，结合实验与数值建模，研究气泡生长、脱离与换热效果。\n\n项目由 EPSRC 与戴森合作支持四年，含至少三个月的戴森研究实习。资助面向符合英国本土学费资格者，津贴金额未列明。申请人须已获或预计获得机械工程或相近专业二等一及以上荣誉学位。2027 年 7 月 1 日截止，预计同年 9 月或 10 月入学。",
+    "report_en": "Do bubbles detach sooner when a heated surface vibrates? How quickly does liquid return to cover the hot area? This University of Birmingham PhD with Dyson combines experiments and numerical modeling. The researcher will vary vibration frequency, amplitude and pattern to study bubble growth, departure and heat transfer.\n\nThe four-year EPSRC studentship includes at least three months of research at Dyson. Funding is intended for applicants eligible for UK Home fees. No stipend amount is listed. Applicants should hold or expect at least a 2:1 honors degree in mechanical engineering or a closely related field. Applications close July 1, 2027, for an expected September or October start.",
+    "logo": "birmingham.svg",
+    "source_en": "University of Birmingham · Dyson",
+    "deadline": "2027-07-01",
+    "added": "2026-12-25"
+  },
+  {
     "id": "birmingham-printed-cooling",
     "cat": "study",
     "date": "2026-12-23",
@@ -3039,6 +3168,24 @@ window.NT_HUB_ITEMS = [
     logo: "cwru.svg" },
 
   /* ---------------- 会议与竞赛 ---------------- */
+  {
+    "id": "hangzhou-thermal-kinetics",
+    "cat": "contest",
+    "date": "2026-12-22",
+    "source": "中国化学会",
+    "title": "杭州热分析会议征稿，含 AI 与实验数据处理",
+    "title_en": "Hangzhou meeting invites AI in thermal analysis",
+    "summary": "2027 年 4 月 16 至 18 日在杭州举行，首轮通知列出热分析软件、量热实验和 AI 研究等方向。",
+    "summary_en": "The April 16–18 meeting invites work on software, calorimetry and AI methods in thermal analysis.",
+    "url": "https://www.chemsoc.org.cn/meeting/home/announcement/a7751.html",
+    "report": "中国化学会 12 月 22 日发布第十届全国热分析动力学与热动力学学术会议首轮通知。会议将于 2027 年 4 月 16 至 18 日在杭州举行，16 日报到，17 日下午安排分会场报告，18 日上午闭幕。\n\n征文涵盖人工智能在热分析动力学和热动力学中的应用，也包括实验方法、数据处理软件和量热研究。做材料热分解预测的团队可以把实验升温速率、模型拟合与独立验证结果放在一起展示。会前缴费优惠到 4 月 2 日，首轮通知尚未列出投稿截止日。",
+    "report_en": "The Chinese Chemical Society issued its first call on December 22 for the tenth national meeting on thermal analysis kinetics and thermokinetics. The event runs April 16–18, 2027 in Hangzhou. Registration is on April 16, parallel sessions follow on the afternoon of April 17 and the meeting closes the next morning.\n\nTopics include AI methods, experimental techniques, data processing software and calorimetry. Teams modeling thermal decomposition could present heating rates alongside model fits and independent validation results. The early payment discount ends April 2. The first announcement does not specify a submission deadline.",
+    "source_en": "Chinese Chemical Society",
+    "deadline": "2027-04-18",
+    "when": "2027 年 4 月 16–18 日 · 杭州",
+    "when_en": "Apr 16–18, 2027 · Hangzhou",
+    "added": "2026-12-25"
+  },
   {
     "id": "cug-copt-in-memory",
     "cat": "contest",
@@ -3519,6 +3666,48 @@ window.NT_HUB_ITEMS = [
     logo: "ctf-for-science.svg" },
 
   /* ---------------- 实习与工作（jobs） ---------------- */
+  {
+    "id": "nuro-routing-product",
+    "cat": "jobs",
+    "date": "2026-12-23",
+    "source": "Nuro",
+    "title": "Nuro 招自动驾驶路线规划产品经理",
+    "title_en": "Nuro seeks a routing product lead",
+    "summary": "美国山景城，要求至少 8 年工作经验，其中至少 5 年负责产品管理或相关工作。",
+    "summary_en": "The Mountain View role requires eight years of experience, including five in product management or related leadership.",
+    "url": "https://nuro.ai/careersitem?gh_jid=8510389",
+    "report": "自动驾驶公司 Nuro 在美国加州山景城招聘 Staff 级路线规划产品经理。工作包括确定路线质量、途经点位置、预计到达时间和可靠性的评价标准，与地图、自动驾驶和运营团队共同决定新区域何时具备上线条件。\n\n同一条路可能只在某个时段允许通行。产品经理要把道路限制、电子围栏和合作方要求转成可复用的配置。要求至少 8 年工作经验，其中至少 5 年为产品管理或相关产品领导经历，具备工程、计算机、机器人或机器学习等相关学位，高学历优先。\n\n基本年薪为 193,930 至 291,150 美元，未列截止日。做过导航或车队调度的申请人，可以选一次绕行案例，说明如何平衡到达时间与自动驾驶可通行范围。",
+    "report_en": "Self-driving technology company Nuro is hiring a Staff Product Manager for routing in Mountain View, California. The role defines how to evaluate route quality, waypoint placement, arrival times and reliability. The manager works with mapping, autonomy and operations teams to decide when a new area is ready for launch.\n\nRoad access can change by time of day. The manager translates restrictions, geofences and partner needs into reusable settings. Candidates need eight years of experience, including five in product management or related leadership, and a relevant technical degree such as engineering, computer science, robotics or machine learning. An advanced degree is preferred.\n\nBase pay is $193,930 to $291,150. No deadline is listed. Navigation or fleet specialists could explain a detour decision that balanced arrival time against where the vehicle could operate autonomously.",
+    "added": "2026-12-25"
+  },
+  {
+    "id": "nuro-onboard-cpp",
+    "cat": "jobs",
+    "date": "2026-12-18",
+    "source": "Nuro",
+    "title": "Nuro 招车载 C++ 工程师，定位系统延迟",
+    "title_en": "Nuro seeks a staff C++ engineer for vehicles",
+    "summary": "加州山景城，涉及车载系统集成、性能分析与硬件驱动，要求至少 7 年相关行业经验。",
+    "summary_en": "The Mountain View role spans onboard integration, performance and device drivers. It requires seven years of relevant experience.",
+    "url": "https://nuro.ai/careersitem?gh_jid=8501183",
+    "report": "自动驾驶公司 Nuro 在美国加州山景城招聘 Staff 级车载基础设施软件工程师。岗位涉及三个方向，包括把自动驾驶算法集成到不同车型的软件系统、定位性能瓶颈，以及让车载设备和驱动稳定协作。\n\n要求具备扎实的 C++ 能力、至少 7 年相关行业经验，以及计算机科学、电子工程、计算机工程、机器人或相关专业的本科、硕士或博士学位。团队关注多线程、操作系统、机器人硬件和异构计算经验，也列出了 perf、Perfetto 和 NVIDIA Nsight 等分析工具。\n\n基本年薪为 235,030 至 352,290 美元，未列截止日。适合做过车载或机器人实时系统的人。可以准备一段实际追踪记录，展示如何区分计算耗时、线程等待和设备通信延迟。",
+    "report_en": "Autonomous driving company Nuro is hiring a Staff Software Engineer for onboard infrastructure in Mountain View, California. The posting covers integrating driving algorithms across vehicle platforms, identifying performance bottlenecks and getting onboard devices and drivers to work reliably together.\n\nCandidates need strong C++ skills, at least seven years of relevant industry experience and a bachelor’s, master’s or doctoral degree in computer science, electrical engineering, computer engineering, robotics or a related field. Relevant areas include multithreading, operating systems, robotics hardware and heterogeneous computing. The posting mentions perf, Perfetto and NVIDIA Nsight.\n\nBase pay is $235,030 to $352,290. No deadline is listed. Vehicle or robotics engineers could bring a trace showing how they separated computation time from thread waits and device communication delays.",
+    "added": "2026-12-25"
+  },
+  {
+    "id": "tenstorrent-system-diagnostics",
+    "cat": "jobs",
+    "date": "2026-12-14",
+    "source": "Tenstorrent",
+    "title": "Tenstorrent 招 AI 机架出厂诊断工程师",
+    "title_en": "Tenstorrent seeks a diagnostics engineer",
+    "summary": "加拿大多伦多混合办公，负责从 PCIe 卡到整机架的功能与热应力测试。",
+    "summary_en": "The Toronto hybrid role covers functional and thermal stress tests from individual PCIe cards to full racks.",
+    "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5322917007",
+    "report": "AI 芯片与计算系统公司 Tenstorrent 在加拿大多伦多招聘系统诊断开发工程师，采用混合办公。团队为 PCIe 卡、工作站和整机架开发出厂测试软件，覆盖内存、以太网、固件和热应力，并把功耗、散热和设备遥测数据转成产线可执行的判定标准。\n\n要求计算机工程、计算机科学或相关专业本科或硕士学位，至少 5 年诊断、制造测试或硬件验证等经验，熟悉 Linux 下的 Python 和 Shell 脚本，以及 PCIe、BIOS 和 BMC。职位标为 Staff，实际级别按面试确定。\n\n岗位未列薪资和截止日，录用涉及美国出口管制技术访问资格。适合既做过硬件调试又写过自动化测试的人，可准备一次从异常温度读数追查到板级故障的案例。",
+    "report_en": "AI hardware company Tenstorrent is hiring a diagnostics developer for a hybrid role in Toronto, Canada. The team builds factory tests for PCIe cards, workstations and full racks. Tests cover memory, Ethernet, firmware and thermal stress. Engineers turn power, cooling and telemetry data into clear pass criteria for production operators.\n\nCandidates need a bachelor’s or master’s degree in computer engineering, computer science or a related field and five years of relevant diagnostics, manufacturing test or validation experience. Linux, Python, shell scripting, PCIe, BIOS and BMC knowledge matter. The posting specifies Staff level, with final leveling based on interviews.\n\nNo salary or deadline is listed. Employment depends on eligibility to access US export-controlled technology. Applicants could explain how they traced an abnormal temperature reading to a board fault.",
+    "added": "2026-12-25"
+  },
   {
     "id": "nuro-unusual-scenes",
     "cat": "jobs",
