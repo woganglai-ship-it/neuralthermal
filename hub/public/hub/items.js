@@ -13,8 +13,56 @@
 window.NT_HUB_ITEMS = [
   /* ---------------- 物理 AI 与先进计算（ai / compute） ---------------- */
   {
-    "id": "worldrua-scene-memory",
+    "id": "sengkang-depot-dr5",
+    "top": 1,
+    "cat": "ai",
+    "date": "2026-12-25",
+    "source": "黑芝麻智能",
+    "title": "新加坡地铁车辆段，机器人怎么送零件？",
+    "title_en": "A delivery robot at a Singapore rail depot",
+    "summary": "盛港车辆段设置近 20 个停靠点，DR5 在室内外混行环境中完成跨楼配送试点。",
+    "summary_en": "The DR5 pilot tested deliveries between buildings along a route with nearly 20 stops in Sengkang.",
+    "url": "https://www.prnasia.com/story/561830-1.shtml",
+    "report": "维修人员从仓库取一个零件，往往要来回穿过几栋楼。黑芝麻智能 12 月 25 日披露，搭载其华山系列芯片的星程智能 DR5 在新加坡盛港地铁车辆段通过试点验证。沿线设置近 20 个停靠点，测试包括多点配送、避让行人和路口减速。\n\n据项目团队介绍，车辆最大载重 500 公斤，满电可连续工作超过 6 小时。公告没有给出满载续航。判断能否接手日常搬运，还要看几个车间同时下单时的等待时间，以及从室外驶入库房后能否准确停靠。",
+    "report_en": "Getting a spare part can mean crossing several buildings at a rail depot. On December 25, Black Sesame Technologies reported that a DR5 robot powered by its Huashan chips passed a pilot at Sengkang depot in Singapore. Tests along a route with nearly 20 stops covered deliveries, pedestrian avoidance and slowing at intersections.\n\nThe team reports a maximum payload of 500 kg and more than six hours of operation on a charge. It does not specify endurance at full load. Two useful measures for routine service would be waiting times when workshops order simultaneously and stopping accuracy after the vehicle moves indoors.",
+    "source_en": "Black Sesame Technologies",
+    "added": "2026-12-26",
+    "img": "sengkang-depot-dr5.jpg"
+  },
+  {
+    "id": "zhimou-orbit-compute",
     "top": 3,
+    "cat": "compute",
+    "date": "2026-12-24",
+    "source": "燧弘华创",
+    "title": "卫星拍完图，哪些计算可以留在轨道上？",
+    "title_en": "Which image processing can stay in orbit?",
+    "summary": "智眸星座首批 6 颗光学计算卫星进入设计阶段，计划与三体计算星座共享算力、数据和模型。",
+    "summary_en": "The first six Zhimou optical computing satellites are in design. Plans call for sharing computing resources, data and models across constellations.",
+    "url": "https://www.prnasia.com/story/561783-1.shtml",
+    "report": "卫星拍下一座港口，地面用户可能只想知道哪里有变化。把识别任务放到星上，就有机会先回传结果，再按需调取原图。12 月 24 日，燧弘华创、天卫科技和之江实验室签署协议，计划打通智眸星座与三体计算星座的算力、数据和模型。\n\n据公告，智眸星座启动了 11 颗光学计算卫星的研制，其中首批 6 颗进入设计阶段，预计 2027 年发射。比较星上处理与地面处理时，可以同时记录少传了多少数据、星上多耗了多少电，以及用户提前多久拿到结果。",
+    "report_en": "A satellite may photograph a whole port when a customer only wants to know what changed. Processing images in orbit could let operators return results first and retrieve full images on demand. On December 24, Suihong Huachuang, Tianwei Technology and Zhejiang Lab agreed to connect computing resources, data and models across the Zhimou and Three-Body Computing constellations.\n\nThe announcement reports that development has begun on 11 Zhimou optical computing satellites. The first six are in design, with launch expected in 2027. A useful comparison with ground processing would track downlink traffic saved, additional onboard energy consumption and how much sooner a customer receives an answer.",
+    "source_en": "Suihong Huachuang",
+    "added": "2026-12-26",
+    "img": "zhimou-orbit-compute.jpg"
+  },
+  {
+    "id": "casiahand-hour-test",
+    "cat": "ai",
+    "date": "2026-12-18",
+    "source": "中科院自动化所",
+    "title": "一小时取放 846 次，灵巧手怎样算成功？",
+    "title_en": "What counts as a successful robot pick?",
+    "summary": "中科硅纪多指灵巧手在一小时挑战中完成 846 次有效取放，成功率 97.35%。",
+    "summary_en": "A multi-finger robot hand completed 846 valid pick-and-place cycles in an hour with a reported 97.35% success rate.",
+    "url": "https://ia.cas.cn/xwzx/cgzh/202612/t20261218_8327049.html",
+    "report": "包装袋抓起来了，中途却从手指间滑落，这次操作能算成功吗？中科院自动化所 12 月 18 日公布了中科硅纪两天前完成的挑战。机器人必须识别包装商品的姿态，抓起、搬运并放到指定位置。一小时内有效完成 846 次，成功率为 97.35%。\n\n系统把目标识别和任务规划交给上层模型，手指配合和精确落位由运动控制模块负责。对物流分拣线来说，完整取放次数比单看手指开合速度更有参考价值。要推算整班产量，还需补测长时间运行的故障和恢复时间。",
+    "report_en": "If a package slips halfway through a transfer, should the pick count? On December 18, the Institute of Automation reported results from a December 16 test by one of its spinouts. The robot had to identify each package’s pose, lift it, carry it and place it at the destination. It completed 846 valid cycles in an hour, with a reported success rate of 97.35%.\n\nThe system separates recognition and planning from fine finger coordination and placement. For a sorting line, completed transfers say more than finger speed alone. Estimating output over a full shift would also require longer measurements of failures and recovery time.",
+    "source_en": "Institute of Automation, CAS",
+    "added": "2026-12-26"
+  },
+  {
+    "id": "worldrua-scene-memory",
     "cat": "ai",
     "date": "2026-12-23",
     "source": "WorldRUA · arXiv",
@@ -46,7 +94,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "bare-die-liquid-metal-test",
-    "top": 2,
     "cat": "compute",
     "date": "2026-12-17",
     "source": "中科院工程热物理所",
@@ -63,7 +110,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "karman-co2-series-b",
-    "top": 4,
     "cat": "compute",
     "date": "2026-12-11",
     "source": "Karman Industries",
@@ -350,6 +396,7 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "ts2-rack-power",
+    "top": 5,
     "cat": "compute",
     "date": "2026-12-22",
     "source": "TS2 Space",
@@ -514,7 +561,6 @@ window.NT_HUB_ITEMS = [
   },
   {
     "id": "asu-factory-ai-scheduling",
-    "top": 5,
     "cat": "ai",
     "date": "2026-12-18",
     "source": "Arizona State University",
@@ -1639,6 +1685,22 @@ window.NT_HUB_ITEMS = [
 
   /* ---------------- 开源工具（oss） ---------------- */
   {
+    "id": "vllm-036-kv-cache",
+    "cat": "oss",
+    "date": "2026-12-25",
+    "source": "vLLM · GitHub",
+    "title": "vLLM 0.36 让不同注意力层分开选缓存精度",
+    "title_en": "vLLM 0.36 adds mixed KV cache precision",
+    "summary": "全注意力层用 NVFP4，滑动窗口层用 FP8。Hopper SM90 也新增原生 FP8 KV 注意力支持。",
+    "summary_en": "Full attention can use NVFP4 while sliding windows use FP8. Hopper SM90 also gains native FP8 KV attention.",
+    "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+    "report": "长对话里，模型需要把前文的键和值留在显存中，供生成下一个词时使用。vLLM 0.36.0 新增一种组合配置，让全注意力层以 NVFP4 存储这份缓存，滑动窗口层则用 FP8。团队还通过 FlashAttention 4 为 Hopper SM90 加入原生 FP8 KV 注意力支持。\n\n如果准备升级推理服务，建议先固定模型、输入长度和并发量，分别测峰值显存、首个词元的等待时间和后续生成速度。再用同一批长文本问答检查结果，判断节省显存的同时能否保持回答质量。",
+    "report_en": "During a long conversation, a model keeps keys and values from earlier text in GPU memory to generate the next token. vLLM 0.36.0 adds a configuration that stores this cache in NVFP4 for full attention and FP8 for sliding windows. The release also adds native FP8 KV attention on Hopper SM90 through FlashAttention 4.\n\nBefore upgrading a serving system, hold the model, prompt length and concurrency fixed. Measure peak memory, time to first token and subsequent generation speed separately. Then compare responses on the same long documents to see whether the lower memory footprint preserves answer quality.",
+    "logo": "github.png",
+    "added": "2026-12-26",
+    "img": "vllm-036-kv-cache.jpg"
+  },
+  {
     "id": "nemo-speech-word-timing",
     "cat": "oss",
     "date": "2026-12-17",
@@ -2114,8 +2176,57 @@ window.NT_HUB_ITEMS = [
 
   /* ---------------- 论文与模型（hf） ---------------- */
   {
+    "id": "wam-vla-controlled-test",
+    "cat": "hf",
+    "date": "2026-12-24",
+    "source": "WAM vs. VLA · arXiv",
+    "title": "多放几件干扰物，机器人抓取成功率差多少？",
+    "title_en": "How clutter changes a robot policy comparison",
+    "summary": "四项真机任务中，加入干扰物后，两种模型的成功率分别为 40% 和 26.67%。",
+    "summary_en": "With distractors, the two policies completed 40% and 26.67% of trials across four real tasks.",
+    "url": "https://arxiv.org/abs/2612.41454",
+    "report": "训练时让机器人预测接下来的画面，能否帮它在杂乱的桌面上选对物品？研究人员给两种不同的预训练模型配上结构相同的动作模块，使用同一批示范和训练安排。世界动作模型只在训练时预测未来画面，执行时两者都从当前观察直接生成动作。\n\n在三个仿真基准的 114 项任务中，世界动作模型胜出 62 项，另有 20 项打平。四项真机任务的常规测试中，两者成功率为 78% 和 72%，加入干扰物后降至 40% 和 26.67%。两者都受干扰，评估时值得单列这一组结果。",
+    "report_en": "Does learning to predict future images help a robot choose the right object on a cluttered table? Researchers paired two different pretrained backbones with action modules of identical design and used the same demonstrations and training schedules. The world action model predicted future frames only in training. Both policies generated actions directly from current observations at deployment.\n\nThe world action model won 62 of 114 tasks across three simulation benchmarks, with 20 ties. Across four real tasks, success rates of 78% and 72% fell to 40% and 26.67% with distractors. Clutter hurt both policies, a useful reason to report those trials separately.",
+    "logo": "arxiv.svg",
+    "added": "2026-12-26",
+    "img": "wam-vla-controlled-test.jpg"
+  },
+  {
+    "id": "mobile-manipulation-door",
+    "top": 2,
+    "cat": "hf",
+    "date": "2026-12-22",
+    "source": "Mobile Manipulation Survey · arXiv",
+    "title": "机器人够得到门把手，为什么拉不开门？",
+    "title_en": "A robot can reach the handle. Can it pull?",
+    "summary": "一篇综述对照轮式、足式和混合机器人，分析底盘移动与手臂操作如何配合。",
+    "summary_en": "A survey examines how wheeled, legged and hybrid robots coordinate body motion with manipulation.",
+    "url": "https://arxiv.org/abs/2612.37522",
+    "report": "机器人站在门前，手正好够到把手，门一打开却撞上自己的底盘。它可以一开始就站到侧面，也可以边拉边退。一篇移动操作综述用这个例子解释，手臂能触及目标，仅仅是完成任务的第一步。\n\n作者对比轮式、足式和混合机器人，梳理规划、动作生成和底层控制如何分工。有的策略同时给出底盘和手臂动作，有的只给手部目标。评估开门能力时，可以改变机器人起点，再观察它是否主动调整站位。只记录门开没开，很难分清哪一环起了作用。",
+    "report_en": "A robot standing squarely in front of a door may reach the handle but block the door with its own base. It could start to one side or move backward while pulling. A survey of mobile manipulation uses this example to show why reach alone is a poor measure of success.\n\nThe authors compare planning, action generation and control across wheeled, legged and hybrid robots. Some policies command the base and arm together. Others specify only hand targets. Try varying the starting position and watching whether the robot adjusts its stance. Recording only whether the door opens makes it hard to identify what actually helped.",
+    "logo": "arxiv.svg",
+    "added": "2026-12-26",
+    "img": "mobile-manipulation-door.jpg"
+  },
+  {
+    "id": "touch-aoe-hand-contact",
+    "top": 4,
+    "cat": "hf",
+    "date": "2026-12-22",
+    "source": "Touch-AoE · arXiv",
+    "title": "只看四帧画面，能推断手指何时碰到物体吗？",
+    "title_en": "Estimating touch from four video frames",
+    "summary": "FeelFormer 结合连续四帧图像和相机参数，估计双手姿态、接触位置与相对触觉响应。",
+    "summary_en": "FeelFormer uses four frames and camera parameters to estimate pose, contact and relative tactile responses for both hands.",
+    "url": "https://arxiv.org/abs/2612.37032",
+    "report": "手指看起来已经贴着纸盒，什么时候才真正碰到它？Touch-AoE 团队把第一视角视频、手部姿态、物体运动捕捉和触觉手套读数同步起来，让模型从连续四帧彩色图像和相机内参估计双手的接触区域与相对触觉响应。\n\n公开评估覆盖 14 个数据集。作者报告，在真实戴手套视频上，改进训练方法后，对齐后的关节误差减少了 2 毫米。要用这类视频教机器人抓取，建议先检查接触时刻和位置能否对齐。若要估计实际握力，仍需用测力数据标定。",
+    "report_en": "When does a fingertip that appears to touch a box actually make contact? The Touch-AoE team synchronized first-person video with hand poses, object motion capture and tactile glove readings. FeelFormer uses four consecutive color frames and camera intrinsics to estimate contact regions and relative tactile responses for both hands.\n\nThe public evaluation spans 14 datasets. On real footage of gloved hands, the authors report that changes to training reduced aligned joint error by 2 millimeters. For teaching robots from video, first check how closely the contact time and location match the measurements. Estimating actual grip force would still require calibration against force data.",
+    "logo": "arxiv.svg",
+    "added": "2026-12-26",
+    "img": "touch-aoe-hand-contact.jpg"
+  },
+  {
     "id": "mora-world-robot-practice",
-    "top": 1,
     "cat": "hf",
     "date": "2026-12-24",
     "source": "MoRA-World · arXiv",
@@ -2817,6 +2928,23 @@ window.NT_HUB_ITEMS = [
 
   /* ---------------- 硕博留学 ---------------- */
   {
+    "id": "birmingham-turbomachinery-operator",
+    "cat": "study",
+    "date": "2026-12-11",
+    "source": "伯明翰大学",
+    "title": "伯明翰大学博士，神经算子预测叶轮机械流场",
+    "title_en": "Birmingham PhD in neural operators for CFD",
+    "summary": "面向国际申请人，年津贴 20,780 英镑，学费资助最长 3.5 年，2027 年 3 月 11 日截止。",
+    "summary_en": "Open to international applicants. The post lists £20,780 a year and tuition support for up to 3.5 years. Apply by March 11, 2027.",
+    "url": "https://www.jobs.ac.uk/job/DTY335/phd-studentship-physics-informed-neural-operators-for-unsteady-turbomachinery-flows",
+    "report": "叶片形状或运行工况改变后，原来的模型还能预测流场随时间的变化吗？伯明翰大学计算空气动力学与气动声学团队拟用物理约束神经算子研究转静干涉、流动分离等非定常问题，考察模型在不同几何和工况下的预测能力。\n\n项目预计 2027 年启动，接受国际申请。年津贴 20,780 英镑，学费资助最长 3.5 年。要求相关专业一等本科或硕士学位或同等资历，须懂流体力学或 CFD。申请人应于 2027 年 3 月 11 日前网申，按公告要求另发副本给导师。",
+    "report_en": "Can a model predict how a flow field evolves after a blade shape or operating condition changes? The computational aerodynamics and aeroacoustics group at Birmingham plans to study unsteady flows such as rotor–stator interactions and separation with physics-informed neural operators. Generalization across geometries and conditions is a central question.\n\nThe project is expected to start in 2027 and welcomes international applicants. It lists an annual stipend of £20,780 and tuition support for up to 3.5 years. Applicants need a relevant first-class undergraduate or master’s degree or equivalent, plus fluid mechanics or CFD knowledge. Apply online by March 11, 2027 and send a copy to the supervisor as requested.",
+    "source_en": "University of Birmingham",
+    "logo": "birmingham.svg",
+    "deadline": "2027-03-11",
+    "added": "2026-12-26"
+  },
+  {
     "id": "birmingham-dyson-vibration-boiling",
     "cat": "study",
     "date": "2026-12-23",
@@ -3168,6 +3296,24 @@ window.NT_HUB_ITEMS = [
     logo: "cwru.svg" },
 
   /* ---------------- 会议与竞赛 ---------------- */
+  {
+    "id": "shenzhen-ai-forums",
+    "cat": "contest",
+    "date": "2026-12-16",
+    "source": "深圳市计算机学会",
+    "title": "深圳大湾区人工智能大会征集分论坛",
+    "title_en": "Shenzhen invites AI forum proposals",
+    "summary": "大会定于 2027 年 1 月 15 至 17 日在深圳大学举行，单位和个人均可申请组织分论坛。",
+    "summary_en": "Groups and individuals can propose sessions for the January 15–17, 2027 meeting at Shenzhen University.",
+    "url": "https://www.szccf.org.cn/?p=8318",
+    "report": "深圳市计算机学会 12 月 16 日发布通知，第五届大湾区大数据与人工智能大会暨广东省、深圳市计算机学会学术年会将于 2027 年 1 月 15 至 17 日在深圳大学粤海校区举行。分论坛安排在 16 日下午，17 日上午计划组织企业参观。\n\n通知列出的议题包括大数据、人工智能和低空经济。个人或单位可通过学会填写申请表，组织费用自行承担。公告未列分论坛申请截止日，场地按审核通过后的申请先后安排。准备组织交流的团队可先确认剩余场地和费用。",
+    "report_en": "On December 16, the Shenzhen Computer Federation invited session proposals for the fifth Greater Bay Area conference on big data and AI and the joint annual academic meeting. The event takes place on Shenzhen University’s Yuehai campus on January 15–17, 2027. Parallel sessions are planned for January 16, with company visits the next morning.\n\nTopics include big data, AI and low-altitude aviation. Individuals and organizations can apply using the society’s form and must cover their own session costs. The notice gives no proposal deadline. Approved proposals receive space in application order, so check availability and costs before organizing a session.",
+    "source_en": "SZCCF",
+    "deadline": "2027-01-17",
+    "when": "2027 年 1 月 15–17 日 · 深圳",
+    "when_en": "Jan 15–17, 2027 · Shenzhen",
+    "added": "2026-12-26"
+  },
   {
     "id": "hangzhou-thermal-kinetics",
     "cat": "contest",
@@ -3666,6 +3812,48 @@ window.NT_HUB_ITEMS = [
     logo: "ctf-for-science.svg" },
 
   /* ---------------- 实习与工作（jobs） ---------------- */
+  {
+    "id": "apptronik-humanoid-models",
+    "cat": "jobs",
+    "date": "2026-12-22",
+    "source": "Apptronik",
+    "title": "Apptronik 招人形机器人仿真与实机验证工程师",
+    "title_en": "Apptronik seeks a sim-to-real engineer",
+    "summary": "美国奥斯汀，设计成对的仿真与实机实验，校准接触、运动和执行器模型。",
+    "summary_en": "The Austin engineer will pair simulation with hardware experiments to calibrate contact, motion and actuator models.",
+    "url": "https://boards.greenhouse.io/apptronik/jobs/6304941004?gh_jid=6304941004",
+    "report": "人形机器人在仿真中走得很稳，换到真机为什么会晃？美国人形机器人公司 Apptronik 在得州奥斯汀招聘工程师，为行走和操作任务设计相互对应的仿真与硬件实验，用实测数据识别系统参数，校准刚体、接触和执行器模型。\n\n相关专业本科需 3 至 5 年经验，硕士需 1 至 3 年，也接受博士。要求有实机验证经历，掌握 Python 或 C++，熟悉 MuJoCo、Isaac Sim 或 Brax 等至少一种仿真器。申请人需符合相关出口管制要求。\n\n页面未列薪资和截止日。适合做过控制或系统辨识的工程师。准备项目案例时，可以并排展示同一输入下的仿真曲线和实测曲线，说明你如何定位误差。",
+    "report_en": "Why does a humanoid that walks steadily in simulation wobble on hardware? Apptronik is hiring in Austin, Texas to pair hardware experiments with simulations for locomotion and manipulation. The engineer will identify system parameters from measurements and validate rigid-body, contact and actuator models.\n\nThe role accepts a relevant bachelor’s degree with three to five years of experience, a master’s with one to three years, or a PhD. Candidates need hardware validation experience, Python or C++ and a simulator such as MuJoCo, Isaac Sim or Brax. Export control eligibility applies.\n\nNo pay range or deadline is listed. Controls or system identification engineers could show simulated and measured traces for identical inputs and explain how they located the discrepancy.",
+    "added": "2026-12-26"
+  },
+  {
+    "id": "apptronik-digital-twin",
+    "cat": "jobs",
+    "date": "2026-12-22",
+    "source": "Apptronik",
+    "title": "Apptronik 招机器人数字孪生高级工程师",
+    "title_en": "Apptronik seeks a digital twin engineer",
+    "summary": "美国奥斯汀，负责将实景采集或 CAD 数据变成可验证碰撞与接触的仿真场景。",
+    "summary_en": "Build simulation scenes from captured data or CAD and validate physical behavior in Austin, Texas.",
+    "url": "https://boards.greenhouse.io/apptronik/jobs/6304616004?gh_jid=6304616004",
+    "report": "一只箱子在仿真里看上去和真品一样，机械臂一推却滑得太远。人形机器人公司 Apptronik 在美国得州奥斯汀招聘高级仿真工程师，负责从现场采集或 CAD 文件制作数字孪生场景，对照实物检查碰撞几何、接触、质量和惯量，并兼顾渲染和物理计算速度。\n\n要求计算机、机器人、机械工程、计算机图形学等相关专业本科或硕士学位，或同等经历，另需至少 3 年相关经验。应有 MuJoCo 或 NVIDIA Isaac Sim 实操经验。申请人需符合相关出口管制要求。\n\n岗位未列薪资和截止日。适合做过三维资产制作和物理验证的人。可以用一个推箱实验展示自己如何在场景精度和仿真速度之间取舍。",
+    "report_en": "A simulated box can look perfect yet slide too far when pushed. Humanoid robotics company Apptronik is hiring a senior simulation engineer in Austin, Texas to build digital twins from captured data or CAD. The engineer will validate collision geometry, contact, mass and inertia against physical objects while managing rendering and physics performance.\n\nApplicants need a relevant bachelor’s or master’s degree or equivalent experience, plus at least three years in a related area. Fields include computer science, robotics, mechanical engineering and computer graphics. Hands-on MuJoCo or NVIDIA Isaac Sim experience and export control eligibility are required.\n\nNo salary or deadline is listed. Candidates could demonstrate how a box-pushing experiment helped them balance scene accuracy against simulation speed.",
+    "added": "2026-12-26"
+  },
+  {
+    "id": "apptronik-hand-joints",
+    "cat": "jobs",
+    "date": "2026-12-21",
+    "source": "Apptronik",
+    "title": "Apptronik 招灵巧手机械工程师，接受跨行业申请",
+    "title_en": "Apptronik seeks a robotic hand designer",
+    "summary": "美国奥斯汀，要求至少两年机械设计经验，无需机器人行业经历。",
+    "summary_en": "The Austin role requires two years of mechanical design experience. Prior robotics work is optional.",
+    "url": "https://boards.greenhouse.io/apptronik/jobs/6303179004?gh_jid=6303179004",
+    "report": "人形机器人公司 Apptronik 在美国得州奥斯汀招聘机械工程师，负责设计多指灵巧手的手指、关节和掌部结构。在有限空间里布置传动机构和线路，还要靠样机验证偏载、冲击和反复运动下的耐久性。\n\n岗位要求机械工程或相关专业本科学历，至少两年机电系统、机构或精密硬件设计经验，能用三维 CAD 建模并出工程图。公司明确接受没有机器人经验的候选人，精密机构、消费电子、医疗器械和假肢设计经历都可作为切入点。申请人需符合相关出口管制要求。\n\n页面未列薪资和截止日。跨行业申请时，可以用一次关节或小型机构的失效分析，说明如何修改结构并通过复测。",
+    "report_en": "Humanoid robotics company Apptronik is hiring a mechanical engineer in Austin, Texas to design fingers, joints and palm structures. The engineer will fit mechanisms and wiring into tight spaces and test prototypes for off-axis loading, impact and repeated motion.\n\nThe role requires a bachelor’s degree in mechanical engineering or a related field, two years of relevant mechanical design experience and proficiency in 3D CAD and drawings. Prior robotics work is optional. Experience with precision mechanisms, consumer electronics, medical devices or prosthetics may transfer. Applicants must meet relevant export control requirements.\n\nNo pay range or deadline is listed. Candidates moving from another industry could show how they traced a joint failure, changed the design and retested the part.",
+    "added": "2026-12-26"
+  },
   {
     "id": "nuro-routing-product",
     "cat": "jobs",
